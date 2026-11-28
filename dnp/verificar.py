@@ -95,7 +95,8 @@ def silencios(ruta: Path, umbral_db: float = -45, minimo: float = 0.5) -> list[s
 
 def verificar(mp4: Path, miniatura: Path | None, ancho: int, alto: int, fps: int, duracion: float,
               rango: tuple[float, float] = (15, 20), tam_miniatura: tuple[int, int] | None = None,
-              silencio: bool = False, tolerancia_bucle: float = 1.0, bucle: bool = True) -> list[Resultado]:
+              silencio: bool = False, tolerancia_bucle: float = 1.0, bucle: bool = True,
+              negro_permitido: tuple[float, float] | None = None) -> list[Resultado]:
     res: list[Resultado] = []
 
     def chk(nombre, ok, detalle):
@@ -139,6 +140,14 @@ def verificar(mp4: Path, miniatura: Path | None, ancho: int, alto: int, fps: int
     ok_fs = "moov" in atomos and "mdat" in atomos and atomos.index("moov") < atomos.index("mdat")
     chk("+faststart (moov antes que mdat)", ok_fs, " > ".join(atomos))
     negras = zonas_negras(_blackdetect(mp4))
+    if negro_permitido:  # el fundido a negro buscado (vídeos largos, tras el gancho) no cuenta
+        a, b = negro_permitido
+
+        def dentro(z):
+            ini, fin = (float(x) for x in re.findall(r"black_(?:start|end):\s*([\d.]+)", z))
+            return ini >= a - 0.25 and fin <= b + 0.25
+
+        negras = [z for z in negras if not dentro(z)]
     chk("Cero fotogramas en negro (blackdetect d=0.03 pix_th=0.10)", not negras,
         "ninguno" if not negras else "; ".join(negras[:3]))
     if v is not None and bucle:

@@ -146,6 +146,15 @@ def test_etalonaje_normaliza_clips_distintos():
     assert out[..., 0].mean() > out[..., 2].mean() + 3
 
 
+def test_ningun_plano_sale_negro():
+    oscuro = np.full((90, 160, 3), 8, np.uint8)
+    oscuro[40:50, 70:90] = 20
+    out = mo.sin_negro(oscuro)
+    assert (out.mean(axis=2) > 26).mean() >= 0.08  # blackdetect pix_th=0.10 ya no lo ve negro
+    normal = np.full((90, 160, 3), 120, np.uint8)
+    assert mo.sin_negro(normal) is normal
+
+
 # --------------------------------------------------------------------- subtítulos
 class _NarradorFalso:
     def __init__(self, idioma):

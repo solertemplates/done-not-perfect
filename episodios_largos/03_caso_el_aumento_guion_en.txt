@@ -65,7 +65,7 @@ lugar: ciudad
 evidencia: NURSE SALARY · $60,000 / YEAR
 
 texto: Nina had grown up with little. She paid for nursing school with loans and double shifts.
-clip: nursing school | hospital training room
+clip: nurse studying books | medical books desk
 quien: nadie
 lugar: oficina
 

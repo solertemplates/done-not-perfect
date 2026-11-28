@@ -107,6 +107,8 @@ def test_puntuacion_de_clips():
     assert b.puntuar(_cand({"beach", "dog"}), "hands signing contract", "nadie", 5) is None  # sin relación
     assert b.puntuar(_cand({"bird", "bill", "feeder"}), "bills", "nadie", 5, ["bills", "bill"]) is None  # pico de pájaro
     assert b.puntuar(_cand({"seoul", "street", "city", "evening"}), "city street evening", "nadie", 5) is None
+    assert b.puntuar(_cand({"spaceship", "city", "skyline"}), "city skyline", "nadie", 5) is None  # nada de naves
+    assert b.puntuar(_cand({"stomach", "anatomy", "school"}), "nursing school", "nadie", 5) is None
     # Si la voz nombra un objeto, tiene que verse ese objeto (nunca otro).
     assert b.puntuar(_cand({"red", "mug", "coins"}), "red mug coins", "nadie", 5, ["red mug", "mug"]) is not None
     assert b.puntuar(_cand({"coffee", "cup", "table"}), "coffee cup", "nadie", 5, ["red mug", "mug"]) is None

@@ -48,7 +48,7 @@ lugar: ciudad
 rotulo: AUSTIN · AUGUST 2009
 
 texto: Emily and Ryan had been friends since high school.
-clip: school hallway | empty school hallway
+clip: school hallway lockers | school corridor lockers
 quien: nadie
 lugar: oficina
 
@@ -386,7 +386,7 @@ quien: nadie
 lugar: casa
 
 texto: And for the first time, he understood what Emily had seen in that staff room ten years earlier.
-clip: school hallway | empty school hallway
+clip: school hallway lockers | school corridor lockers
 quien: nadie
 lugar: oficina
 

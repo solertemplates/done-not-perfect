@@ -129,8 +129,8 @@ quien: nadie
 lugar: casa
 
 texto: She put a {+red mug} on the kitchen shelf, and dropped in a few coins.
-clip: red mug coins | red mug | coins mug
-objeto: red mug | coins mug | mug
+clip: red mug | red coffee cup | red cup coins
+objeto: red mug | red cup | red coffee cup
 quien: nadie
 lugar: cocina
 
@@ -213,14 +213,14 @@ lugar: oficina
 rotulo: APRIL 2016 · +$90 / MONTH
 
 texto: The same week, he walked into a car dealership.
-clip: car dealership | car showroom
-objeto: car dealership | car showroom | car
+clip: suv car dealership | car dealership | car showroom
+objeto: car dealership | car showroom | suv
 quien: nadie
 lugar: tienda
 
 texto: A new SUV. Shiny. Smelling of leather.
-clip: new car interior | suv car
-objeto: car | suv
+clip: suv | suv car | family car
+objeto: suv | family car
 quien: nadie
 lugar: tienda
 
@@ -238,8 +238,8 @@ quien: nadie
 lugar: casa
 
 texto: Mark drove it home that same afternoon. He felt like he had finally made it.
-clip: car driving city | car driving road
-objeto: car
+clip: suv driving road | suv driving city | family car driving
+objeto: suv | family car
 quien: nadie
 lugar: ciudad
 
@@ -280,8 +280,8 @@ quien: nadie
 lugar: casa
 
 texto: Meanwhile, back in the kitchen, the {+red mug} was full.
-clip: red mug coins | coins mug | red mug
-objeto: red mug | coins mug | mug
+clip: red mug | red coffee cup | red cup coins
+objeto: red mug | red cup | red coffee cup
 quien: nadie
 lugar: cocina
 musica: emotivo
@@ -298,6 +298,28 @@ clip: dropping coins | coins falling
 objeto: coins | coin
 quien: nadie
 lugar: cocina
+
+texto: “I lived across the hall from them for six years,” says a neighbor who asked us not to show her face.
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+musica: intriga
+testigo: Neighbor, 2014-2020
+
+texto: “Every Friday, Mark came home with something new. Every Friday, Sarah came home with the same tote bag.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+testigo: Neighbor, 2014-2020
+
+texto: “I used to think she was the one missing out. Now I know: {+the boring choices are the ones that set you free}.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+testigo: Neighbor, 2014-2020
 
 texto: Some friends called her boring.
 clip: friends dinner table | dinner party table
@@ -414,6 +436,28 @@ objeto: spiral
 quien: nadie
 lugar: casa
 
+texto: A coworker who sat next to Mark for years agreed to talk. Off camera.
+voz: testigo_h
+clip: silhouette man sitting table window | man sitting table backlight
+quien: nadie
+lugar: oficina
+testigo: Coworker, 2016-2020
+
+texto: “He wasn't reckless. He was just always one paycheck behind, and {-too proud to say it out loud}.”
+voz: testigo_h
+clip: silhouette man sitting table window | man sitting table backlight
+quien: nadie
+lugar: oficina
+testigo: Coworker, 2016-2020
+
+texto: “If I learned anything from Mark, it's this: {!debt doesn't knock}. It moves in quietly, one small payment at a time.”
+voz: testigo_h
+clip: silhouette man sitting table window | man sitting table backlight
+quien: nadie
+lugar: oficina
+musica: tension
+testigo: Coworker, 2016-2020
+
 texto: It doesn't start with one big mistake. It starts with a lot of {-small yeses}.
 clip: shopping bags | shopping bags store
 objeto: shopping bags | shopping bag
@@ -439,8 +483,8 @@ lugar: casa
 rotulo: DECEMBER 2018 · −$11,000
 
 texto: And Sarah? She was still dropping coins in the {+red mug}.
-clip: red mug coins | coins mug | red mug
-objeto: red mug | coins mug | mug
+clip: red mug | red coffee cup | red cup coins
+objeto: red mug | red cup | red coffee cup
 quien: nadie
 lugar: cocina
 musica: intriga
@@ -514,8 +558,8 @@ musica: suspense
 musica: tension
 
 texto: June 2020. Mark sat alone in his car, in an empty parking lot.
-clip: man sitting in car | empty parking lot car
-objeto: car | parking
+clip: man sitting in car night | empty parking lot night
+objeto: car | parking lot
 quien: mark
 lugar: ciudad
 rotulo: JUNE 2020
@@ -525,6 +569,7 @@ clip: phone screen hand | smartphone screen
 objeto: phone | smartphone | mobile
 quien: nadie
 lugar: casa
+musica: silencio
 rotulo: JUNE 2020 · −$23,000
 
 texto: That night, he did something he had avoided for six years.
@@ -543,7 +588,6 @@ clip: notebook table | notebook pen desk
 objeto: notebook | journal
 quien: nadie
 lugar: casa
-musica: emotivo
 
 texto: “There's no perfect moment, Mark. There's only {+the next payday}.”
 voz: sarah
@@ -558,8 +602,8 @@ lugar: casa
 musica: esperanza
 
 texto: He sold the SUV and bought a used car, {+paid in cash}.
-clip: used car | old car street
-objeto: car
+clip: used car | old car parked | family car parked
+objeto: used car | old car | family car
 quien: nadie
 lugar: ciudad
 evidencia: BILL OF SALE · USED CAR · $6,500 CASH
@@ -616,6 +660,7 @@ texto: The decision that changed everything wasn't a raise. It wasn't luck. It w
 clip: rain window apartment | rainy window
 quien: nadie
 lugar: casa
+musica: silencio
 
 texto: It was that first night in 2014: {+pay yourself first, before anything else}.
 voz: sarah
@@ -628,6 +673,7 @@ texto: Mark made the same decision six years later. {!Six years late}. But he ma
 clip: man walking city morning | man walking street morning
 quien: mark
 lugar: ciudad
+musica: esperanza
 
 texto: {+Done, not perfect}.
 clip: sunrise city aerial | city sunrise
@@ -659,8 +705,8 @@ quien: nadie
 lugar: ciudad
 
 texto: She still has the {+red mug}. These days, it holds coffee.
-clip: red mug coffee | coffee mug | red mug
-objeto: red mug | coffee mug | mug
+clip: red mug coffee | red coffee cup | red mug
+objeto: red mug | red cup | red coffee cup
 quien: nadie
 lugar: cocina
 musica: emotivo
@@ -737,8 +783,8 @@ quien: nadie
 lugar: ciudad
 
 texto: What's your red mug going to be? Tell us in the comments where you'll start.
-clip: red mug coins | coins mug | red mug
-objeto: red mug | coins mug | mug
+clip: red mug | red coffee cup | red cup coins
+objeto: red mug | red cup | red coffee cup
 quien: nadie
 lugar: cocina
 

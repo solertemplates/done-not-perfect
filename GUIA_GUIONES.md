@@ -74,16 +74,20 @@ Documentales estilo *true crime* sobre dinero, de unos 9 minutos (8:30-9:30), en
   - si no hay ninguno, se usa un plano neutro (casa, ciudad), nunca otro objeto;
   - se descartan los de aspecto barato, la cámara lenta, menos de 1920x1080, caras de cerca, pantallas verdes y los que no encajan con el personaje;
   - un clip nuevo cada 3-5 s, sin repetir.
-- **Imagen:** el mismo filtro de color en todo el vídeo, franjas finas, viñeta muy suave y grano ligero.
+- **Imagen:** pantalla completa (sin franjas), el mismo filtro de color en todo el vídeo, viñeta muy suave y grano ligero. Justo después del gancho hay un fundido a negro de 1,6 s antes de empezar la historia (la miniatura nunca sale de ahí).
+- **Testigos ocultos:** 1 o 2 por caso (hombre o mujer), con `voz: testigo_h` o `voz: testigo_m` y `testigo: Neighbor, 2014-2020`. Su plano sale difuminado y a contraluz (nunca se le ve la cara), con otra voz y el rótulo "HIDDEN WITNESS · NEIGHBOR" / "TESTIGO OCULTO · VECINA". Cuentan lo que vieron y dejan una frase-lección.
 - **Rótulos de expediente** con letra fina y moderna (Montserrat Light, estilo documental):
   - "CASE 01: SAME SALARY" con la ciudad y el año;
   - títulos de capítulo;
   - "EVIDENCE #01 · …" (`evidencia:`);
-  - fechas y cifras abajo a la izquierda (`rotulo:`);
+  - fechas y cifras centradas arriba (`rotulo:`);
   - "NEXT CASE" al final.
-- **Subtítulos** palabra a palabra: `{+…}` verde (logros y buenos hábitos), `{-…}` rojo (deudas y malos hábitos), `{!…}` amarillo (riesgos); el resto en blanco.
-- **Música real** de Kevin MacLeod (incompetech.com, CC BY 4.0), siempre por debajo de la voz:
-  - el gancho lleva la música de suspense;
+- **Subtítulos** animados palabra a palabra, siempre en una sola línea y a la misma altura: `{+…}` verde (logros y buenos hábitos), `{-…}` rojo (deudas y malos hábitos), `{!…}` amarillo (riesgos); el resto en blanco.
+- **Música real** de Kevin MacLeod (incompetech.com, CC BY 4.0), seria y muy bajita, siempre por debajo de la voz:
+  - intriga y problemas (suspense, intriga, tension): música misteriosa con cuerdas suaves;
+  - logros y ahorro (emotivo, esperanza, epico): piano lento de balada, pocas notas;
+  - `musica: silencio`: solo voz, para los momentos más fuertes;
+  - nada alegre ni gracioso, ni golpes de terror o gongs;
   - ninguna música dura más de 20 s; cambia con cada giro o escena (`musica:`);
   - cada cambio es lento: la anterior se apaga, casi un segundo de respiro y la siguiente entra suave.
 
@@ -129,11 +133,12 @@ En español, la cabecera lleva `titulo`, `expediente`, `ciudad`, `miniatura`, `s
 **Campos de cada frase:**
 - `texto:` lo que dice la voz;
 - `clip:` palabras de lo que se ve, con alternativas separadas por `|`;
-- `objeto:` (opcional) el objeto que la voz nombra y que tiene que verse;
+- `objeto:` (opcional) el objeto que la voz nombra, tal cual (taza ROJA: `red mug | red cup`; un coche familiar nunca es un taxi); si hace falta, se fija con `pin:`;
 - `quien:` sarah (ella), mark (él), pareja o nadie;
 - `lugar:` casa, cocina, ciudad, oficina o tienda;
-- `voz:` narrador o sarah;
-- `musica:` aquí empieza otra música (suspense, intriga, emotivo, epico, tension, esperanza);
+- `voz:` narrador, sarah, testigo_h o testigo_m;
+- `testigo:` (opcional) quién es el testigo oculto;
+- `musica:` aquí empieza otra música (suspense, intriga, emotivo, epico, tension, esperanza o silencio);
 - `evidencia:`, `rotulo:`, `pin:` (id de Pixabay fijo) y `grande: si` (miniganchos).
 
 `producto:` budget planner, cash envelope wallet, piggy bank, Atomic Habits, The Psychology of Money o The Total Money Makeover.

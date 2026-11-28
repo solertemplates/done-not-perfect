@@ -23,12 +23,12 @@ RAIZ = Path(__file__).resolve().parents[2]
 CACHE = Path(os.environ.get("DNP_CACHE", Path.home() / ".cache" / "dnp"))
 
 
-def comprobar(mp4: Path, mini: Path, duracion: float, prueba: bool):
+def comprobar(mp4: Path, mini: Path, duracion: float, prueba: bool, negro=None):
     from ..verificar import Resultado, verificar
 
     rango = (duracion, duracion) if prueba else (510, 570)
     res = verificar(mp4, mini, 1920, 1080, 30, duracion, rango=rango, tam_miniatura=(1280, 720), silencio=True,
-                    bucle=False)
+                    bucle=False, negro_permitido=negro)
     mb = mp4.stat().st_size / 1e6
     res.append(Resultado("Tamaño menor de 95 MB", 0 < mb < 95, f"{mb:.1f} MB"))
     return res
@@ -59,7 +59,8 @@ def procesar(archivos: list[Path], destino: Path | None, salida: Path, solo_prue
             continue
         fallos = []
         for idioma, r in resultado.items():
-            for c in comprobar(r["mp4"], r["miniatura"], r["linea"].duracion, g.modo == "prueba"):
+            for c in comprobar(r["mp4"], r["miniatura"], r["linea"].duracion, g.modo == "prueba",
+                               r["linea"].negro):
                 print(f"  [{idioma}] {'✅' if c.ok else '❌'} {c.nombre}: {c.detalle}")
                 if not c.ok:
                     fallos.append(f"[{idioma}] El vídeo no pasó '{c.nombre}': {c.detalle}")

@@ -117,6 +117,15 @@ evidencia: TARRO DE CRISTAL · ETIQUETA: “EMERGENCIA”
 
 texto: Y volvió a empezar. La misma taza. Las mismas monedas.
 
+texto: “Viví enfrente de ellos seis años”, cuenta una vecina que nos pidió no mostrar su cara.
+testigo: Vecina, 2014-2020
+
+texto: “Cada viernes, Marcos llegaba con algo nuevo. Cada viernes, Sara llegaba con la misma bolsa de tela.”
+testigo: Vecina, 2014-2020
+
+texto: “Yo creía que ella se lo estaba perdiendo. Ahora lo sé: {+las decisiones aburridas son las que te hacen libre}.”
+testigo: Vecina, 2014-2020
+
 texto: Algunos amigos decían que era aburrida.
 
 texto: Cuando el grupo planeó un viaje a Las Vegas, Sara dijo que no.
@@ -160,6 +169,15 @@ evidencia: FACTURAS · 412 $ + 190 $ + 85 $
 texto: Así que hizo lo que hace tanta gente. {-Pagó una tarjeta con otra tarjeta}.
 
 texto: Los investigadores tienen un nombre para esto. Se llama {!espiral de deuda}.
+
+texto: Un compañero que se sentó junto a Marcos durante años aceptó hablar. Sin cámara.
+testigo: Compañero de trabajo, 2016-2020
+
+texto: “No era un irresponsable. Simplemente iba siempre un sueldo por detrás, y era {-demasiado orgulloso para decirlo}.”
+testigo: Compañero de trabajo, 2016-2020
+
+texto: “Si algo aprendí de Marcos es esto: {!la deuda no llama a la puerta}. Se instala en silencio, cuota a cuota.”
+testigo: Compañero de trabajo, 2016-2020
 
 texto: No empieza con un gran error. Empieza con muchos {-pequeños síes}.
 

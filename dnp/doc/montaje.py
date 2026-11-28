@@ -33,13 +33,15 @@ ANCHO, ALTO, FPS = 1920, 1080, 30
 MARGEN = 1.10  # el clip se decodifica un 10 % más grande para poder moverse sin bordes
 PAUSA_CAPITULO = 2.6  # silencio de voz (solo música) para el título del capítulo
 DUR_PRUEBA = 60.0
-FRANJA = 40  # franjas de cine arriba y abajo (px)
+FRANJA = 0  # sin franjas negras: pantalla completa
+NEGRO = 1.6  # fundido a negro justo después del gancho (s)
+SUB_Y = ALTO - 95  # línea de base fija de los subtítulos (nunca saltan)
 COLORES_ASS = {"verde": "&H6EFF3C&", "rojo": "&H3C28FF&", "amarillo": "&H00D6FF&"}
 TEXTOS = {
     "en": {"capitulo": "CHAPTER", "anio": "YEAR", "sigue": "To be continued…", "evidencia": "EVIDENCE",
-           "siguiente": "NEXT CASE"},
+           "siguiente": "NEXT CASE", "testigo": "HIDDEN WITNESS"},
     "es": {"capitulo": "CAPÍTULO", "anio": "AÑO", "sigue": "Continuará…", "evidencia": "EVIDENCIA",
-           "siguiente": "PRÓXIMO CASO"},
+           "siguiente": "PRÓXIMO CASO", "testigo": "TESTIGO OCULTO"},
 }
 
 
@@ -113,6 +115,7 @@ class Linea:
     tarjetas: list = None  # (inicio, duración, tipo, [líneas]): expediente del caso y "siguiente caso"
     evidencias: list = None  # (inicio, duración, texto)
     rotulos: list = None  # (inicio, duración, texto)
+    negro: tuple | None = None  # (inicio, fin) del fundido a negro tras el gancho
 
 
 MAX_MUSICA = 20.0  # ninguna música dura más de 20 s
@@ -161,14 +164,22 @@ def linea_de_tiempo(g: Guion, idioma: str, narradores, hasta: float | None) -> L
     n_evidencia = 0
 
     def cerrar(fin):
-        ln = Linea(idioma, frases, trozos, titulos, fin, [], tarjetas, evidencias, rotulos)
+        ln = Linea(idioma, frases, trozos, titulos, fin, [], tarjetas, evidencias, rotulos, negro)
         ln.secciones = _cues(inicios, marcas_frase, fin)
         return ln
 
+    negro = None
     for si, sec in enumerate(g.secciones):
+        if si > 0 and g.secciones[si - 1].tipo == "gancho" and frases:
+            # Fundido a negro de ~1,6 s entre el gancho y la historia (la música del gancho se apaga debajo).
+            if hasta is None or t + NEGRO < hasta - 0.2:
+                ult = g.secciones[si - 1].frases[-1]
+                trozos.append(Trozo(t, NEGRO, todas.index(ult), sum(1 for x in trozos if x.frase == todas.index(ult))))
+                negro = (t, t + NEGRO)
+                t += NEGRO
         inicios.append((t, sec.musica))
         for fi, f in enumerate(sec.frases):
-            loc = narradores[f.voz[idioma]].decir(f.limpio(idioma))
+            loc = narradores.get(f.voz[idioma], narradores["narrador"]).decir(f.limpio(idioma))
             extra = 0.0
             if fi == 0 and sec.tipo == "capitulo":
                 if sec.numero == min(s.numero for s in g.secciones if s.tipo == "capitulo"):
@@ -191,6 +202,8 @@ def linea_de_tiempo(g: Guion, idioma: str, narradores, hasta: float | None) -> L
                                                               f"{f.evidencia[idioma].upper()}"))
             if f.rotulo.get(idioma):
                 rotulos.append((ini, loc.duracion + PAUSA, f.rotulo[idioma].upper()))
+            if f.testigo.get(idioma):
+                rotulos.append((ini, loc.duracion + PAUSA, f"{tx['testigo']} · {f.testigo[idioma].upper()}"))
             for k, d in enumerate(partir(span)):
                 trozos.append(Trozo(t + sum(partir(span)[:k]), d, todas.index(f), k))
             t += span
@@ -221,7 +234,7 @@ def _rellenar(ln: Linea, t: float, todas) -> Linea:
 
 # ================================================================== VÍDEO
 def _render_trozo(args):
-    ruta, desde, dur, salida, semilla, n = args
+    ruta, desde, dur, salida, semilla, n, testigo = args
     rnd = random.Random(semilla)
     w, h = int(ANCHO * MARGEN) // 2 * 2, int(ALTO * MARGEN) // 2 * 2
     muestra = _leer(ruta, desde + dur / 2, w // 4, h // 4, 1)
@@ -249,8 +262,13 @@ def _render_trozo(args):
         vw, vh = w / MARGEN / z, h / MARGEN / z  # parte visible (en píxeles del clip)
         cx = w / 2 + px * (w - vw) / 2 * (0.3 + 0.7 * u)
         cy = h / 2 + py * (h - vh) / 2 * (0.3 + 0.7 * u)
-        img = encuadre(ultimo, cx, cy, vw, vh)
-        enc.stdin.write(etalonar(img, tablas).tobytes())
+        img = etalonar(encuadre(ultimo, cx, cy, vw, vh), tablas)
+        if testigo:  # testigo oculto: difuminado y a contraluz, nunca se le ve la cara
+            import cv2
+
+            img = cv2.GaussianBlur(img, (0, 0), 16)
+            img = cv2.convertScaleAbs(img, alpha=0.55, beta=0)
+        enc.stdin.write(img.tobytes())
     lector.kill()
     enc.stdin.close()
     if enc.wait() != 0:
@@ -304,13 +322,13 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,{fuente},82,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,1,0,1,4.5,2,2,120,120,{FRANJA + 70},1
+Style: Sub,{fuente},80,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,1,0,1,4.5,2,2,160,160,95,1
 Style: Grande,{fuente},84,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,2,0,1,5,3,5,160,160,0,1
 Style: Titulo,{fina},76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H50000000,0,0,0,0,100,100,16,0,1,2,3,5,100,100,0,1
 Style: Anio,{fina},46,&H0073C8FF,&H0073C8FF,&H00000000,&H50000000,0,0,0,0,100,100,22,0,1,1.6,2.5,5,100,100,0,1
 Style: Caso,{fina},88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H50000000,0,0,0,0,100,100,14,0,1,2,3,5,100,100,0,1
 Style: Evidencia,{fina},46,&H00FFFFFF,&H00FFFFFF,&H003C28FF,&H96000000,0,0,0,0,100,100,8,0,3,6,0,7,90,90,90,1
-Style: Rotulo,{fina},50,&H0073C8FF,&H0073C8FF,&H00000000,&H64000000,0,0,0,0,100,100,10,0,1,2,2.5,1,90,90,{FRANJA + 60},1
+Style: Rotulo,{fina},50,&H0073C8FF,&H0073C8FF,&H00000000,&H64000000,0,0,0,0,100,100,10,0,1,2,2.5,8,160,160,170,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -353,7 +371,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         grupos, actual = [], []
         for k, (w, c) in enumerate(palabras):
             actual.append(k)
-            if len(actual) >= 4 or w[-1:] in ".,!?…;:":
+            largo_grupo = sum(len(palabras[j][0]) + 1 for j in actual)
+            siguiente = len(palabras[k + 1][0]) if k + 1 < len(palabras) else 0
+            if len(actual) >= 4 or w[-1:] in ".,!?…;:" or largo_grupo + siguiente > 26:  # siempre una sola línea
                 grupos.append(actual)
                 actual = []
         if actual:
@@ -372,7 +392,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     else:
                         base = COLORES_ASS.get(c, "&H00E6E6E6&")
                         partes.append(f"{{\\c{base}\\alpha&H30&}}{w}{{\\r}}")
-                ev.append(f"Dialogue: 0,{_t(a)},{_t(max(b, a + 0.08))},Sub,,0,0,0,,{' '.join(partes)}")
+                fijo = f"{{\\an2\\pos({ANCHO // 2},{SUB_Y})\\q2}}"  # misma altura siempre, sin saltos
+                ev.append(f"Dialogue: 0,{_t(a)},{_t(max(b, a + 0.08))},Sub,,0,0,0,,{fijo}{' '.join(partes)}")
     return cab + "\n".join(ev) + "\n"
 
 
@@ -382,8 +403,11 @@ def _colorear(w, c):
 
 
 # ================================================================== AUDIO
-# Volumen de cada ambiente (el suspense del gancho, igual que en la prueba aprobada; el piano, más bajo).
-GANANCIA_MUSICA = {"suspense": 1.0, "intriga": 0.85, "tension": 0.8, "epico": 0.7, "emotivo": 0.45, "esperanza": 0.55}
+# Volumen de cada ambiente: todo bajito y siempre por debajo de la voz. "silencio" = solo voz.
+GANANCIA_MUSICA = {"suspense": 0.8, "intriga": 0.7, "tension": 0.7, "epico": 0.6, "emotivo": 0.6, "esperanza": 0.6,
+                   "silencio": 0.0}
+MUSICA_LIBRE, MUSICA_BAJO_VOZ = 0.38, 0.12  # nivel de la música sin voz y mientras habla
+AMBIENTE = 0.0035  # "tono de sala" casi inaudible: el vídeo nunca queda en silencio digital
 SUELO = 0.06  # durante el respiro entre músicas queda un fondo muy bajo (nunca silencio total)
 SALIDA, RESPIRO, ENTRADA = 2.6, 0.8, 2.2  # segundos: la anterior se apaga, respiro, la siguiente entra
 
@@ -418,6 +442,8 @@ def mezcla(linea: Linea, discoteca: Discoteca, musicas_previas: dict) -> tuple[n
     cues = [c for c in linea.secciones if c[0] < linea.duracion]
     anterior = None
     for k, (t0, ambiente) in enumerate(cues):
+        if ambiente == "silencio":
+            continue  # momento fuerte: solo voz (la música anterior ya se apagó despacio)
         t1 = min(cues[k + 1][0] if k + 1 < len(cues) else linea.duracion, linea.duracion)
         ultima = k == len(cues) - 1
         fin = linea.duracion if ultima else min(linea.duracion, t1 + 0.4)
@@ -437,9 +463,13 @@ def mezcla(linea: Linea, discoteca: Discoteca, musicas_previas: dict) -> tuple[n
     # La música baja mientras habla la voz (la voz siempre por encima).
     habla = np.convolve((np.abs(voz) > 0.02).astype(np.float32), np.ones(int(0.35 * SR)) / int(0.35 * SR), "same")
     habla = np.clip(habla * 3, 0, 1)
-    ganancia = 0.85 - 0.5 * habla
+    ganancia = MUSICA_LIBRE - (MUSICA_LIBRE - MUSICA_BAJO_VOZ) * habla
     final_fade = np.clip((linea.duracion - np.arange(n) / SR) / 1.5, 0, 1)
-    pista = musica * (ganancia * final_fade)[:, None] + voz[:, None]
+    ruido = np.random.default_rng(7).standard_normal((n, 2)).astype(np.float32)
+    k = np.ones(24, np.float32) / 24  # ruido suave (sin agudos), como el aire de una habitación
+    sala = np.stack([np.convolve(ruido[:, c], k, "same") for c in range(2)], axis=1)
+    sala *= AMBIENTE / (np.sqrt(np.mean(sala ** 2)) + 1e-9)
+    pista = musica * (ganancia * final_fade)[:, None] + voz[:, None] + sala
     pista = np.tanh(pista * 1.1) / np.tanh(1.1) * 0.78  # ≈ -14 LUFS, el nivel de YouTube
     return pista.astype(np.float32), list(dict.fromkeys(titulos))
 
@@ -486,7 +516,8 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
     hasta = DUR_PRUEBA if g.modo == "prueba" else None
     lineas = {}
     for i in ("en", "es"):
-        nars = {papel: Narrador(i, cache, papel) for papel in ("narrador", "sarah")}
+        papeles = ["narrador", "sarah"] + sorted({f.voz[i] for f in g.frases()} - {"narrador", "sarah"})
+        nars = {papel: Narrador(i, cache, papel) for papel in papeles}
         ppm_obj = objetivo_ppm(g, i)
         for papel, nar in nars.items():
             textos = [f.limpio(i) for f in g.frases() if f.voz[i] == papel] or [f.limpio(i) for f in g.frases()]
@@ -531,7 +562,8 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
             libre = max(0.0, info["duracion"] - tr.dur - 0.6)
             desde = 0.3 + libre * 0.35
             n = int(round((tr.inicio + tr.dur) * FPS)) - int(round(tr.inicio * FPS))  # suma exacta de fotogramas
-            trabajos.append((str(ruta), desde, tr.dur, tmp / f"t{k:04d}.mp4", hash((g.id, k)) & 0xFFFF, n))
+            testigo = tr.frase in por_frase and todas[tr.frase].es_testigo
+            trabajos.append((str(ruta), desde, tr.dur, tmp / f"t{k:04d}.mp4", hash((g.id, k)) & 0xFFFF, n, testigo))
             registro.append({"idioma": idioma, "inicio": round(tr.inicio, 2), "dur": round(tr.dur, 2),
                              "frase": todas[fi].texto["en"][:70], "clip": c.pagina or c.clave})
         with mp.get_context("fork").Pool(procesos or os.cpu_count() or 2) as pool:
@@ -551,8 +583,7 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
         mp4 = carpeta / f"{g.nombre(idioma)}.mp4"
         kbps = int(min(6000, 86e6 * 8 / ln.duracion / 1000 - 200))  # siempre por debajo de ~90 MB
         filtros = (f"tpad=stop_mode=clone:stop_duration=1,trim=duration={ln.duracion:.3f},setpts=PTS-STARTPTS,vignette=angle=PI/9:mode=forward,"
-                   f"noise=alls=5:allf=t,drawbox=x=0:y=0:w=iw:h={FRANJA}:color=black:t=fill,"
-                   f"drawbox=x=0:y=ih-{FRANJA}:w=iw:h={FRANJA}:color=black:t=fill,"
+                   f"noise=alls=5:allf=t,{_fundido_negro(ln)}"
                    f"ass={ass}:fontsdir={Path(archivo_fuente).parent},format=yuv420p")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(base), "-i", str(wav), "-map", "0:v:0", "-map", "1:a:0",
                         "-vf", filtros, "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-tune", "film",
@@ -568,6 +599,22 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
     for d in salida.values():
         d["avisos"] = avisos
     return salida
+
+
+def _fundido_negro(ln: Linea, pasos: int = 10) -> str:
+    """Fragmento de filtros: fundido a negro tras el gancho (0,5 s baja, negro, 0,5 s sube)."""
+    if not ln.negro:
+        return ""
+    a, b = ln.negro
+    rampa = 0.5
+    trozos = [f"drawbox=x=0:y=0:w=iw:h=ih:color=black@1:t=fill:enable='between(t,{a + rampa:.3f},{b - rampa:.3f})'"]
+    for k in range(pasos):
+        alfa = (k + 0.5) / pasos
+        d = rampa / pasos
+        for t0, al in ((a + k * d, alfa), (b - (k + 1) * d, alfa)):
+            trozos.append(f"drawbox=x=0:y=0:w=iw:h=ih:color=black@{al:.2f}:t=fill:"
+                          f"enable='between(t,{t0:.3f},{t0 + d - 0.001:.3f})'")
+    return ",".join(trozos) + ","
 
 
 def miniatura(mp4: Path, destino: Path, texto: str, archivo_fuente: str, seg: float = 4.0):

@@ -2,6 +2,8 @@
 
 * Narrador: en-US-AndrewNeural; en español es-US-AlonsoNeural o es-MX-JorgeNeural (la más natural).
 * Sarah y momentos clave: en-US-AvaNeural / es-MX-DaliaNeural.
+* Testigos ocultos (voces distintas): hombre en-US-ChristopherNeural / es-ES-AlvaroNeural;
+  mujer en-US-JennyNeural / es-ES-ElviraNeural.
 * Velocidad ajustada sola a unas 165 palabras por minuto.
 * Devuelve el audio de cada frase y el momento exacto de cada palabra (para los subtítulos).
 * Si Edge TTS falla, usa Piper como respaldo y lo avisa (va a ERRORES.txt sin bloquear).
@@ -22,8 +24,12 @@ import numpy as np
 SR = 48000
 # Por papel: el narrador y una voz femenina para Sarah y los momentos clave. Si hay varias candidatas,
 # `calibrar` se queda con la que suena más natural (la que menos hay que acelerar o frenar).
-VOCES = {"en": {"narrador": ["en-US-AndrewNeural"], "sarah": ["en-US-AvaNeural"]},
-         "es": {"narrador": ["es-US-AlonsoNeural", "es-MX-JorgeNeural"], "sarah": ["es-MX-DaliaNeural"]}}
+VOCES = {"en": {"narrador": ["en-US-AndrewNeural"], "sarah": ["en-US-AvaNeural"],
+                "testigo_h": ["en-US-ChristopherNeural", "en-US-GuyNeural"],
+                "testigo_m": ["en-US-JennyNeural", "en-US-MichelleNeural"]},
+         "es": {"narrador": ["es-US-AlonsoNeural", "es-MX-JorgeNeural"], "sarah": ["es-MX-DaliaNeural"],
+                "testigo_h": ["es-ES-AlvaroNeural", "es-CO-GonzaloNeural"],
+                "testigo_m": ["es-ES-ElviraNeural", "es-CO-SalomeNeural"]}}
 VOCES_RESPALDO = {"en": ["en-US-AvaNeural", "en-US-AndrewNeural"], "es": ["es-MX-JorgeNeural", "es-MX-DaliaNeural"]}
 PIPER = {"en": "en_US-ryan-high", "es": "es_MX-claude-high"}
 OBJETIVO_PPM = 165  # palabras por minuto
@@ -128,7 +134,8 @@ class Narrador:
         return hashlib.sha1(f"{voz}|{vel}|{texto}".encode()).hexdigest()[:20]
 
     def decir(self, texto: str) -> Locucion:
-        for voz in [self.voz] + [v for v in VOCES_RESPALDO[self.idioma] if v != self.voz]:
+        candidatas = [self.voz] + VOCES[self.idioma][self.papel] + VOCES_RESPALDO[self.idioma]
+        for voz in dict.fromkeys(candidatas):
             k = self._clave(texto, voz, self.velocidad)
             wav, meta = self.cache / f"{k}.f32", self.cache / f"{k}.json"
             if wav.exists() and meta.exists():

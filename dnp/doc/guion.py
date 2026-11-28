@@ -28,7 +28,10 @@ Cada frase (bloque separado por una línea en blanco):
 * pin (opcional): id de Pixabay fijo · grande: si (texto grande: miniganchos).
 * musica (opcional): aquí empieza otra música (suspense, intriga, emotivo, epico, tension, esperanza).
 * evidencia (opcional): rótulo de expediente "EVIDENCE" (facturas, extractos, notas).
-* rotulo (opcional): fecha o cifra abajo a la izquierda ("MARCH 2015 · $4,300").
+* rotulo (opcional): fecha o cifra, centrada arriba ("MARCH 2015 · $4,300").
+* testigo (opcional): quién es el testigo oculto ("neighbor"); sale "HIDDEN WITNESS · NEIGHBOR".
+  Con voz: testigo_h (hombre) o testigo_m (mujer); su plano sale a contraluz y difuminado.
+* musica: silencio = solo voz (para los momentos más fuertes).
 """
 from __future__ import annotations
 
@@ -42,15 +45,16 @@ from ..config import ErrorConfig
 IDIOMAS = ("en", "es")
 QUIEN = ("sarah", "mark", "pareja", "nadie")
 LUGARES = ("casa", "cocina", "ciudad", "oficina", "tienda")
-MUSICAS = ("suspense", "emotivo", "epico", "tension", "esperanza", "intriga")
-VOCES = ("narrador", "sarah")
+MUSICAS = ("suspense", "emotivo", "epico", "tension", "esperanza", "intriga", "silencio")
+VOCES = ("narrador", "sarah", "testigo_h", "testigo_m")
 PRODUCTOS = ("budget planner", "cash envelope wallet", "piggy bank", "Atomic Habits", "The Psychology of Money",
              "The Total Money Makeover")
 CABECERA_EN = {"id", "modo", "titulo", "expediente", "ciudad", "anio", "miniatura", "producto", "siguiente",
                "pregunta"}
 CABECERA_ES = {"titulo", "expediente", "ciudad", "miniatura", "siguiente", "pregunta", "anio"}
-CAMPOS_EN = {"texto", "voz", "clip", "objeto", "quien", "lugar", "pin", "grande", "musica", "evidencia", "rotulo"}
-CAMPOS_ES = {"texto", "voz", "evidencia", "rotulo"}
+CAMPOS_EN = {"texto", "voz", "clip", "objeto", "quien", "lugar", "pin", "grande", "musica", "evidencia", "rotulo",
+             "testigo"}
+CAMPOS_ES = {"texto", "voz", "evidencia", "rotulo", "testigo"}
 COLOR_MARCA = {"+": "verde", "-": "rojo", "!": "amarillo"}
 _MARCA = re.compile(r"\{([+\-!])([^{}]+)\}")
 
@@ -69,6 +73,11 @@ class Frase:
     musica: str | None = None
     evidencia: dict = field(default_factory=dict)
     rotulo: dict = field(default_factory=dict)
+    testigo: dict = field(default_factory=dict)  # idioma -> quién es ("neighbor"): rótulo HIDDEN WITNESS
+
+    @property
+    def es_testigo(self) -> bool:
+        return bool(self.testigo) or self.voz.get("en", "").startswith("testigo")
 
     def limpio(self, idioma: str) -> str:
         return _MARCA.sub(lambda m: m.group(2), self.texto[idioma]).strip()
@@ -219,7 +228,7 @@ def leer(texto_en: str, texto_es: str, ruta: Path | str = "") -> Guion:
                 errores.append(f"{n}: 'lugar' debe ser {', '.join(LUGARES)}.")
             voz = {"en": _clave(c.get("voz", "narrador")), "es": _clave(ce.get("voz") or c.get("voz", "narrador"))}
             if any(v not in VOCES for v in voz.values()):
-                errores.append(f"{n}: 'voz' debe ser narrador o sarah.")
+                errores.append(f"{n}: 'voz' debe ser narrador, sarah, testigo_h (hombre) o testigo_m (mujer).")
             musica = c.get("musica")
             if musica and musica not in MUSICAS:
                 errores.append(f"{n}: 'musica' debe ser una de: {', '.join(MUSICAS)}.")
@@ -233,6 +242,7 @@ def leer(texto_en: str, texto_es: str, ruta: Path | str = "") -> Guion:
                 seccion=len(secciones), voz=voz, musica=musica,
                 evidencia={k: v for k, v in (("en", c.get("evidencia")), ("es", ce.get("evidencia") or c.get("evidencia"))) if v},
                 rotulo={k: v for k, v in (("en", c.get("rotulo")), ("es", ce.get("rotulo") or c.get("rotulo"))) if v},
+                testigo={k: v for k, v in (("en", c.get("testigo")), ("es", ce.get("testigo") or c.get("testigo"))) if v},
             ))
         secciones.append(sec)
     ident = cab_en.get("id") or ""

@@ -57,7 +57,9 @@ DESENTONA = {"abandoned", "ruin", "ruins", "destroyed", "dirty", "decay", "horro
              "korea", "korean", "seoul", "japan", "japanese", "tokyo", "china", "chinese", "hong kong", "asia", "asian",
              "india", "thailand", "vietnam", "taiwan", "bangkok", "shanghai", "beijing", "singapore", "dubai",
              # Animales: "bill" también es el pico de un pájaro.
-             "bird", "birds", "animal", "animals", "wildlife", "feeder"}
+             "bird", "birds", "animal", "animals", "wildlife", "feeder",
+             # Lo que dice la voz, tal cual: un coche familiar nunca es un taxi.
+             "taxi", "cab", "yellow cab", "white mug", "white cup"}
 # Objetos que llaman la atención: si la frase no los pide, el clip no encaja (p. ej. "notebook" no es un portátil).
 LLAMATIVOS = {"laptop", "computer", "keyboard", "smartphone", "phone", "tablet", "car", "dog", "cat", "baby"}
 

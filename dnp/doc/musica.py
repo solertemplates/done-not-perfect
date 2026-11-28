@@ -16,14 +16,14 @@ import numpy as np
 
 SR = 48000
 URL = "https://incompetech.com/music/royalty-free/mp3-royaltyfree/{}.mp3"
-CANCIONES = {
-    "suspense": ["Hitman", "Volatile Reaction", "Long Note Three", "Dark Times", "Ossuary 6 - Air"],
-    "intriga": ["Cipher", "Sneaky Snitch", "Investigations", "Hitman"],
-    "emotivo": ["Heartwarming", "Dreams Become Real", "Inspired", "Touching Moments Two - Higher"],
-    "epico": ["Crossing the Chasm", "Ascending the Vale", "Impact Prelude", "Rising Tide", "Heroic Age"],
-    "tension": ["Volatile Reaction", "Long Note Four", "Darkest Child", "Hitman"],
-    "esperanza": ["Inspired", "Heartwarming", "Dreams Become Real", "Ascending the Vale"],
-}
+# Serio, son finanzas y hábitos. Nada alegre, nada gracioso, nada de golpes de terror ni gongs.
+MISTERIO = ["Long Note Three", "Long Note Four", "Dark Times", "Long Note Two", "Long Note One", "Unanswered Questions",
+            "Lightless Dawn", "Ghost Story", "Sad Trio", "Ossuary 6 - Air"]  # intriga y problemas: cuerdas suaves
+PIANO = ["Heartwarming", "Touching Moments Two - Higher", "Touching Moments Four - Melody", "Gymnopedie No 1",
+         "Meditation Impromptu 01", "Meditation Impromptu 02", "Clean Soul", "Rains Will Fall",
+         "Peaceful Desolation"]  # logros y ahorro: piano lento de balada, pocas notas
+CANCIONES = {"suspense": MISTERIO, "intriga": MISTERIO, "tension": MISTERIO,
+             "emotivo": PIANO, "esperanza": PIANO, "epico": PIANO}
 
 
 def credito(titulo: str) -> str:

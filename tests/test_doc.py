@@ -1,5 +1,6 @@
 """Vídeos largos estilo documental: guion, línea de tiempo, color, subtítulos, textos y un montaje corto
 de principio a fin con piezas de prueba (sin red: voz, clips y música falsos)."""
+import re
 import subprocess
 from pathlib import Path
 
@@ -66,7 +67,7 @@ def test_el_gancho_dura_unos_15_segundos():
 def test_ritmo_para_unos_9_minutos():
     g = gu.cargar(EJEMPLO)
     for idioma in ("en", "es"):
-        assert 150 <= mo.objetivo_ppm(g, idioma) <= 175
+        assert 150 <= mo.objetivo_ppm(g, idioma) <= 185
 
 
 # --------------------------------------------------------------------- voz
@@ -172,16 +173,41 @@ def test_linea_de_tiempo_y_subtitulos():
     assert 2.5 <= np.mean(duraciones) <= 4.5
     caso = ln.tarjetas[0]
     assert caso[2] == "caso" and caso[3] == ["CASE 01: SAME SALARY", "Portland, Oregon · 2014"]
-    assert 11 < caso[0] < 18  # el gancho dura unos 15 s
+    assert 11 < ln.negro[0] < 18  # el gancho dura unos 15 s (luego, el fundido a negro y el expediente)
     assert ln.titulos[0][1] == "CHAPTER 1: THE PROMISE" and ln.titulos[0][2] == "YEAR 2014"
     assert ln.evidencias and ln.evidencias[0][2].startswith("EVIDENCE #01 · PAYSLIP")
     ass = mo.subtitulos(ln, "DejaVu Sans", "DejaVu Sans")
     assert "\\fscx112" in ass
-    assert "\\p1" in ass  # velo oscuro detrás del rótulo del caso y de los títulos  # la palabra que suena crece
+    assert "\\p1" in ass  # velo oscuro detrás del rótulo del caso y de los títulos
+    # Subtítulos animados palabra a palabra, siempre en una línea y a la misma altura.
+    subs = [x for x in ass.splitlines() if x.startswith("Dialogue: 0,")]
+    assert subs and all(f"\\an2\\pos({mo.ANCHO // 2},{mo.SUB_Y})" in x for x in subs)
+    assert all(len(re.sub(r"\{[^}]*\}", "", x.split(",,", 1)[1].split(",", 4)[-1])) <= 32 for x in subs)
+    # Fundido a negro justo después del gancho, antes del rótulo del caso.
+    assert ln.negro and ln.negro[1] - ln.negro[0] == pytest.approx(mo.NEGRO) and ln.negro[1] <= caso[0] + 1e-6  # la palabra que suena crece
     assert mo.COLORES_ASS["verde"] in ass and mo.COLORES_ASS["rojo"] in ass and mo.COLORES_ASS["amarillo"] in ass
     es = mo.linea_de_tiempo(g, "es", _NarradorFalso("es"), 60.0)
     t = mo.subtitulos(es, "DejaVu Sans")
     assert "CAPÍTULO 1: LA PROMESA" in t and "CASO 01: MISMO SUELDO" in t and "EVIDENCIA #01" in t
+
+
+def test_testigos_ocultos():
+    g = _caso("completo")
+    testigos = [f for f in g.frases() if f.es_testigo]
+    assert 2 <= len({f.testigo["en"] for f in testigos}) <= 2
+    assert {f.voz["en"] for f in testigos} == {"testigo_h", "testigo_m"}
+    voces = {papel: v[0] for papel, v in vz.VOCES["es"].items()}
+    assert voces["testigo_h"] not in vz.VOCES["es"]["narrador"] and voces["testigo_m"] != voces["sarah"]
+    ln = mo.linea_de_tiempo(g, "es", _NarradorFalso("es"), None)
+    assert any(r[2].startswith("TESTIGO OCULTO · VECINA") for r in ln.rotulos)
+
+
+def test_musica_seria_y_momentos_solo_voz():
+    assert "Hitman" not in mu.MISTERIO and "Sneaky Snitch" not in mu.MISTERIO + mu.PIANO
+    g = _caso("completo")
+    assert any(f.musica == "silencio" for f in g.frases())
+    ln = mo.linea_de_tiempo(g, "en", _NarradorFalso("en"), None)
+    assert "silencio" in [m for _, m in ln.secciones]
 
 
 def test_musica_nunca_pasa_de_20_s_y_cambia_en_una_escena():

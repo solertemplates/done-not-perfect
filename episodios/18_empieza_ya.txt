@@ -1,0 +1,6 @@
+plantilla: martillos
+gancho: Same nails. Same day.
+cierre: Start > Wait
+leccion: You don't need perfect. You need to start.
+etiqueta_arriba: START
+etiqueta_abajo: WAIT

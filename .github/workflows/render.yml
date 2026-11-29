@@ -5,7 +5,7 @@ name: Render episodio
 #   renderiza SOLO esos y guarda el MP4, la miniatura y los textos en videos/
 #   (o videos/ERRORES.txt si algo está mal; cada tipo tiene su apartado y no bloquea al otro);
 # - en los pull requests: pasa los tests y comprueba todo (sin publicar nada).
-# También se puede lanzar a mano desde Actions (vacío = todos los Shorts y los largos que falten).
+# También se puede lanzar a mano desde Actions (vacío = todos los Shorts y los largos que falten o fallaron).
 on:
   push:
     branches: [main]
@@ -121,7 +121,7 @@ jobs:
     # si un largo falla, los Shorts siguen. En los pull requests se hace solo la prueba de 60 s y se sube
     # a la rama previews-largo (no a main) para revisarla.
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 330  # varios casos de 9 min seguidos (unos 50 min cada uno)
     env:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -164,12 +164,15 @@ jobs:
         run: |
           if [ "$EVENTO" = "push" ] && [ -n "$ANTES" ] && [ "$ANTES" != "0000000000000000000000000000000000000000" ]; then
             git diff --name-only --diff-filter=AMR "$ANTES" "$GITHUB_SHA" -- 'episodios_largos/*.txt' > largos.txt
+            # Y los casos sin vídeo o que fallaron la última vez (si GitHub canceló un render en cola, no se pierde).
+            python -m dnp.doc --pendientes >> largos.txt || true
+            sort -u largos.txt -o largos.txt
           elif [ "$EVENTO" = "workflow_dispatch" ] && [ -n "$ENTRADA" ]; then
             echo "$ENTRADA" | grep '^episodios_largos/' > largos.txt || true
           elif [ "$EVENTO" = "pull_request" ]; then
             ls episodios_largos/*.txt 2>/dev/null > largos.txt || true
           else
-            : > largos.txt
+            python -m dnp.doc --pendientes > largos.txt || true  # a mano y vacío: los que falten o fallaron
           fi
           echo "Vídeos largos:"; cat largos.txt
 

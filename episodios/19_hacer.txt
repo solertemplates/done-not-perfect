@@ -1,0 +1,5 @@
+plantilla: paneles
+paneles: WISHING, PLANNING, WAITING, DOING
+gancho: Four ways to start.
+cierre: Doing wins
+leccion: Plans don't break rocks. Hits do.

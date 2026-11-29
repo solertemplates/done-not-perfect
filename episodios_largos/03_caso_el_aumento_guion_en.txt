@@ -1,7 +1,6 @@
 # CASE 03 — Nina and Omar. Money Cases. Fictional story, dramatized for educational purposes.
-# DRAFT (modo: borrador): it is validated but not rendered. Expand to ~1,300 words and set modo: completo.
 id: caso03_el_aumento
-modo: borrador
+modo: completo
 titulo: The Raise That Made Her Poorer
 expediente: CASE 03: THE RAISE
 ciudad: Denver, Colorado
@@ -15,26 +14,26 @@ pregunta: He inherited fifty thousand dollars. Eighteen months later, it was gon
 == GANCHO
 musica: suspense
 
-texto: Denver, 2019. A nurse earning {+more than ever}…
-clip: denver aerial | city aerial drone
+texto: Denver, 2019. 3 a.m. A nurse earning {+more than ever}…
+clip: denver aerial night | city aerial night
 quien: nadie
 lugar: ciudad
 rotulo: DENVER · 2019
 
 texto: …opens her bank app and sees {-two hundred dollars}.
-clip: phone screen hand | smartphone screen
+clip: phone screen hand night | smartphone screen
 objeto: phone | smartphone | mobile
 quien: nadie
 lugar: casa
 
-texto: Her colleague earns {!less}. And he has a year of savings.
+texto: Her colleague earns {!less}, and has a year saved.
 clip: hospital corridor | hospital building
 quien: nadie
 lugar: oficina
 
-texto: The thief in this case never broke a window. It walked in through the front door.
+texto: The thief in this case broke no window. It walked in the front door.
 clip: front door house | door
-objeto: door
+objeto: door | front door
 quien: nadie
 lugar: casa
 
@@ -42,32 +41,88 @@ lugar: casa
 == CAPITULO 1 | THE PROMOTION | 2017
 musica: intriga
 
-texto: 2017. Nina and Omar worked nights at the same hospital.
+texto: To understand this case, we go back to the spring of 2017.
+clip: city sunrise | sunrise city aerial
+quien: nadie
+lugar: ciudad
+rotulo: DENVER · APRIL 2017
+
+texto: Nina and Omar worked the night shift at the same hospital in Denver.
 clip: hospital building night | hospital building
 quien: nadie
 lugar: oficina
-rotulo: DENVER · 2017
 
-texto: Same shifts. Same tired coffee at four in the morning.
+texto: Same shifts. Same tired coffee at four in the morning. Same old cars in the staff parking lot.
 clip: coffee cup night | coffee cup
-objeto: coffee | coffee cup | cup
+objeto: coffee cup | coffee | cup
 quien: nadie
 lugar: cocina
 
-texto: Then Nina got promoted: {+eighteen thousand dollars more a year}.
+texto: Both earned about sixty thousand dollars a year. Both rented small apartments across town.
+clip: apartment building exterior evening | apartment building
+quien: nadie
+lugar: ciudad
+evidencia: NURSE SALARY · $60,000 / YEAR
+
+texto: Nina had grown up with little. She paid for nursing school with loans and double shifts.
+clip: nurse studying books | medical books desk
+quien: nadie
+lugar: oficina
+
+texto: For years, she said no to everything. Trips, dinners, new clothes. {!Always later}.
+clip: rain window evening | raindrops window
+quien: nadie
+lugar: casa
+
+texto: Omar had grown up with even less. He watched his parents lose their home when he was twelve.
+clip: old house exterior | house front door
+objeto: house | home
+quien: nadie
+lugar: ciudad
+
+texto: He never forgot the sound of his mother counting bills at the kitchen table.
+clip: counting money dollars | dollar bills money
+objeto: money | dollars | dollar | cash
+quien: nadie
+lugar: cocina
+
+texto: Then, in April, Nina got the call every nurse dreams of. A promotion. Charge nurse.
+clip: phone ringing | smartphone call
+objeto: phone | smartphone | mobile
+quien: nadie
+lugar: casa
+
+texto: {+Eighteen thousand dollars more a year}. Almost one and a half thousand more every month.
 clip: documents desk | paperwork desk
-objeto: documents | paper | paperwork
+objeto: documents | paper | paperwork | letter
 quien: nadie
 lugar: casa
 evidencia: PROMOTION LETTER · +$18,000 / YEAR
 
-texto: She celebrated. She deserved it. Nobody in this case is the villain.
+texto: She celebrated with her sister that weekend. She deserved it. She had worked for it for years.
 clip: celebration toast glasses | champagne toast
 objeto: glasses | champagne | toast
 quien: nadie
 lugar: ciudad
+musica: emotivo
 
-texto: But that same month, something {!quietly} started to change.
+texto: Let's be clear: nobody in this case is the villain. Not Nina. Not her raise.
+clip: city skyline evening | skyline evening
+quien: nadie
+lugar: ciudad
+
+texto: Omar got a raise too that year. A smaller one: {+four hundred dollars a month}.
+clip: man walking city street | man walking street
+quien: mark
+lugar: ciudad
+musica: intriga
+
+texto: Same hospital. Same year. Two raises. And two completely different ideas of what a raise is for.
+clip: hospital corridor | hospital hallway
+quien: nadie
+lugar: oficina
+
+texto: But that same month, something in Nina's life started to change. {!Quietly}.
 clip: city night traffic | city traffic night
 quien: nadie
 lugar: ciudad
@@ -78,49 +133,138 @@ musica: tension
 == CAPITULO 2 | THE CREEP | 2018
 musica: tension
 
-texto: First, a nicer apartment. {-Four hundred more} a month. “I can afford it now.”
+texto: First, a nicer apartment. Closer to the hospital. {-Four hundred more a month}.
 clip: modern apartment interior | apartment interior
 quien: nadie
 lugar: casa
 rotulo: RENT · +$400 / MONTH
 
-texto: Then a lease on a new car.
-clip: new car interior | suv car
-objeto: car | suv
+texto: “I can afford it now,” she told her sister. And it was true. That month.
+voz: sarah
+clip: woman walking city evening | woman walking street
+quien: sarah
+lugar: ciudad
+
+texto: Then her old car started making noises. So she leased a new one. {-Four hundred and fifty a month}.
+clip: new suv | suv car | family car
+objeto: suv | family car
 quien: nadie
 lugar: tienda
+evidencia: CAR LEASE · $450 × 36 MONTHS
 
-texto: Then gym, streaming, meal kits, a cleaner. Each one, a small monthly payment.
-clip: pile of bills | bills invoices
-objeto: bills | bill | invoice
+texto: Then the small things. A gym near the new apartment. Three streaming services. Meal kits after long shifts.
+clip: food delivery bag | delivery food door
+objeto: delivery | food delivery
 quien: nadie
 lugar: casa
 
+texto: A cleaner every two weeks. Because she was tired. Because she earned it.
+clip: cleaning living room | clean living room interior
+quien: nadie
+lugar: casa
+
+texto: None of it felt like spending. It felt like {!finally catching up} on everything she had denied herself.
+clip: city skyline evening | skyline evening
+quien: nadie
+lugar: ciudad
+
+texto: And that is exactly why it's so dangerous. Lifestyle inflation never feels like a mistake. {!It feels like a reward}.
+clip: shop window display | store shelves | retail store interior
+quien: nadie
+lugar: tienda
+
+texto: Each one, a small monthly payment. Each one, completely reasonable on its own.
+clip: pile of bills | bills invoices
+objeto: bills | invoice | invoices
+quien: nadie
+lugar: casa
+
+texto: By the end of 2018, almost the entire raise was gone. {-Every month}.
+clip: calculator hands | calculator
+objeto: calculator
+quien: nadie
+lugar: casa
+rotulo: DECEMBER 2018 · +$1,500 IN · −$1,480 OUT
+
 texto: Economists call it {-lifestyle inflation}. Investigators call it a slow leak.
-clip: water drop leak | dripping faucet
-objeto: faucet | water drop | drop
+clip: dripping faucet | water drop faucet
+objeto: faucet | tap | drop
 quien: nadie
 lugar: cocina
 
-texto: Omar got a smaller raise. And he did something odd with it: {+nothing}.
-clip: man walking city street | man walking street
+texto: You never hear it. You never see it. You only notice when the water is already on the floor.
+clip: rain window evening | raindrops window
+quien: nadie
+lugar: casa
+
+texto: “I was the one who helped her move into the new apartment.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+musica: intriga
+testigo: Nina's sister
+
+texto: “It was beautiful. Big windows. And I remember thinking: she's finally living like she deserves.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+testigo: Nina's sister
+
+texto: “Nobody warned us that {!earning more and keeping more are two completely different skills}.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+testigo: Nina's sister
+
+texto: And Omar? Omar did something that made no sense to anyone.
+clip: man walking park morning | man walking morning
 quien: mark
 lugar: ciudad
-musica: intriga
+musica: emotivo
 
-texto: He kept his old apartment. And he sent the whole raise to savings, {+automatically}.
+texto: He kept his old apartment. He kept his old car. And he sent the whole raise to savings, {+automatically}.
 clip: online banking phone | smartphone banking app
 objeto: phone | smartphone | mobile
 quien: nadie
 lugar: casa
+evidencia: AUTO TRANSFER · $400 / MONTH
 
-texto: Then he did something even stranger: he went back to {+cash envelopes}.
+texto: “If I never see the money,” he once said, “{+I never miss it}.”
+clip: man looking window | man office window city
+quien: mark
+lugar: oficina
+
+texto: Then he went back to something his grandmother used to do: {+cash envelopes}.
 clip: cash envelope money | envelopes money
-objeto: envelope | envelopes | cash
+objeto: envelope | envelopes
 quien: nadie
 lugar: casa
 
-texto: But one night in 2019, a {!phone call} tested both of them.
+texto: Groceries. Gas. Fun. One envelope each. When an envelope was empty, that category was done for the month.
+clip: cash envelope money | envelopes money
+objeto: envelope | envelopes
+quien: nadie
+lugar: casa
+
+texto: Some colleagues joked that he lived like a student. He just smiled.
+clip: hospital corridor | hospital hallway
+quien: nadie
+lugar: oficina
+
+texto: He wasn't living badly. He went out. He traveled once a year. He just lived on the old salary.
+clip: man walking park morning | man walking morning
+quien: mark
+lugar: ciudad
+
+texto: And every month, the gap between his income and his life became {+his freedom}.
+clip: sunrise city aerial | city sunrise
+quien: nadie
+lugar: ciudad
+
+texto: Then one night in 2019, a {!phone call} tested both of them at the same time.
 clip: phone ringing night | smartphone night
 objeto: phone | smartphone | mobile
 quien: nadie
@@ -132,34 +276,117 @@ musica: suspense
 == CAPITULO 3 | THE CALL | 2019
 musica: tension
 
-texto: Nina's car broke down on the highway. The repair: {-two thousand four hundred}.
-clip: car broken down highway | car repair garage
-objeto: car | garage
+texto: October 2019. Nina's new car broke down on the highway, on her way to a night shift.
+clip: car broken down highway | car hazard lights night
+objeto: car
 quien: nadie
 lugar: ciudad
+rotulo: OCTOBER 2019
+
+texto: The damage wasn't covered by the lease. The repair: {-two thousand four hundred dollars}.
+clip: car repair garage | mechanic garage
+objeto: garage | car repair
+quien: nadie
+lugar: tienda
 evidencia: REPAIR INVOICE · $2,400
 
-texto: She earned more than ever. And she had {-two hundred dollars} in the bank.
-clip: phone screen hand | smartphone screen
+texto: “I've fixed cars for thirty years. I can tell who's going to pay cash and who's going to cry.”
+voz: testigo_h
+clip: silhouette man sitting table window | man sitting table backlight
+quien: nadie
+lugar: oficina
+testigo: Mechanic, Denver
+
+texto: “She was a nurse. A charge nurse. Good job. And she asked me if she could pay in installments.”
+voz: testigo_h
+clip: silhouette man sitting table window | man sitting table backlight
+quien: nadie
+lugar: oficina
+testigo: Mechanic, Denver
+
+texto: “I see it every week. {!A big paycheck doesn't mean a big cushion}. Usually it means a big payment.”
+voz: testigo_h
+clip: silhouette man sitting table window | man sitting table backlight
+quien: nadie
+lugar: oficina
+testigo: Mechanic, Denver
+
+texto: That night, in the hospital parking lot, Nina opened her bank app.
+clip: empty parking lot night | parking lot night
+objeto: parking lot | parking
+quien: nadie
+lugar: ciudad
+musica: silencio
+
+texto: She earned more than ever. And she had {-two hundred dollars} in her account.
+clip: phone screen hand night | smartphone screen
 objeto: phone | smartphone | mobile
 quien: nadie
 lugar: casa
+rotulo: BALANCE · $200
 
-texto: The repair went on the credit card. {!At twenty-four percent}.
+texto: The repair went on the credit card. {!At twenty-four percent interest}.
 clip: credit card payment | credit card
 objeto: credit card | card
 quien: nadie
 lugar: casa
 
-texto: The same month, Omar's water heater died. He opened an envelope and paid. {+Done}.
-clip: cash envelope money | envelopes money
-objeto: envelope | envelopes | cash
+texto: She didn't sleep that night. She did the math between patients, on the back of a chart.
+clip: hospital corridor night | hospital hallway
+quien: nadie
+lugar: oficina
+
+texto: Paying the minimum, that repair would take her {-more than three years} to clear.
+clip: calculator hands | calculator
+objeto: calculator
+quien: nadie
+lugar: casa
+rotulo: MINIMUM PAYMENT · 3+ YEARS
+
+texto: The same month, Omar's water heater died in the middle of winter.
+clip: water heater | boiler
+objeto: water heater | boiler
 quien: nadie
 lugar: casa
 musica: emotivo
 
-texto: The raise never made Nina poorer. {-Spending all of it} did.
-clip: rain window evening | raindrops window
+texto: He opened an envelope marked “emergencies”, called a plumber, and paid. {+Done}.
+clip: cash envelope money | envelopes money
+objeto: envelope | envelopes
+quien: nadie
+lugar: casa
+
+texto: He went back to work the next night. No stress. No interest. No call to his bank.
+clip: hospital building night | hospital building
+quien: nadie
+lugar: oficina
+
+texto: Same city. Same month. Same kind of bad luck. One became a debt. The other became a receipt.
+clip: receipt paper | paper receipt
+objeto: receipt
+quien: nadie
+lugar: casa
+
+texto: Emergencies aren't rare. Cars break. Heaters die. People get sick. {!The only question is whether you're ready}.
+clip: rain window night city lights | rainy window night
+quien: nadie
+lugar: ciudad
+
+texto: Here is the clue investigators kept coming back to.
+clip: magnifying glass documents | magnifying glass paper
+objeto: magnifying glass | magnifier
+quien: nadie
+lugar: casa
+musica: intriga
+
+texto: The raise never made Nina poorer. {-Spending all of it, automatically,} did.
+clip: rain window night city lights | rainy window night
+quien: nadie
+lugar: ciudad
+
+texto: And the decision that saved Omar wasn't a sacrifice. It was a setting. One automatic transfer.
+clip: online banking phone | smartphone banking app
+objeto: phone | smartphone | mobile
 quien: nadie
 lugar: casa
 
@@ -170,34 +397,194 @@ quien: nadie
 lugar: ciudad
 musica: esperanza
 
+texto: A week later, Nina did something she had never done. She asked Omar for help.
+clip: hospital corridor | hospital hallway
+quien: nadie
+lugar: oficina
+grande: si
+musica: suspense
 
-== CAPITULO 4 | THE RULE | 2021
-musica: esperanza
 
-texto: Nina asked Omar for his secret. He wrote one rule on a napkin.
+== CAPITULO 4 | THE RULE | 2020
+musica: intriga
+
+texto: The hospital cafeteria. Four in the morning. Two coffees.
+clip: coffee cup table | two coffee cups table
+objeto: coffee cup | coffee | cup
+quien: nadie
+lugar: cocina
+rotulo: JANUARY 2020
+
+texto: She expected a lecture. Instead, Omar took a napkin and wrote one rule.
 clip: writing on napkin | handwriting paper
 objeto: napkin | paper
 quien: nadie
+lugar: casa
+
+texto: “{+Half of every raise belongs to the future you}. The other half, enjoy it. {+Guilt-free}.”
+clip: handwriting paper | writing on paper
+objeto: paper | napkin
+quien: nadie
+lugar: casa
+musica: silencio
+evidencia: NAPKIN · “HALF OF EVERY RAISE”
+
+texto: That's it. No spreadsheet. No guilt. Just a line between today and tomorrow.
+clip: sunrise window | morning light window
+quien: nadie
+lugar: casa
+musica: esperanza
+
+texto: Nina went home and opened every bill on the kitchen table.
+clip: pile of bills | bills invoices
+objeto: bills | invoice | invoices
+quien: nadie
 lugar: cocina
 
-texto: “{+Half of every raise is for the future you}.”
-voz: sarah
-clip: handwriting notebook | writing journal pen
-objeto: notebook | journal | paper
+texto: For the first time, she wrote down where every dollar of that raise had gone. It took her two hours.
+clip: writing list paper | handwriting list
+objeto: list | paper
 quien: nadie
 lugar: casa
 
-texto: She gave up the car lease. She kept the apartment, but cut the rest.
-clip: woman walking city evening | woman walking street
-quien: sarah
-lugar: ciudad
+texto: She kept the apartment. She loved it, and that was allowed.
+clip: modern apartment interior | apartment interior
+quien: nadie
+lugar: casa
 
-texto: 2021. Nina's emergency fund: {+six thousand dollars}. For the first time in her life.
+texto: But she gave back the leased car and bought a used one, {+paid in cash}.
+clip: used car | old car parked | family car parked
+objeto: used car | old car | family car
+quien: nadie
+lugar: ciudad
+evidencia: BILL OF SALE · USED CAR · $7,000 CASH
+
+texto: She cancelled two of the three streaming services. She cooked on her days off.
+clip: woman cooking kitchen | cooking vegetables kitchen
+quien: sarah
+lugar: cocina
+
+texto: And she set up the same thing Omar had: {+an automatic transfer, the day after payday}.
+clip: online banking phone | smartphone banking app
+objeto: phone | smartphone | mobile
+quien: nadie
+lugar: casa
+
+texto: First, she paid off the card. Then, she started an emergency fund. Slowly.
 clip: coin jar | jar coins savings
 objeto: jar | coin jar
 quien: nadie
 lugar: cocina
-rotulo: 2021 · +$6,000
+
+texto: It took her eleven months to clear the card. Eleven months of the same transfer, on the same day.
+clip: credit card | credit card payment
+objeto: credit card | card
+quien: nadie
+lugar: casa
+rotulo: NOVEMBER 2020 · CARD $0
+
+texto: Then the money that used to go to interest started going {+to her}.
+clip: dollar bills money | counting money dollars
+objeto: money | dollars | dollar | cash
+quien: nadie
+lugar: casa
+
+texto: Some months she slipped. A dinner too many. A dress she didn't need. {!It wasn't perfect}.
+clip: shopping bags | shopping bags store
+objeto: shopping bags | shopping bag
+quien: nadie
+lugar: tienda
+
+texto: But the transfer kept going, every single payday. {+Done, not perfect}.
+clip: calendar pages | calendar
+objeto: calendar
+quien: nadie
+lugar: casa
+
+texto: “She called me the day the card hit zero. She was crying. The good kind.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+testigo: Nina's sister
+
+texto: “If I could tell everyone one thing, it's this: {+the moment you get a raise, decide where it goes before you get used to it}.”
+voz: testigo_m
+clip: silhouette woman sitting sofa window | woman sitting sofa backlight
+quien: nadie
+lugar: casa
+testigo: Nina's sister
+
+texto: So where are they today? The final pages of this file are from the end of 2022.
+clip: documents folder | file folder documents
+objeto: folder | documents | file
+quien: nadie
+lugar: casa
+grande: si
+musica: suspense
+
+
+== CAPITULO 5 | THE VERDICT | 2022
+musica: esperanza
+
+texto: December 2022. Nina's emergency fund: {+nine thousand dollars}. For the first time in her life.
+clip: coin jar | jar coins savings
+objeto: jar | coin jar
+quien: nadie
+lugar: cocina
+rotulo: DECEMBER 2022 · +$9,000
+
+texto: Her credit card: zero. Her car: old, paid for, and running fine.
+clip: used car | old car parked
+objeto: used car | old car
+quien: nadie
+lugar: ciudad
+
+texto: Omar? {+More than a year of expenses saved}, and a down payment for a small house growing every month.
+clip: small house exterior | house front door
+objeto: house | home
+quien: nadie
+lugar: ciudad
+
+texto: He still uses envelopes. He says they're the most boring thing he owns, and {+the most valuable}.
+clip: cash envelope money | envelopes money
+objeto: envelope | envelopes
+quien: nadie
+lugar: casa
+musica: emotivo
+
+texto: Two nurses. The same hospital. The same city.
+clip: denver aerial | city aerial drone
+quien: nadie
+lugar: ciudad
+
+texto: Nina still has the napkin. It's framed, on the wall next to her front door.
+clip: picture frame wall | frame on wall
+objeto: frame | picture frame
+quien: nadie
+lugar: casa
+
+texto: “Every time I leave the house,” she says, “I remember {+who my raise is for}.”
+voz: sarah
+clip: woman walking city evening | woman walking street
+quien: sarah
+lugar: ciudad
+
+texto: The difference between them was never how much they earned.
+clip: hospital building | hospital building exterior
+quien: nadie
+lugar: oficina
+
+texto: It was {+what they did with the next dollar}. The very first month after the raise.
+clip: dollar bills money | counting money dollars
+objeto: money | dollars | dollar | cash
+quien: nadie
+lugar: casa
+
+texto: Because more money doesn't fix money problems. {+Habits do}.
+clip: woman walking park sunset | woman walking beach sunset
+quien: sarah
+lugar: ciudad
 
 
 == FINAL
@@ -209,19 +596,30 @@ objeto: folder | documents | file
 quien: nadie
 lugar: casa
 
+texto: Decide where your next raise goes {+before} it arrives. Half for today. Half for the future you.
+clip: walking feet road | footsteps road
+quien: nadie
+lugar: ciudad
+
 texto: Not in a day. Not in a month. But with {+consistency and discipline}, it happens.
 voz: sarah
 clip: sunset city aerial | city sunset aerial
 quien: nadie
 lugar: ciudad
 
-texto: Next case: a man inherits {!fifty thousand dollars}.
+texto: Has a raise ever disappeared on you without a trace? Tell us in the comments.
+clip: coffee cup table | coffee cup
+objeto: coffee cup | coffee | cup
+quien: nadie
+lugar: cocina
+
+texto: Next case: a man inherits {!fifty thousand dollars} from his grandfather.
 clip: city street night | city traffic night
 quien: nadie
 lugar: ciudad
 musica: suspense
 
-texto: Eighteen months later, {-it's all gone}.
+texto: Eighteen months later, {-it's all gone}. Nobody stole it. So who took it?
 clip: city aerial night | skyline aerial night
 quien: nadie
 lugar: ciudad

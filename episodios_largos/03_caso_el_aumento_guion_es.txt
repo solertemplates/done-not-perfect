@@ -1,5 +1,5 @@
 # CASO 03 — Nina y Omar. Casos de dinero (Un rato con Rene). Historia ficticia, dramatizada con fines educativos.
-# BORRADOR: solo se valida. Cambia el modo en el guion en inglés cuando esté listo.
+# Aquí va solo el texto; lo que se ve sale del guion en inglés, frase a frase.
 titulo: El aumento que la hizo más pobre
 expediente: CASO 03: EL AUMENTO
 ciudad: Denver, Colorado
@@ -10,85 +10,237 @@ pregunta: Heredó cincuenta mil dólares. Dieciocho meses después, no quedaba n
 
 == GANCHO
 
-texto: Denver, 2019. Una enfermera que gana {+más que nunca}…
+texto: Denver, 2019. Las tres de la madrugada. Una enfermera que gana {+más que nunca}…
 rotulo: DENVER · 2019
 
 texto: …abre la app del banco y ve {-doscientos dólares}.
 
-texto: Su compañero gana {!menos}. Y tiene un año de ahorros.
+texto: Su compañero gana {!menos}, y tiene un año ahorrado.
 
-texto: El ladrón de este caso nunca rompió una ventana. Entró por la puerta principal.
+texto: El ladrón de este caso no rompió ninguna ventana. Entró por la puerta.
 
 
 == CAPITULO 1 | EL ASCENSO | 2017
 
-texto: 2017. Nina y Omar hacían el turno de noche en el mismo hospital.
-rotulo: DENVER · 2017
+texto: Para entender este caso, volvemos a la primavera de 2017.
+rotulo: DENVER · ABRIL 2017
 
-texto: Los mismos turnos. El mismo café cansado a las cuatro de la mañana.
+texto: Nina y Omar hacían el turno de noche en el mismo hospital de Denver.
 
-texto: Entonces ascendieron a Nina: {+dieciocho mil dólares más al año}.
+texto: Los mismos turnos. El mismo café cansado a las cuatro de la mañana. Los mismos coches viejos en el aparcamiento.
+
+texto: Los dos ganaban unos sesenta mil dólares al año. Los dos alquilaban pisos pequeños al otro lado de la ciudad.
+evidencia: SUELDO DE ENFERMERÍA · 60.000 $ / AÑO
+
+texto: Nina había crecido con poco. Se pagó la escuela de enfermería con préstamos y turnos dobles.
+
+texto: Durante años, dijo que no a todo. Viajes, cenas, ropa nueva. {!Siempre más adelante}.
+
+texto: Omar había crecido con aún menos. Vio cómo sus padres perdían su casa cuando tenía doce años.
+
+texto: Nunca olvidó el sonido de su madre contando billetes en la mesa de la cocina.
+
+texto: Entonces, en abril, Nina recibió la llamada con la que sueña toda enfermera. Un ascenso. Jefa de turno.
+
+texto: {+Dieciocho mil dólares más al año}. Casi mil quinientos más cada mes.
 evidencia: CARTA DE ASCENSO · +18.000 $ / AÑO
 
-texto: Lo celebró. Se lo merecía. En este caso nadie es el malo.
+texto: Lo celebró con su hermana ese fin de semana. Se lo merecía. Llevaba años trabajando para ello.
 
-texto: Pero ese mismo mes, algo empezó a cambiar {!en silencio}.
+texto: Que quede claro: en este caso nadie es el malo. Ni Nina. Ni su aumento.
+
+texto: Omar también tuvo un aumento ese año. Uno menor: {+cuatrocientos dólares al mes}.
+
+texto: El mismo hospital. El mismo año. Dos aumentos. Y dos ideas completamente distintas de para qué sirve un aumento.
+
+texto: Pero ese mismo mes, algo en la vida de Nina empezó a cambiar. {!En silencio}.
 
 
 == CAPITULO 2 | EL GOTEO | 2018
 
-texto: Primero, un piso mejor. {-Cuatrocientos más} al mes. “Ahora me lo puedo permitir.”
+texto: Primero, un piso mejor. Más cerca del hospital. {-Cuatrocientos más al mes}.
 rotulo: ALQUILER · +400 $ / MES
 
-texto: Luego, un coche nuevo en leasing.
+texto: “Ahora me lo puedo permitir”, le dijo a su hermana. Y era verdad. Ese mes.
 
-texto: Después el gimnasio, las plataformas, la comida a domicilio, una limpiadora. Cada uno, una pequeña cuota.
+texto: Luego su coche viejo empezó a hacer ruidos. Así que se cogió uno nuevo en leasing. {-Cuatrocientos cincuenta al mes}.
+evidencia: LEASING DEL COCHE · 450 $ × 36 MESES
+
+texto: Luego las cosas pequeñas. Un gimnasio cerca del piso nuevo. Tres plataformas. Comida preparada tras los turnos largos.
+
+texto: Una limpiadora cada dos semanas. Porque estaba cansada. Porque se lo había ganado.
+
+texto: Nada de eso parecía gastar. Parecía {!ponerse al día por fin} con todo lo que se había negado.
+
+texto: Y justo por eso es tan peligrosa. La inflación del estilo de vida nunca parece un error. {!Parece un premio}.
+
+texto: Cada una, una pequeña cuota mensual. Cada una, totalmente razonable por separado.
+
+texto: A finales de 2018, casi todo el aumento había desaparecido. {-Cada mes}.
+rotulo: DICIEMBRE 2018 · +1.500 $ ENTRAN · −1.480 $ SALEN
 
 texto: Los economistas lo llaman {-inflación del estilo de vida}. Los investigadores, una fuga lenta.
 
-texto: Omar tuvo un aumento menor. E hizo algo raro con él: {+nada}.
+texto: Nunca la oyes. Nunca la ves. Solo te das cuenta cuando el agua ya está en el suelo.
 
-texto: Se quedó en su piso de siempre. Y mandó todo el aumento al ahorro, {+automáticamente}.
+texto: “Yo fui la que la ayudó a mudarse al piso nuevo.”
+testigo: Hermana de Nina
 
-texto: Y luego hizo algo aún más raro: volvió a los {+sobres de efectivo}.
+texto: “Era precioso. Ventanales enormes. Y recuerdo pensar: por fin vive como se merece.”
+testigo: Hermana de Nina
 
-texto: Pero una noche de 2019, una {!llamada} los puso a prueba a los dos.
+texto: “Nadie nos avisó de que {!ganar más y quedarse con más son dos habilidades completamente distintas}.”
+testigo: Hermana de Nina
+
+texto: ¿Y Omar? Omar hizo algo que nadie entendía.
+
+texto: Se quedó en su piso de siempre. Con su coche de siempre. Y mandó todo el aumento al ahorro, {+automáticamente}.
+evidencia: TRANSFERENCIA AUTOMÁTICA · 400 $ / MES
+
+texto: “Si nunca veo el dinero”, dijo una vez, “{+nunca lo echo de menos}.”
+
+texto: Luego volvió a algo que hacía su abuela: {+sobres de efectivo}.
+
+texto: Comida. Gasolina. Ocio. Un sobre para cada cosa. Cuando un sobre se vaciaba, esa categoría se acababa hasta el mes siguiente.
+
+texto: Algunos compañeros bromeaban con que vivía como un estudiante. Él solo sonreía.
+
+texto: No vivía mal. Salía. Viajaba una vez al año. Simplemente vivía con el sueldo de antes.
+
+texto: Y cada mes, la distancia entre lo que ganaba y lo que gastaba se convertía en {+su libertad}.
+
+texto: Entonces, una noche de 2019, una {!llamada} los puso a prueba a los dos a la vez.
 
 
 == CAPITULO 3 | LA LLAMADA | 2019
 
-texto: El coche de Nina se averió en la autopista. La reparación: {-dos mil cuatrocientos}.
+texto: Octubre de 2019. El coche nuevo de Nina se averió en la autopista, de camino a un turno de noche.
+rotulo: OCTUBRE 2019
+
+texto: La avería no la cubría el leasing. La reparación: {-dos mil cuatrocientos dólares}.
 evidencia: FACTURA DEL TALLER · 2.400 $
 
-texto: Ganaba más que nunca. Y tenía {-doscientos dólares} en el banco.
+texto: “Llevo treinta años arreglando coches. Sé quién va a pagar al contado y quién va a llorar.”
+testigo: Mecánico, Denver
 
-texto: La reparación fue a la tarjeta de crédito. {!Al veinticuatro por ciento}.
+texto: “Era enfermera. Jefa de turno. Buen trabajo. Y me preguntó si podía pagarlo a plazos.”
+testigo: Mecánico, Denver
 
-texto: Ese mismo mes se le estropeó el calentador a Omar. Abrió un sobre y pagó. {+Hecho}.
+texto: “Lo veo cada semana. {!Un sueldo grande no significa un colchón grande}. Normalmente significa una cuota grande.”
+testigo: Mecánico, Denver
 
-texto: El aumento nunca hizo más pobre a Nina. {-Gastárselo entero}, sí.
+texto: Esa noche, en el aparcamiento del hospital, Nina abrió la app del banco.
+
+texto: Ganaba más que nunca. Y tenía {-doscientos dólares} en la cuenta.
+rotulo: SALDO · 200 $
+
+texto: La reparación fue a la tarjeta de crédito. {!Al veinticuatro por ciento de interés}.
+
+texto: Esa noche no durmió. Hizo cuentas entre paciente y paciente, en el reverso de una hoja.
+
+texto: Pagando el mínimo, esa reparación le costaría {-más de tres años} quitársela de encima.
+rotulo: PAGO MÍNIMO · MÁS DE 3 AÑOS
+
+texto: Ese mismo mes, el calentador de Omar se estropeó en pleno invierno.
+
+texto: Abrió un sobre que ponía “emergencias”, llamó a un fontanero y pagó. {+Hecho}.
+
+texto: Volvió al trabajo la noche siguiente. Sin estrés. Sin intereses. Sin llamar al banco.
+
+texto: La misma ciudad. El mismo mes. La misma mala suerte. Una se convirtió en deuda. La otra, en un recibo.
+
+texto: Las emergencias no son raras. Los coches se averían. Los calentadores se estropean. La gente enferma. {!La única pregunta es si estás preparado}.
+
+texto: Esta es la pista a la que los investigadores volvían una y otra vez.
+
+texto: El aumento nunca hizo más pobre a Nina. {-Gastárselo entero, de forma automática,} sí.
+
+texto: Y la decisión que salvó a Omar no fue un sacrificio. Fue un ajuste. Una transferencia automática.
 
 texto: No en un día. No en un mes. Pero con {+constancia y disciplina}, sucede.
 
+texto: Una semana después, Nina hizo algo que nunca había hecho. Le pidió ayuda a Omar.
 
-== CAPITULO 4 | LA REGLA | 2021
 
-texto: Nina le preguntó a Omar su secreto. Él escribió una regla en una servilleta.
+== CAPITULO 4 | LA REGLA | 2020
 
-texto: “{+La mitad de cada aumento es para tu yo del futuro}.”
+texto: La cafetería del hospital. Las cuatro de la mañana. Dos cafés.
+rotulo: ENERO 2020
 
-texto: Dejó el leasing del coche. Se quedó el piso, pero recortó el resto.
+texto: Esperaba un sermón. En cambio, Omar cogió una servilleta y escribió una regla.
 
-texto: 2021. El fondo de emergencia de Nina: {+seis mil dólares}. Por primera vez en su vida.
-rotulo: 2021 · +6.000 $
+texto: “{+La mitad de cada aumento es para tu yo del futuro}. La otra mitad, disfrútala. {+Sin culpa}.”
+evidencia: SERVILLETA · “LA MITAD DE CADA AUMENTO”
+
+texto: Eso es todo. Sin hojas de cálculo. Sin culpa. Solo una línea entre hoy y mañana.
+
+texto: Nina volvió a casa y abrió todas las facturas sobre la mesa de la cocina.
+
+texto: Por primera vez, apuntó adónde había ido cada dólar de aquel aumento. Le llevó dos horas.
+
+texto: Se quedó el piso. Le encantaba, y eso estaba permitido.
+
+texto: Pero devolvió el coche del leasing y compró uno usado, {+pagado al contado}.
+evidencia: CONTRATO DE VENTA · COCHE USADO · 7.000 $ AL CONTADO
+
+texto: Canceló dos de las tres plataformas. Cocinaba en sus días libres.
+
+texto: Y configuró lo mismo que Omar: {+una transferencia automática, el día después de cobrar}.
+
+texto: Primero pagó la tarjeta. Después empezó un fondo de emergencia. Despacio.
+
+texto: Tardó once meses en dejar la tarjeta a cero. Once meses de la misma transferencia, el mismo día.
+rotulo: NOVIEMBRE 2020 · TARJETA 0 $
+
+texto: Después, el dinero que antes se iba en intereses empezó a ir {+para ella}.
+
+texto: Algunos meses se le escapaba. Una cena de más. Un vestido que no necesitaba. {!No fue perfecto}.
+
+texto: Pero la transferencia seguía saliendo, cada día de cobro. {+Hecho, no perfecto}.
+
+texto: “Me llamó el día que la tarjeta llegó a cero. Estaba llorando. Del bueno.”
+testigo: Hermana de Nina
+
+texto: “Si pudiera decirle a todo el mundo una sola cosa, sería esta: {+en cuanto te suban el sueldo, decide adónde va antes de acostumbrarte}.”
+testigo: Hermana de Nina
+
+texto: ¿Y dónde están hoy? Las últimas páginas de este expediente son de finales de 2022.
+
+
+== CAPITULO 5 | EL VEREDICTO | 2022
+
+texto: Diciembre de 2022. El fondo de emergencia de Nina: {+nueve mil dólares}. Por primera vez en su vida.
+rotulo: DICIEMBRE 2022 · +9.000 $
+
+texto: Su tarjeta de crédito: cero. Su coche: viejo, pagado y funcionando bien.
+
+texto: ¿Omar? {+Más de un año de gastos ahorrado}, y la entrada para una casita creciendo cada mes.
+
+texto: Sigue usando sobres. Dice que son lo más aburrido que tiene, y {+lo más valioso}.
+
+texto: Dos enfermeros. El mismo hospital. La misma ciudad.
+
+texto: Nina todavía tiene la servilleta. Enmarcada, en la pared junto a la puerta de casa.
+
+texto: “Cada vez que salgo de casa”, dice, “recuerdo {+para quién es mi aumento}.”
+
+texto: La diferencia entre ellos nunca fue cuánto ganaban.
+
+texto: Fue {+qué hacían con el siguiente dólar}. El primer mes después del aumento.
+
+texto: Porque más dinero no arregla los problemas de dinero. {+Los hábitos, sí}.
 
 
 == FINAL
 
 texto: El caso 03 está cerrado. La lección: {+un aumento solo es un aumento si te quedas una parte}.
 
+texto: Decide adónde va tu próximo aumento {+antes} de que llegue. La mitad para hoy. La mitad para tu yo del futuro.
+
 texto: No en un día. No en un mes. Pero con {+constancia y disciplina}, sucede.
 
-texto: Próximo caso: un hombre hereda {!cincuenta mil dólares}.
+texto: ¿Alguna vez un aumento se te esfumó sin dejar rastro? Cuéntanoslo en los comentarios.
 
-texto: Dieciocho meses después, {-no queda nada}.
+texto: Próximo caso: un hombre hereda {!cincuenta mil dólares} de su abuelo.
+
+texto: Dieciocho meses después, {-no queda nada}. Nadie lo robó. Entonces, ¿quién se lo llevó?

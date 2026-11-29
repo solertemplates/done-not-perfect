@@ -267,13 +267,24 @@ def _render_trozo(args):
             import cv2
 
             img = cv2.GaussianBlur(img, (0, 0), 16)
-            img = cv2.convertScaleAbs(img, alpha=0.55, beta=0)
-        enc.stdin.write(img.tobytes())
+            img = cv2.convertScaleAbs(img, alpha=0.7, beta=0)
+        enc.stdin.write(sin_negro(img).tobytes())
     lector.kill()
     enc.stdin.close()
     if enc.wait() != 0:
         raise RuntimeError(f"ffmpeg falló con el trozo {salida.name}")
     return str(salida)
+
+
+def sin_negro(img: np.ndarray, minimo: float = 0.08) -> np.ndarray:
+    """Un plano nunca puede salir negro (blackdetect): si casi todo está por debajo del 12 % de luz,
+    se levanta el brillo hasta que al menos un 8 % de la imagen tenga luz."""
+    luma = img.mean(axis=2)
+    if (luma > 34).mean() >= minimo:
+        return img
+    ref = float(np.percentile(luma, 100 * (1 - minimo))) + 1.0
+    ganancia = min(6.0, 40.0 / ref)
+    return np.clip(img.astype(np.float32) * ganancia + 6, 0, 255).astype(np.uint8)
 
 
 def encuadre(src: np.ndarray, cx, cy, vw, vh) -> np.ndarray:

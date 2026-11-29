@@ -107,6 +107,8 @@ def test_puntuacion_de_clips():
     assert b.puntuar(_cand({"beach", "dog"}), "hands signing contract", "nadie", 5) is None  # sin relación
     assert b.puntuar(_cand({"bird", "bill", "feeder"}), "bills", "nadie", 5, ["bills", "bill"]) is None  # pico de pájaro
     assert b.puntuar(_cand({"seoul", "street", "city", "evening"}), "city street evening", "nadie", 5) is None
+    assert b.puntuar(_cand({"spaceship", "city", "skyline"}), "city skyline", "nadie", 5) is None  # nada de naves
+    assert b.puntuar(_cand({"stomach", "anatomy", "school"}), "nursing school", "nadie", 5) is None
     # Si la voz nombra un objeto, tiene que verse ese objeto (nunca otro).
     assert b.puntuar(_cand({"red", "mug", "coins"}), "red mug coins", "nadie", 5, ["red mug", "mug"]) is not None
     assert b.puntuar(_cand({"coffee", "cup", "table"}), "coffee cup", "nadie", 5, ["red mug", "mug"]) is None
@@ -142,6 +144,15 @@ def test_etalonaje_normaliza_clips_distintos():
     gris = np.full((40, 40, 3), 128, np.uint8) + rng.integers(0, 60, (40, 40, 1)).astype(np.uint8)
     out = mo.etalonar(gris, mo.tablas_clip(gris)).astype(float)
     assert out[..., 0].mean() > out[..., 2].mean() + 3
+
+
+def test_ningun_plano_sale_negro():
+    oscuro = np.full((90, 160, 3), 8, np.uint8)
+    oscuro[40:50, 70:90] = 20
+    out = mo.sin_negro(oscuro)
+    assert (out.mean(axis=2) > 26).mean() >= 0.08  # blackdetect pix_th=0.10 ya no lo ve negro
+    normal = np.full((90, 160, 3), 120, np.uint8)
+    assert mo.sin_negro(normal) is normal
 
 
 # --------------------------------------------------------------------- subtítulos

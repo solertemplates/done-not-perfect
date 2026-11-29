@@ -1,114 +1,263 @@
 # CASO 02 — Emily y Ryan. Casos de dinero (Un rato con Rene). Historia ficticia, dramatizada con fines educativos.
-# BORRADOR: solo se valida. Cambia el modo en el guion en inglés cuando esté listo.
+# Aquí va solo el texto; lo que se ve sale del guion en inglés, frase a frase.
 titulo: Misma edad, otro futuro
 expediente: CASO 02: MISMA EDAD
 ciudad: Austin, Texas
 miniatura: MISMA EDAD. OTRO FUTURO.
 siguiente: CASO 03: EL AUMENTO
-pregunta: Le subieron mucho el sueldo. Dos años después, tenía menos que antes.
+pregunta: Le dieron el mayor aumento de su vida. Dos años después, tenía menos que antes.
 
 
 == GANCHO
 
-texto: Austin, Texas. Dos amigos, los dos con cuarenta años.
+texto: Austin, Texas. 2024. Dos viejos amigos de cuarenta años.
 rotulo: AUSTIN · 2024
 
-texto: Una puso {+menos dinero}… y terminó con {+casi el doble}.
+texto: Una puso {+menos dinero}… y acabó con {+el doble}.
 
-texto: El otro lo hizo todo bien. Solo que {!diez años después}.
+texto: El otro lo hizo todo bien. {!Diez años tarde}.
 
-texto: Este caso trata de lo único que el dinero no puede recuperar: {!el tiempo}.
+texto: Este caso trata de lo que el dinero no recupera: {!el tiempo}.
 
 
 == CAPITULO 1 | LA APUESTA | 2009
 
-texto: 2009. Emily y Ryan eran amigos desde el instituto.
-rotulo: AUSTIN · 2009
+texto: Para entender este caso, volvemos quince años atrás. A un colegio del este de Austin.
+rotulo: AUSTIN · AGOSTO 2009
 
-texto: Los dos con veinticinco años. Los dos profesores en el mismo colegio público.
+texto: Emily y Ryan eran amigos desde el instituto.
 
-texto: Los dos ganando unos cuarenta mil dólares al año.
-evidencia: SUELDO · 40.000 $ / AÑO
+texto: Ahora los dos tenían veinticinco años, y los dos eran profesores en el mismo colegio público.
 
-texto: Una tarde, en la sala de profesores, Emily firmó un formulario.
+texto: Emily daba matemáticas. Ryan, historia. El mismo edificio, el mismo pasillo, la misma cafetera.
 
-texto: {+Ciento cincuenta dólares al mes} a una cuenta de jubilación. Automático.
+texto: Y el mismo sueldo: unos cuarenta mil dólares al año.
+evidencia: SUELDO DE PROFESOR · 40.000 $ / AÑO
+
+texto: Una tarde, en la sala de profesores, un formulario pasó por la mesa.
+
+texto: Un plan de jubilación voluntario. Nadie le prestaba atención.
+
+texto: Emily lo leyó dos veces. Luego cogió un bolígrafo.
+
+texto: ¿Por qué a alguien de veinticinco le iba a importar la jubilación? La respuesta estaba en el pasado de Emily.
+
+texto: Su madre limpió oficinas durante treinta años. A los sesenta y cinco, no tenía casi nada ahorrado.
+
+texto: Emily la vio seguir trabajando, con las manos doloridas, mucho después de cuando debería haber parado.
+
+texto: Se hizo una promesa en silencio: {+mi futuro no va a depender de la suerte}.
+
+texto: {+Ciento cincuenta dólares al mes}. Descontados de su nómina automáticamente, antes de poder gastarlos.
 evidencia: FORMULARIO DE JUBILACIÓN · 150 $ / MES
 
-texto: Ryan lo leyó por encima de su hombro y se rió.
+texto: Ryan lo leyó por encima de su hombro, y se rió.
 
 texto: “¿Jubilación? Tenemos veinticinco. {!Yo empezaré a los treinta y cinco}, cuando gane dinero de verdad.”
 
-texto: Hicieron una apuesta. Una cena, a pagar dentro de quince años.
+texto: “Vale”, dijo Emily. “Hagamos una apuesta. Quien tenga más ahorrado a los cuarenta paga la cena.”
 
-texto: Parecía una broma. Fue la apuesta más importante de sus vidas.
+texto: Se dieron la mano. Parecía una broma.
+
+texto: Esa tarde había alguien más en la sala de profesores.
+
+texto: “Me acuerdo de esa apuesta. Todos se rieron, Ryan el que más.”
+testigo: Bibliotecaria del colegio, 2009-2024
+
+texto: “Pero también recuerdo la cara de Emily. No estaba bromeando. Ya había hecho las cuentas.”
+testigo: Bibliotecaria del colegio, 2009-2024
+
+texto: Recuerda esa fecha: agosto de 2009. En este caso, {!la fecha es la pista}.
+
+texto: Fue la apuesta más importante de sus vidas. Y solo uno de los dos lo sabía.
 
 
-== CAPITULO 2 | LOS AÑOS TRANQUILOS | 2010
+== CAPITULO 2 | LOS AÑOS TRANQUILOS | 2011
 
 texto: Durante años, no pareció pasar nada.
+rotulo: 2011
 
-texto: La cuenta de Emily crecía despacio. Algunos años incluso bajaba.
+texto: La cuenta de Emily crecía despacio. Algunos años, incluso bajaba.
 
-texto: No la miraba cada día. No vendía cuando bajaba. Solo {+seguía}.
+texto: Cuando bajaba, sus compañeros le decían que parara. Que sacara el dinero.
 
-texto: Ryan disfrutó sus veinte. Viajes, una moto, un {-apartamento más grande}.
+texto: No lo hizo. No lo miraba cada día. No vendía con pánico. Solo {+seguía}.
 
-texto: Nada loco. Nada malo. Solo {!todavía no}.
+texto: A finales de 2011, el mercado cayó fuerte. La cuenta de Emily perdió casi una quinta parte en pocos meses.
+rotulo: FINALES DE 2011 · −19 %
 
-texto: 2014. El extracto de Emily marcaba {+once mil dólares}. Casi todo, sus propios ingresos.
+texto: Más tarde diría que fue el mes más duro de todo el experimento.
+
+texto: “No miré. No lo toqué. Solo dejé que entraran los siguientes ciento cincuenta, como siempre.”
+
+texto: Mientras tanto, Ryan vivía sus veinte. ¿Y sinceramente? Los vivía bien.
+
+texto: Un viaje a México. Una moto. Un {-apartamento más grande} cerca del centro.
+
+texto: El viaje fue a la tarjeta de crédito. {-Dos mil trescientos dólares}, pagados en casi dos años.
+evidencia: EXTRACTO DE TARJETA · VIAJE 2.300 $
+
+texto: Con intereses, la playa le salió por casi tres mil.
+
+texto: Nada loco. Nada irresponsable. Solo {!todavía no}.
+
+texto: Cada año Emily le hacía la misma pregunta: “¿Ya empezaste?”
+
+texto: Y cada año, Ryan tenía una buena razón. El seguro del coche. Una boda. Un viaje que no se podía perder.
+
+texto: 2014. Cinco años después. El extracto de Emily marcaba {+once mil dólares}.
 rotulo: 2014 · 11.000 $
 
-texto: No parecía mucho. Pero los investigadores lo saben: en casos así, {!la pista es la fecha}.
+texto: Casi todo era, sencillamente, su propio dinero. Nueve mil aportados. El resto, crecimiento.
+evidencia: EMILY · EXTRACTO 2014
+
+texto: No parecía mucho. Ryan hasta se burlaba de ella.
+
+texto: “Emily comía en la biblioteca para ahorrar. El mismo sándwich, todos los días.”
+testigo: Bibliotecaria del colegio, 2009-2024
+
+texto: “Los demás salían a comer. Ella leía. Nunca la oí quejarse.”
+testigo: Bibliotecaria del colegio, 2009-2024
+
+texto: “¿Once mil? Eso es un coche usado. Te alcanzo en un año cuando empiece.”
+
+texto: Pero los investigadores saben algo que Ryan no sabía. En el dinero, {+el tiempo trabaja como un segundo sueldo}.
+
+texto: Y ese segundo sueldo solo se lo paga a quien llega pronto.
 
 
 == CAPITULO 3 | EL COMIENZO TARDÍO | 2019
 
-texto: 2019. Ryan cumplió treinta y cinco, y cumplió su palabra.
+texto: 2019. Ryan cumplió treinta y cinco. Y hay que reconocerlo: cumplió su palabra.
 rotulo: 2019
 
-texto: Empezó a ahorrar. Y para recuperar, ahorró {+el doble}: trescientos al mes.
+texto: Entró en la cooperativa de crédito con su nómina y un plan.
+
+texto: El asesor que le abrió la cuenta ese día aceptó contarnos lo que vio.
+
+texto: “Ryan iba en serio. Quería ahorrar el doble que su amiga, para alcanzarla.”
+testigo: Asesor de la cooperativa de crédito
+
+texto: “Le enseñé los números. Se quedó callado un buen rato.”
+testigo: Asesor de la cooperativa de crédito
+
+texto: “La gente cree que el secreto es cuánto ahorras. Casi siempre, {+el secreto es cuándo empiezas}.”
+testigo: Asesor de la cooperativa de crédito
+
+texto: Ryan firmó igualmente. {+Trescientos dólares al mes}. El doble que Emily.
 evidencia: FORMULARIO DE JUBILACIÓN · 300 $ / MES
 
-texto: El doble que Emily. Cada mes. Durante cinco años.
+texto: Cada mes. Durante cinco años. No se saltó ni uno.
 
-texto: Esa es la parte que hace este caso tan extraño.
+texto: Algunos meses dolía. Se perdió una despedida de soltero en Las Vegas. No cambió de móvil.
 
-texto: Porque el dinero de Emily llevaba diez años de ventaja. Y en el dinero, {+el tiempo trabaja como un segundo sueldo}.
+texto: Recortó viajes. Vendió la moto. Lo hizo {+todo bien}.
 
-texto: Cada año, el crecimiento empezaba a crecer sobre sí mismo.
+texto: Por primera vez, empezó a leer sobre dinero. Libros, pódcasts, de noche.
+
+texto: Y por primera vez, entendió lo que Emily había visto en aquella sala de profesores diez años antes.
+
+texto: “No estaba esperando a ganar dinero de verdad”, diría después. “{-Estaba esperando una excusa para dejar de esperar}.”
+
+texto: Y eso es justo lo que hace este caso tan extraño.
+
+texto: Porque hacerlo todo bien, más tarde, no es lo mismo que hacerlo bien, {!antes}.
+
+texto: El dinero de Emily llevaba diez años de ventaja. Y cada año, el crecimiento crecía sobre sí mismo.
+
+texto: Piénsalo como una bola de nieve rodando cuesta abajo. Emily empezó la suya arriba del todo.
+
+texto: Ryan empezó la suya a mitad de camino. Empujó más fuerte. Pero {!la cuesta era más corta}.
+
+texto: Los economistas lo llaman interés compuesto. Emily lo llamaba simplemente {+tener paciencia}.
 
 texto: No en un día. No en un mes. Pero con {+constancia y disciplina}, sucede.
 
-texto: En 2024 llegó la hora de pagar la apuesta. Y de abrir los dos extractos.
+texto: En agosto de 2024 llegó la hora de pagar la apuesta. Y de abrir los dos extractos.
 
 
 == CAPITULO 4 | LOS EXTRACTOS | 2024
 
-texto: Un restaurante en el centro de Austin. Dos sobres en la mesa.
-rotulo: AUSTIN · 2024
+texto: Agosto de 2024. Un restaurante en el centro de Austin. Dos sobres en la mesa.
+rotulo: AUSTIN · AGOSTO 2024
 
-texto: Ryan había metido dieciocho mil dólares en cinco años.
+texto: Ryan abrió el suyo primero. En cinco años, había metido dieciocho mil dólares.
 evidencia: RYAN · APORTADO 18.000 $
 
-texto: Emily había metido veintisiete mil, en quince años.
+texto: Con el crecimiento, su cuenta valía unos veintidós mil. Estaba orgulloso. Y con razón.
+
+texto: Entonces Emily abrió el suyo.
+
+texto: No dijo nada. Solo giró la hoja y la deslizó por la mesa.
+
+texto: En quince años, había metido veintisiete mil dólares.
 evidencia: EMILY · APORTADO 27.000 $
 
-texto: Pero su cuenta valía {+más del doble que la de él}.
+texto: Su cuenta valía {+más de cincuenta mil}.
+rotulo: EMILY · 2024 · +50.000 $
+
+texto: Ryan había ahorrado el doble cada mes. Y Emily tenía {+más del doble} al final.
 
 texto: Las cifras de este caso son ilustrativas. Los mercados suben y bajan. {!Nada está asegurado}.
 
 texto: Pero el patrón es real: {+empezar pronto} suele importar más que empezar a lo grande.
 
-texto: Ryan pagó la cena. Después le pidió a Emily el nombre de aquel formulario.
+texto: Ryan pagó la cena. Y luego hizo una pregunta que no había hecho en quince años.
+
+texto: “¿Y ahora qué hago?”
+
+texto: Emily pensó en su madre. En las manos doloridas. En la promesa.
+
+texto: “Exactamente lo que estás haciendo”, dijo Emily. “{+No pares}. Ya no llegas tarde. Ya vas de camino.”
+
+texto: “Los vi salir del restaurante esa noche. Ryan sonreía. Había perdido la apuesta, pero por fin lo había entendido.”
+testigo: Bibliotecaria del colegio, 2009-2024
+
+texto: “Si pudiera decirles una sola cosa a mis alumnos sobre el dinero, sería esta: {+el mejor día para empezar fue ayer}.”
+testigo: Bibliotecaria del colegio, 2009-2024
+
+
+== CAPITULO 5 | EL VEREDICTO | 2024
+
+texto: Entonces, ¿qué decidió de verdad este caso?
+
+texto: No el sueldo. Ganaban lo mismo. No el esfuerzo. Ryan trabajó igual de duro.
+
+texto: No la inteligencia. No la suerte.
+
+texto: Los investigadores buscaron una gran decisión. Una acción con suerte. Un chivatazo. No había ninguno.
+
+texto: Fue una firma, una tarde cualquiera, a los veinticinco.
+
+texto: Y después, lo más difícil: {+quince años sin parar}.
+
+texto: Quince años. Tres sustos en los mercados. Cientos de razones para parar. Y nunca paró.
+
+texto: Esa es la parte que nadie sube a las redes. El aburrido medio. {+Ahí es donde se hace el dinero}.
+
+texto: Emily nunca tuvo un gran plan. Tuvo un pequeño hábito, y la disciplina de no tocarlo.
+
+texto: Hoy, Ryan y Emily siguen cenando juntos cada agosto. El mismo restaurante. La misma mesa.
+
+texto: Ryan sigue pagando. No porque perdiera una apuesta. Porque, dice, {+fue el mejor dinero que ha gastado nunca}.
+
+texto: Ryan no es un fracaso en esta historia. Es la prueba de que {+empezar tarde sigue siendo mejor que no empezar nunca}.
+
+texto: Si sigue así, a los sesenta y cinco Ryan estará bien. No tan adelante como Emily. Pero bien.
+
+texto: La única persona que pierde de verdad en un caso así es la que {-nunca firma el formulario}.
 
 
 == FINAL
 
 texto: El caso 02 está cerrado. La lección: {+el mejor momento para empezar fue ayer. El segundo mejor es hoy}.
 
+texto: Porque el reloj nunca espera al momento perfecto. {!Solo espera a que empieces}.
+
 texto: No en un día. No en un mes. Pero con {+constancia y disciplina}, sucede.
+
+texto: ¿Con qué edad empezaste? ¿O sigues esperando tus treinta y cinco? Cuéntanoslo en los comentarios.
 
 texto: Próximo caso: una enfermera de Denver recibe el {!mayor aumento} de su carrera.
 
-texto: Dos años después, tiene {-menos dinero que antes}. ¿Cómo?
+texto: Dos años después, tiene {-menos dinero que antes}. ¿Adónde fue?

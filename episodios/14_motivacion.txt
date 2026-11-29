@@ -1,0 +1,5 @@
+plantilla: paneles
+paneles: MOTIVATION, TALENT, EGO, DISCIPLINE
+gancho: Who breaks the rock?
+cierre: Discipline wins
+leccion: Motivation starts. Discipline finishes.

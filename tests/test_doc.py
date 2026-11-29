@@ -319,3 +319,16 @@ def test_montaje_corto_de_principio_a_fin(tmp_path, monkeypatch):
         assert r["mp4"].name == f"caso01_mismo_sueldo_prueba_{idioma}.mp4"
         malos = [c for c in comprobar(r["mp4"], r["miniatura"], 8.0, True) if not c.ok]
         assert not malos, malos
+
+
+def test_casos_pendientes(tmp_path):
+    from dnp.doc.__main__ import pendientes
+
+    todos = pendientes(tmp_path)  # sin vídeos: todos los casos completos están pendientes
+    assert any("01_caso_mismo_sueldo" in str(p) for p in todos)
+    for i in ("en", "es"):
+        (tmp_path / f"caso01_mismo_sueldo_{i}.mp4").write_bytes(b"x")
+    assert not any("01_caso" in str(p) for p in pendientes(tmp_path))
+    (tmp_path / "ERRORES.txt").write_text("########## LARGOS ##########\nArchivo: episodios_largos/"
+                                          "01_caso_mismo_sueldo_guion_en.txt\n", encoding="utf-8")
+    assert any("01_caso" in str(p) for p in pendientes(tmp_path))  # falló la última vez: se reintenta

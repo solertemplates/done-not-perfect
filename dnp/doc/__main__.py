@@ -87,6 +87,27 @@ def procesar(archivos: list[Path], destino: Path | None, salida: Path, solo_prue
     return len(problemas)
 
 
+def pendientes(videos: Path | None = None) -> list[Path]:
+    """Casos (no borrador) sin vídeo en videos/ o que fallaron la última vez (apartado LARGOS de ERRORES.txt):
+    así nunca se pierde un render aunque GitHub cancele uno que estaba en cola."""
+    videos = videos or RAIZ / "videos"
+    errores = videos / "ERRORES.txt"
+    texto = errores.read_text(encoding="utf-8") if errores.exists() else ""
+    largos = texto.split("########## LARGOS ##########", 1)[1] if "LARGOS ##########" in texto else ""
+    out = []
+    for en in sorted((RAIZ / "episodios_largos").glob("*_guion_en.txt")):
+        try:
+            g = cargar(en)
+        except ErrorConfig:
+            continue
+        if g.modo == "borrador":
+            continue
+        falta = any(not (videos / f"{g.nombre(i)}.mp4").exists() for i in ("en", "es"))
+        if falta or en.stem.removesuffix("_en") in largos:
+            out.append(en.relative_to(RAIZ))
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Vídeos largos estilo documental: Money Cases / Casos de dinero.")
     ap.add_argument("archivos", nargs="*")
@@ -95,7 +116,13 @@ def main(argv=None):
     ap.add_argument("--salida", default="salida/largos")
     ap.add_argument("--solo-validar", action="store_true", help="solo comprueba que los guiones estén bien")
     ap.add_argument("--prueba", action="store_true", help="solo los primeros 60 s (para los pull requests)")
+    ap.add_argument("--pendientes", action="store_true",
+                    help="escribe los casos sin vídeo o que fallaron la última vez (uno por línea) y sale")
     args = ap.parse_args(argv)
+    if args.pendientes:
+        for p in pendientes():
+            print(p)
+        return 0
     archivos = [Path(a) for a in args.archivos if a.strip().endswith(".txt")]
     if args.todos or not archivos:
         archivos = sorted((RAIZ / "episodios_largos").glob("*.txt"))

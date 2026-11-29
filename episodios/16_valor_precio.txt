@@ -1,0 +1,9 @@
+plantilla: kioscos
+barato: $1
+caro: $3 -> $6
+clientes: 7
+gancho: Same lemonade.
+cierre: Value > Price
+leccion: Cheap is easy. Value is smart.
+etiqueta_arriba: VALUE
+etiqueta_abajo: CHEAP

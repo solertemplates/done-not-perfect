@@ -1,0 +1,7 @@
+plantilla: construir
+objeto: silla
+gancho: Same wood. Same time.
+cierre: Done > Perfect
+leccion: A finished chair beats a perfect plan.
+etiqueta_arriba: ACTION
+etiqueta_abajo: PLANNING

@@ -67,7 +67,10 @@ DESENTONA = {"abandoned", "ruin", "ruins", "destroyed", "dirty", "decay", "horro
              # no son dólares: solo valen si la frase los pide.
              "flower", "flowers", "blossom", "bloom", "berry", "berries", "bell", "plant", "plants", "leaf", "leaves",
              "toy", "toys", "teddy", "gaming", "gamer", "mouse", "joystick", "lava", "bokeh", "euro", "euros",
-             "pound", "pounds", "yen", "rupee", "ruble", "shibuya"}
+             "pound", "pounds", "yen", "rupee", "ruble", "shibuya",
+             # Los protagonistas son adultos: nada de niños ni peluches; tampoco multitudes ni pistas deportivas.
+             "child", "children", "kid", "kids", "baby", "bear", "crowd", "crowded", "crossing", "gym", "basketball",
+             "sport", "sports", "stadium"}
 # Objetos que llaman la atención: si la frase no los pide, el clip no encaja (p. ej. "notebook" no es un portátil).
 LLAMATIVOS = {"laptop", "computer", "keyboard", "smartphone", "phone", "tablet", "car", "dog", "cat", "baby"}
 

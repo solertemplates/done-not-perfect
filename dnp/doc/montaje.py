@@ -266,8 +266,8 @@ def _render_trozo(args):
         if testigo:  # testigo oculto: difuminado y a contraluz, nunca se le ve la cara
             import cv2
 
-            img = cv2.GaussianBlur(img, (0, 0), 16)
-            img = cv2.convertScaleAbs(img, alpha=0.7, beta=0)
+            img = cv2.GaussianBlur(img, (0, 0), 7)  # se ve la silueta, no la cara
+            img = cv2.convertScaleAbs(img, alpha=0.62, beta=0)
         enc.stdin.write(sin_negro(img).tobytes())
     lector.kill()
     enc.stdin.close()

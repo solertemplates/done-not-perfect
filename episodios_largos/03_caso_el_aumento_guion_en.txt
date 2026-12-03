@@ -81,8 +81,8 @@ quien: nadie
 lugar: ciudad
 
 texto: He never forgot the sound of his mother counting bills at the kitchen table.
-clip: counting money dollars | dollar bills money
-objeto: money | dollars | dollar | cash
+clip: counting dollars | dollar bills | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: cocina
 
@@ -327,7 +327,7 @@ rotulo: BALANCE · $200
 
 texto: The repair went on the credit card. {!At twenty-four percent interest}.
 clip: credit card payment | credit card
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 
@@ -374,7 +374,7 @@ lugar: ciudad
 
 texto: Here is the clue investigators kept coming back to.
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 musica: intriga
@@ -471,21 +471,21 @@ quien: nadie
 lugar: casa
 
 texto: First, she paid off the card. Then, she started an emergency fund. Slowly.
-clip: coin jar | jar coins savings
-objeto: jar | coin jar
+clip: coin jar | money jar coins | savings jar
+objeto: coin jar | jar coins | money jar | savings jar
 quien: nadie
 lugar: cocina
 
 texto: It took her eleven months to clear the card. Eleven months of the same transfer, on the same day.
 clip: credit card | credit card payment
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 rotulo: NOVEMBER 2020 · CARD $0
 
 texto: Then the money that used to go to interest started going {+to her}.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 
@@ -528,8 +528,8 @@ musica: suspense
 musica: esperanza
 
 texto: December 2022. Nina's emergency fund: {+nine thousand dollars}. For the first time in her life.
-clip: coin jar | jar coins savings
-objeto: jar | coin jar
+clip: coin jar | money jar coins | savings jar
+objeto: coin jar | jar coins | money jar | savings jar
 quien: nadie
 lugar: cocina
 rotulo: DECEMBER 2022 · +$9,000
@@ -576,8 +576,8 @@ quien: nadie
 lugar: oficina
 
 texto: It was {+what they did with the next dollar}. The very first month after the raise.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 

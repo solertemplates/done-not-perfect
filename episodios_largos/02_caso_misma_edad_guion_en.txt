@@ -64,8 +64,8 @@ quien: nadie
 lugar: cocina
 
 texto: And the same salary: about forty thousand dollars a year.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 evidencia: TEACHER SALARY · $40,000 / YEAR
@@ -234,7 +234,7 @@ lugar: ciudad
 
 texto: The trip went on a credit card. {-Two thousand three hundred dollars}, paid off over almost two years.
 clip: credit card payment | credit card
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 evidencia: CARD STATEMENT · $2,300 TRIP
@@ -301,7 +301,7 @@ lugar: ciudad
 
 texto: But investigators know something Ryan didn't. In money, {+time works like a second salary}.
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 
@@ -556,7 +556,7 @@ musica: esperanza
 
 texto: So what really decided this case?
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 

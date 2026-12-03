@@ -62,7 +62,12 @@ DESENTONA = {"abandoned", "ruin", "ruins", "destroyed", "dirty", "decay", "horro
              "taxi", "cab", "yellow cab", "white mug", "white cup",
              # Ciencia ficción, 3D o anatomía: un documental de dinero nunca enseña naves ni órganos.
              "sci", "scifi", "spaceship", "spacecraft", "ufo", "alien", "fantasy", "futuristic", "cyberpunk", "cgi",
-             "vfx", "anatomy", "stomach", "organ", "organs", "digestion", "intestine", "skeleton"}
+             "vfx", "anatomy", "stomach", "organ", "organs", "digestion", "intestine", "skeleton",
+             # Planos bonitos pero sin relación (flores, plantas, juguetes, gaming, lámparas de lava) y billetes que
+             # no son dólares: solo valen si la frase los pide.
+             "flower", "flowers", "blossom", "bloom", "berry", "berries", "bell", "plant", "plants", "leaf", "leaves",
+             "toy", "toys", "teddy", "gaming", "gamer", "mouse", "joystick", "lava", "bokeh", "euro", "euros",
+             "pound", "pounds", "yen", "rupee", "ruble", "shibuya"}
 # Objetos que llaman la atención: si la frase no los pide, el clip no encaja (p. ej. "notebook" no es un portátil).
 LLAMATIVOS = {"laptop", "computer", "keyboard", "smartphone", "phone", "tablet", "car", "dog", "cat", "baby"}
 

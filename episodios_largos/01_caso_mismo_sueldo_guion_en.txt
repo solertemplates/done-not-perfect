@@ -69,8 +69,8 @@ quien: nadie
 lugar: oficina
 
 texto: Same paycheck: three thousand two hundred dollars a month.
-clip: counting money dollars | dollar bills money
-objeto: money | dollars | dollar | cash
+clip: counting dollars | dollar bills | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: oficina
 evidencia: PAYSLIP · $3,200 / MONTH
@@ -143,7 +143,7 @@ rotulo: $12.40
 
 texto: It looked like nothing. Investigators call this a small clue. {!Easy to miss}.
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 
@@ -251,7 +251,7 @@ lugar: casa
 
 texto: To cover the gap, he opened his {-first credit card}.
 clip: credit card payment | credit card
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: tienda
 musica: intriga
@@ -287,8 +287,8 @@ lugar: cocina
 musica: emotivo
 
 texto: Sarah emptied it into a glass jar with one word on the label: {+emergency}.
-clip: coin jar | jar coins savings
-objeto: jar | coin jar
+clip: coin jar | money jar coins | savings jar
+objeto: coin jar | jar coins | money jar | savings jar
 quien: nadie
 lugar: cocina
 evidencia: GLASS JAR · LABEL: “EMERGENCY”
@@ -352,7 +352,7 @@ rotulo: DECEMBER 2016 · +$4,800
 
 texto: Mark's credit card balance: {-two thousand nine hundred}.
 clip: credit card bill | credit card
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 rotulo: DECEMBER 2016 · −$2,900
@@ -399,8 +399,8 @@ quien: nadie
 lugar: casa
 
 texto: Sarah opened the jar, and her savings account. {+Seven months of expenses}.
-clip: coin jar | jar coins savings
-objeto: jar | coin jar
+clip: coin jar | money jar coins | savings jar
+objeto: coin jar | jar coins | money jar | savings jar
 quien: nadie
 lugar: cocina
 
@@ -426,7 +426,7 @@ evidencia: BILLS · $412 + $190 + $85
 
 texto: So he did what so many people do. {-He paid one card with another card}.
 clip: credit cards | credit card
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 
@@ -610,7 +610,7 @@ evidencia: BILL OF SALE · USED CAR · $6,500 CASH
 
 texto: He {+cut up two credit cards}.
 clip: cutting credit card scissors | scissors credit card
-objeto: credit card | scissors
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 
@@ -622,7 +622,7 @@ lugar: casa
 
 texto: First target: the store card. Six hundred and forty dollars.
 clip: credit card | credit card payment
-objeto: credit card | card
+objeto: credit card | credit cards
 quien: nadie
 lugar: casa
 rotulo: TARGET #1 · $640
@@ -651,7 +651,7 @@ lugar: cocina
 
 texto: Remember the clue we told you to watch? Here it is.
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 musica: intriga
@@ -750,8 +750,8 @@ quien: sarah
 lugar: ciudad
 
 texto: Two hundred dollars every payday doesn't sound like much.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 

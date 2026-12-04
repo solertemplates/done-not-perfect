@@ -17,6 +17,7 @@ musica: suspense
 
 texto: Austin, Texas. 2024. Two old friends, both forty.
 clip: austin aerial | city aerial drone
+objeto: austin | texas
 quien: nadie
 lugar: ciudad
 rotulo: AUSTIN · 2024
@@ -43,6 +44,7 @@ musica: intriga
 
 texto: To understand this case, we go back fifteen years. To a school in east Austin.
 clip: school building | school building exterior
+objeto: school
 quien: nadie
 lugar: ciudad
 rotulo: AUSTIN · AUGUST 2009
@@ -54,6 +56,7 @@ lugar: oficina
 
 texto: Now they were both twenty-five, and both teachers at the same public school.
 clip: classroom empty | school classroom
+objeto: classroom | school
 quien: nadie
 lugar: oficina
 
@@ -64,8 +67,8 @@ quien: nadie
 lugar: cocina
 
 texto: And the same salary: about forty thousand dollars a year.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 evidencia: TEACHER SALARY · $40,000 / YEAR
@@ -96,6 +99,7 @@ lugar: casa
 
 texto: Her mother cleaned offices for thirty years. At sixty-five, she had almost nothing saved.
 clip: empty office night | office interior empty
+objeto: cleaning
 quien: nadie
 lugar: oficina
 
@@ -234,13 +238,15 @@ lugar: ciudad
 
 texto: The trip went on a credit card. {-Two thousand three hundred dollars}, paid off over almost two years.
 clip: credit card payment | credit card
-objeto: credit card | card
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+pin: 269529
 quien: nadie
 lugar: casa
 evidencia: CARD STATEMENT · $2,300 TRIP
 
 texto: Interest included, the beach cost him almost three thousand.
 clip: beach sunset | sunset beach
+objeto: beach
 quien: nadie
 lugar: ciudad
 
@@ -257,6 +263,7 @@ lugar: cocina
 
 texto: And every year, Ryan had a good reason. A new car insurance. A wedding to attend. A trip he couldn't miss.
 clip: wedding table decoration | wedding reception
+objeto: wedding
 quien: nadie
 lugar: ciudad
 
@@ -301,7 +308,7 @@ lugar: ciudad
 
 texto: But investigators know something Ryan didn't. In money, {+time works like a second salary}.
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 
@@ -371,6 +378,7 @@ lugar: casa
 
 texto: Some months it hurt. He skipped a friend's bachelor party in Las Vegas. He didn't upgrade his phone.
 clip: las vegas aerial night | las vegas strip
+objeto: las vegas
 quien: nadie
 lugar: ciudad
 
@@ -409,12 +417,12 @@ lugar: casa
 
 texto: Emily's money had a ten-year head start. And every year, the growth was growing on top of itself.
 clip: snowball rolling | snow ball
-objeto: snowball
 quien: nadie
 lugar: casa
 
 texto: Think of it like a snowball rolling down a hill. Emily started hers at the top.
 clip: snowy hill | snow mountain slope
+objeto: snowball | snow hill | snowy hill
 quien: nadie
 lugar: ciudad
 
@@ -556,12 +564,13 @@ musica: esperanza
 
 texto: So what really decided this case?
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 
 texto: Not salary. They earned the same. Not effort. Ryan worked just as hard.
 clip: school classroom | classroom empty
+objeto: classroom | school
 quien: nadie
 lugar: oficina
 
@@ -661,6 +670,7 @@ lugar: cocina
 
 texto: Next case: a nurse in Denver gets the {!biggest raise} of her career.
 clip: denver aerial | city aerial drone
+objeto: denver
 quien: nadie
 lugar: ciudad
 musica: suspense

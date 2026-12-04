@@ -266,8 +266,8 @@ def _render_trozo(args):
         if testigo:  # testigo oculto: difuminado y a contraluz, nunca se le ve la cara
             import cv2
 
-            img = cv2.GaussianBlur(img, (0, 0), 16)
-            img = cv2.convertScaleAbs(img, alpha=0.7, beta=0)
+            img = cv2.GaussianBlur(img, (0, 0), 7)  # se ve la silueta, no la cara
+            img = cv2.convertScaleAbs(img, alpha=0.62, beta=0)
         enc.stdin.write(sin_negro(img).tobytes())
     lector.kill()
     enc.stdin.close()
@@ -557,6 +557,13 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
         if necesarios:
             dur = [max(t.dur for ln in lineas.values() for t in ln.trozos if t.frase == fi)] * necesarios
             por_frase[fi] = buscador.elegir(f, dur)
+    # Regla de oro: informe de cada objeto que nombra la voz y el clip usado, antes de renderizar.
+    from .objetos import faltan, informe
+
+    objetos = carpeta / f"{g.id}_objetos.txt"
+    objetos.write_text(informe(g, buscador.informe, getattr(buscador, "rechazos", None)), encoding="utf-8")
+    for f, _ in faltan(buscador.informe):
+        avisos.append(f"Sin clip exacto para \"{f.limpio('en')[:60]}\" ({' | '.join(f.objeto)}): poner pin: o cambiar la frase.")
     registro = []
     discoteca = Discoteca(cache)
     musicas: dict = {}
@@ -571,7 +578,7 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
             c, ruta = clips[min(tr.n, len(clips) - 1)]
             info = sondear(ruta)
             libre = max(0.0, info["duracion"] - tr.dur - 0.6)
-            desde = 0.3 + libre * 0.35
+            desde = 0.3 + libre * (0.15 + 0.7 * ((hash((g.id, k)) & 0xFFFF) / 0xFFFF))  # otro momento si se repite
             n = int(round((tr.inicio + tr.dur) * FPS)) - int(round(tr.inicio * FPS))  # suma exacta de fotogramas
             testigo = tr.frase in por_frase and todas[tr.frase].es_testigo
             trabajos.append((str(ruta), desde, tr.dur, tmp / f"t{k:04d}.mp4", hash((g.id, k)) & 0xFFFF, n, testigo))
@@ -604,7 +611,7 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
                         "-t", f"{ln.duracion:.3f}", "-movflags", "+faststart", str(mp4)], check=True)
         mini = carpeta / f"{g.nombre(idioma)}_miniatura.png"
         miniatura(base, mini, g.cab(idioma, "miniatura", g.cab(idioma, "titulo")), archivo_fuente)  # del plano limpio, sin subtítulos
-        salida[idioma] = {"mp4": mp4, "miniatura": mini, "linea": ln, "musica": titulos_musica}
+        salida[idioma] = {"mp4": mp4, "miniatura": mini, "linea": ln, "musica": titulos_musica, "objetos": objetos}
         print(f"✔ {mp4.name}: {ln.duracion:.1f} s, {mp4.stat().st_size / 1e6:.1f} MB")
     (carpeta / f"{g.id}_clips.json").write_text(json.dumps(registro, ensure_ascii=False, indent=1), encoding="utf-8")
     for d in salida.values():

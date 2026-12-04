@@ -16,6 +16,7 @@ musica: suspense
 
 texto: Denver, 2019. 3 a.m. A nurse earning {+more than ever}…
 clip: denver aerial night | city aerial night
+objeto: denver
 quien: nadie
 lugar: ciudad
 rotulo: DENVER · 2019
@@ -49,6 +50,7 @@ rotulo: DENVER · APRIL 2017
 
 texto: Nina and Omar worked the night shift at the same hospital in Denver.
 clip: hospital building night | hospital building
+objeto: hospital
 quien: nadie
 lugar: oficina
 
@@ -60,12 +62,14 @@ lugar: cocina
 
 texto: Both earned about sixty thousand dollars a year. Both rented small apartments across town.
 clip: apartment building exterior evening | apartment building
+objeto: apartment building | apartment
 quien: nadie
 lugar: ciudad
 evidencia: NURSE SALARY · $60,000 / YEAR
 
 texto: Nina had grown up with little. She paid for nursing school with loans and double shifts.
 clip: nurse studying books | medical books desk
+objeto: nurse | nursing
 quien: nadie
 lugar: oficina
 
@@ -81,8 +85,8 @@ quien: nadie
 lugar: ciudad
 
 texto: He never forgot the sound of his mother counting bills at the kitchen table.
-clip: counting money dollars | dollar bills money
-objeto: money | dollars | dollar | cash
+clip: counting dollars | dollar bills | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: cocina
 
@@ -119,6 +123,7 @@ musica: intriga
 
 texto: Same hospital. Same year. Two raises. And two completely different ideas of what a raise is for.
 clip: hospital corridor | hospital hallway
+objeto: hospital
 quien: nadie
 lugar: oficina
 
@@ -135,6 +140,7 @@ musica: tension
 
 texto: First, a nicer apartment. Closer to the hospital. {-Four hundred more a month}.
 clip: modern apartment interior | apartment interior
+objeto: apartment
 quien: nadie
 lugar: casa
 rotulo: RENT · +$400 / MONTH
@@ -147,7 +153,7 @@ lugar: ciudad
 
 texto: Then her old car started making noises. So she leased a new one. {-Four hundred and fifty a month}.
 clip: new suv | suv car | family car
-objeto: suv | family car
+objeto: suv | family car | minivan | station wagon | car driving
 quien: nadie
 lugar: tienda
 evidencia: CAR LEASE · $450 × 36 MONTHS
@@ -160,6 +166,7 @@ lugar: casa
 
 texto: A cleaner every two weeks. Because she was tired. Because she earned it.
 clip: cleaning living room | clean living room interior
+objeto: cleaning
 quien: nadie
 lugar: casa
 
@@ -327,12 +334,13 @@ rotulo: BALANCE · $200
 
 texto: The repair went on the credit card. {!At twenty-four percent interest}.
 clip: credit card payment | credit card
-objeto: credit card | card
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 
 texto: She didn't sleep that night. She did the math between patients, on the back of a chart.
 clip: hospital corridor night | hospital hallway
+objeto: hospital
 quien: nadie
 lugar: oficina
 
@@ -363,7 +371,7 @@ lugar: oficina
 
 texto: Same city. Same month. Same kind of bad luck. One became a debt. The other became a receipt.
 clip: receipt paper | paper receipt
-objeto: receipt
+objeto: receipt | receipts | paper receipt | bill paper
 quien: nadie
 lugar: casa
 
@@ -374,7 +382,7 @@ lugar: ciudad
 
 texto: Here is the clue investigators kept coming back to.
 clip: magnifying glass documents | magnifying glass paper
-objeto: magnifying glass | magnifier
+objeto: magnifying glass
 quien: nadie
 lugar: casa
 musica: intriga
@@ -449,6 +457,7 @@ lugar: casa
 
 texto: She kept the apartment. She loved it, and that was allowed.
 clip: modern apartment interior | apartment interior
+objeto: apartment
 quien: nadie
 lugar: casa
 
@@ -461,6 +470,7 @@ evidencia: BILL OF SALE · USED CAR · $7,000 CASH
 
 texto: She cancelled two of the three streaming services. She cooked on her days off.
 clip: woman cooking kitchen | cooking vegetables kitchen
+objeto: cooking
 quien: sarah
 lugar: cocina
 
@@ -471,27 +481,28 @@ quien: nadie
 lugar: casa
 
 texto: First, she paid off the card. Then, she started an emergency fund. Slowly.
-clip: coin jar | jar coins savings
-objeto: jar | coin jar
+clip: coin jar | money jar coins | savings jar
+objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+pin: 98141
 quien: nadie
 lugar: cocina
 
 texto: It took her eleven months to clear the card. Eleven months of the same transfer, on the same day.
 clip: credit card | credit card payment
-objeto: credit card | card
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 rotulo: NOVEMBER 2020 · CARD $0
 
 texto: Then the money that used to go to interest started going {+to her}.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 
 texto: Some months she slipped. A dinner too many. A dress she didn't need. {!It wasn't perfect}.
 clip: shopping bags | shopping bags store
-objeto: shopping bags | shopping bag
+objeto: shopping bags | shopping bag | paper bags | shopping
 quien: nadie
 lugar: tienda
 
@@ -528,8 +539,9 @@ musica: suspense
 musica: esperanza
 
 texto: December 2022. Nina's emergency fund: {+nine thousand dollars}. For the first time in her life.
-clip: coin jar | jar coins savings
-objeto: jar | coin jar
+clip: coin jar | money jar coins | savings jar
+objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+pin: 98141
 quien: nadie
 lugar: cocina
 rotulo: DECEMBER 2022 · +$9,000
@@ -555,6 +567,7 @@ musica: emotivo
 
 texto: Two nurses. The same hospital. The same city.
 clip: denver aerial | city aerial drone
+objeto: denver
 quien: nadie
 lugar: ciudad
 
@@ -572,12 +585,13 @@ lugar: ciudad
 
 texto: The difference between them was never how much they earned.
 clip: hospital building | hospital building exterior
+objeto: hospital
 quien: nadie
 lugar: oficina
 
 texto: It was {+what they did with the next dollar}. The very first month after the raise.
-clip: dollar bills money | counting money dollars
-objeto: money | dollars | dollar | cash
+clip: dollar bills | counting dollars | us dollar bills
+objeto: dollar | dollars
 quien: nadie
 lugar: casa
 

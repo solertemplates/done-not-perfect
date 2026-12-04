@@ -91,6 +91,11 @@ Documentales estilo *true crime* sobre dinero, de unos 9 minutos (8:30-9:30), en
   - ninguna música dura más de 20 s; cambia con cada giro o escena (`musica:`);
   - cada cambio es lento: la anterior se apaga, casi un segundo de respiro y la siguiente entra suave.
 
+**REGLA DE ORO:** todo objeto, lugar o acción importante que nombra la voz tiene que verse tal cual: mismo objeto, color, tipo y nivel económico (taza roja = taza roja; coche familiar, nunca un taxi; teléfono = teléfono).
+- Al escribir el guion, márcalo con `objeto:` (por ejemplo `objeto: red mug | red cup`). Solo vale un clip cuyas etiquetas tengan TODAS las palabras de una alternativa.
+- En cada pull request, `python -m dnp.doc --objetos` busca en Pixabay el clip exacto de cada objeto y deja `<id>_objetos.txt` en la rama `previews-largo`. Si un objeto sale como ❌ FALTA, se fija con `pin:` (id de Pixabay) o se cambia la frase por un objeto que sí exista; nunca otro objeto distinto.
+- Antes de cada render se escribe `videos/<id>_objetos.txt` con cada objeto y el clip usado (✅ EXACTO, 📌 PIN o ❌ FALTA).
+
 **Cada caso son dos archivos:** `NN_caso_<nombre>_guion_en.txt` (todo) y `NN_caso_<nombre>_guion_es.txt` (solo el texto, frase a frase; lo que se ve se toma del inglés).
 
 ```

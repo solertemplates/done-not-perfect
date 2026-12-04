@@ -109,6 +109,16 @@ def test_puntuacion_de_clips():
     assert b.puntuar(_cand({"seoul", "street", "city", "evening"}), "city street evening", "nadie", 5) is None
     assert b.puntuar(_cand({"spaceship", "city", "skyline"}), "city skyline", "nadie", 5) is None  # nada de naves
     assert b.puntuar(_cand({"stomach", "anatomy", "school"}), "nursing school", "nadie", 5) is None
+    assert b.puntuar(_cand({"flower", "bell", "jar"}), "coin jar", "nadie", 5) is None  # una flor no es un tarro
+    assert b.puntuar(_cand({"gaming", "mouse", "magnifier"}), "magnifying glass", "nadie", 5) is None
+    assert b.puntuar(_cand({"euro", "money", "bills"}), "bills", "nadie", 5) is None  # dólares, no euros
+    assert b.puntuar(_cand({"plant", "coins", "growing"}), "coins growing plant", "nadie", 5) is not None  # si se pide
+    assert b.puntuar(_cand({"teddy", "bear", "child", "writing", "notebook"}), "writing notebook", "nadie", 5) is None
+    assert b.puntuar(_cand({"crowd", "crossing", "city", "street"}), "city street", "nadie", 5) is None
+    # Un todoterreno es un coche, y una tarjeta de crédito puede salir con el portátil de una compra online.
+    assert b.puntuar(_cand({"suv", "car", "road"}), "suv", "nadie", 5, ["suv", "family car"]) is not None
+    assert b.puntuar(_cand({"credit", "card", "laptop", "payment"}), "credit card", "nadie", 5, ["credit card"]) is not None
+    assert b.puntuar(_cand({"taxi", "car", "yellow"}), "family car", "nadie", 5, ["family car"]) is None  # nunca un taxi
     # Si la voz nombra un objeto, tiene que verse ese objeto (nunca otro).
     assert b.puntuar(_cand({"red", "mug", "coins"}), "red mug coins", "nadie", 5, ["red mug", "mug"]) is not None
     assert b.puntuar(_cand({"coffee", "cup", "table"}), "coffee cup", "nadie", 5, ["red mug", "mug"]) is None
@@ -117,7 +127,7 @@ def test_puntuacion_de_clips():
 def test_sin_clips_nunca_bloquea_el_video():
     """Si una frase no tiene clips (ni planos neutros), se reutiliza un plano ya elegido y se avisa."""
     b = cl.Buscador.__new__(cl.Buscador)
-    b.usados, b.recientes, b.avisos, b.buscar = set(), [], [], lambda q: []
+    b.usados, b.recientes, b.avisos, b.buscar, b.informe = set(), [], [], lambda q: [], []
     gu_f = gu.Frase({"en": "Nothing here.", "es": "Nada."}, ["zzz"], lugar="tienda")
     with pytest.raises(RuntimeError):
         b.elegir(gu_f, [3.0])
@@ -281,6 +291,7 @@ def test_montaje_corto_de_principio_a_fin(tmp_path, monkeypatch):
     class BuscadorFalso:
         def __init__(self, cache, avisos=None):
             self.i = 0
+            self.informe = []
 
         def elegir(self, frase, segundos):
             out = []
@@ -332,3 +343,26 @@ def test_casos_pendientes(tmp_path):
     (tmp_path / "ERRORES.txt").write_text("########## LARGOS ##########\nArchivo: episodios_largos/"
                                           "01_caso_mismo_sueldo_guion_en.txt\n", encoding="utf-8")
     assert any("01_caso" in str(p) for p in pendientes(tmp_path))  # falló la última vez: se reintenta
+
+
+def test_informe_de_objetos():
+    from dnp.doc import objetos as ob
+
+    g = gu.cargar(EJEMPLO)
+    taza = next(f for f in g.frases() if f.objeto and f.objeto[0] == "red mug")
+    otra = next(f for f in g.frases() if f.objeto and f.objeto[0] != "red mug")
+    regs = [(taza, [(_cand({"red", "mug"}), "exacto")]), (otra, [(_cand({"kitchen"}), "neutro")])]
+    t = ob.informe(g, regs)
+    assert "✅ EXACTO" in t and "❌ FALTA" in t and "HAY QUE ARREGLAR" in t and "red mug" in t
+    assert ob.faltan(regs) == [regs[1]]
+
+
+def test_cada_objeto_importante_esta_marcado():
+    """Regla de oro: los lugares y objetos clave que nombra la voz llevan objeto: (se ven tal cual)."""
+    for caso in sorted((RAIZ / "episodios_largos").glob("*_guion_en.txt")):
+        g = gu.cargar(caso)
+        for f in g.frases():
+            t = f.limpio("en").lower()
+            for palabra in ("red mug", "las vegas", "hospital", "credit card", "jar"):
+                if palabra in t and not f.es_testigo:
+                    assert f.objeto, f"{caso.name}: \"{f.limpio('en')[:60]}\" nombra '{palabra}' sin objeto:"

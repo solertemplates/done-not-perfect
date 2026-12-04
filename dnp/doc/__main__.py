@@ -76,6 +76,8 @@ def procesar(archivos: list[Path], destino: Path | None, salida: Path, solo_prue
                 shutil.copy(r["mp4"], destino / f"{n}.mp4")
                 shutil.copy(r["miniatura"], destino / f"{n}_miniatura.png")
                 (destino / f"{n}_textos.txt").write_text(generar(g, idioma, r["linea"], r["musica"]), encoding="utf-8")
+                if r.get("objetos") and r["objetos"].exists():
+                    shutil.copy(r["objetos"], destino / f"{g.id}_objetos.txt")
         print(f"✅ {nombre}: publicado en {', '.join(g.nombre(i) for i in resultado)}")
     if destino is not None:
         destino.mkdir(parents=True, exist_ok=True)
@@ -85,6 +87,30 @@ def procesar(archivos: list[Path], destino: Path | None, salida: Path, solo_prue
         else:
             (destino / ".sin_errores_largos").write_text("", encoding="utf-8")
     return len(problemas)
+
+
+def revisar_objetos(archivos: list[Path], destino: Path) -> int:
+    """Regla de oro: comprueba en Pixabay que cada objeto que nombra la voz tiene su clip exacto."""
+    from .clips import Buscador
+    from .objetos import faltan, informe, revisar
+
+    destino.mkdir(parents=True, exist_ok=True)
+    for ruta in archivos:
+        try:
+            g = cargar(ruta)
+        except ErrorConfig as e:
+            print(f"❌ {e}")
+            continue
+        if g.modo == "borrador":
+            continue
+        b = Buscador(CACHE, [])
+        registros = revisar(g, b)
+        (destino / f"{g.id}_objetos.txt").write_text(informe(g, registros, b.rechazos, getattr(b, "crudos", None)), encoding="utf-8")
+        malos = faltan(registros)
+        print(f"{'✅' if not malos else '⚠'} {g.id}: {len(malos)} objetos sin clip exacto")
+        for f, _ in malos:
+            print(f"   - \"{f.limpio('en')[:70]}\" → {' | '.join(f.objeto)}")
+    return 0  # es un informe: no bloquea
 
 
 def pendientes(videos: Path | None = None) -> list[Path]:
@@ -116,6 +142,8 @@ def main(argv=None):
     ap.add_argument("--salida", default="salida/largos")
     ap.add_argument("--solo-validar", action="store_true", help="solo comprueba que los guiones estén bien")
     ap.add_argument("--prueba", action="store_true", help="solo los primeros 60 s (para los pull requests)")
+    ap.add_argument("--objetos", action="store_true",
+                    help="solo busca el clip de cada objeto que nombra la voz y escribe <id>_objetos.txt en --destino")
     ap.add_argument("--pendientes", action="store_true",
                     help="escribe los casos sin vídeo o que fallaron la última vez (uno por línea) y sale")
     args = ap.parse_args(argv)
@@ -136,6 +164,8 @@ def main(argv=None):
     if not archivos:
         print("No hay vídeos largos que procesar.")
         return 0
+    if args.objetos:
+        return revisar_objetos(archivos, Path(args.destino or "salida/objetos"))
     if args.solo_validar:
         malos = 0
         for a in archivos:

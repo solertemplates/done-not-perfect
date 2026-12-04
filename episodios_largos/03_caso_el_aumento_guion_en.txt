@@ -483,6 +483,7 @@ lugar: casa
 texto: First, she paid off the card. Then, she started an emergency fund. Slowly.
 clip: coin jar | money jar coins | savings jar
 objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+pin: 98141
 quien: nadie
 lugar: cocina
 
@@ -540,6 +541,7 @@ musica: esperanza
 texto: December 2022. Nina's emergency fund: {+nine thousand dollars}. For the first time in her life.
 clip: coin jar | money jar coins | savings jar
 objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+pin: 98141
 quien: nadie
 lugar: cocina
 rotulo: DECEMBER 2022 · +$9,000

@@ -293,6 +293,7 @@ musica: emotivo
 texto: Sarah emptied it into a glass jar with one word on the label: {+emergency}.
 clip: coin jar | money jar coins | savings jar
 objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+pin: 98141
 quien: nadie
 lugar: cocina
 evidencia: GLASS JAR · LABEL: “EMERGENCY”
@@ -407,6 +408,7 @@ lugar: casa
 texto: Sarah opened the jar, and her savings account. {+Seven months of expenses}.
 clip: coin jar | money jar coins | savings jar
 objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+pin: 98141
 quien: nadie
 lugar: cocina
 

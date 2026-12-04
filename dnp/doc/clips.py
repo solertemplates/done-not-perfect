@@ -73,6 +73,12 @@ DESENTONA = {"abandoned", "ruin", "ruins", "destroyed", "dirty", "decay", "horro
              "sport", "sports", "stadium", "girl", "boy", "schoolgirl", "schoolboy"}
 # Objetos que llaman la atención: si la frase no los pide, el clip no encaja (p. ej. "notebook" no es un portátil).
 LLAMATIVOS = {"laptop", "computer", "keyboard", "smartphone", "phone", "tablet", "car", "dog", "cat", "baby"}
+# Lo que un objeto pedido lleva consigo: un todoterreno es un coche; una tarjeta de crédito puede salir con el
+# portátil o el móvil de una compra online.
+IMPLICA = {"suv": {"car", "vehicle"}, "dealership": {"car", "vehicle"}, "showroom": {"car", "vehicle"},
+           "credit": {"laptop", "computer", "phone", "smartphone", "keyboard", "online", "shopping"},
+           "banking": {"phone", "smartphone", "laptop"}, "parking": {"car"}, "garage": {"car"},
+           "repair": {"car"}, "used": {"car"}}
 
 
 @dataclass
@@ -119,7 +125,10 @@ class Buscador:
         self.k_pexels = os.environ.get("PEXELS_API_KEY", "").strip()
         self.usados: set[str] = set()
         self.recientes: list = []  # (candidato, ruta) ya elegidos, por si hay que reutilizar uno
-        self.informe: list = []  # (frase, [(candidato, origen)]): para el informe de objetos (videos/<id>_objetos.txt)
+        self.informe: list = []
+        self.motivo = ""
+        self.por_objeto: dict = {}  # objeto -> [(candidato, ruta)] exactos ya usados (para repetir el mismo)
+        self.rechazos: dict = {}  # objeto -> [(página, motivo)] candidatos con el objeto que se descartaron  # (frase, [(candidato, origen)]): para el informe de objetos (videos/<id>_objetos.txt)
         self.avisos = avisos if avisos is not None else []
         self._analisis: dict = {}
         if not self.k_pixabay and not self.k_pexels:
@@ -203,31 +212,44 @@ class Buscador:
 
         `objeto`: lo que la voz nombra y TIENE que verse (lista de alternativas, p. ej. ["red mug", "mug"]).
         """
+        self.motivo = ""
         etiquetas = " ".join(c.etiquetas)
+        pedidas = _palabras(consulta) | {w for o in (objeto or []) for w in _palabras(o)}
+        pedidas |= {x for w in list(pedidas) for x in IMPLICA.get(w, ())}
         if c.duracion < minimo or c.alto < 1080 or c.ancho < 1920 or c.ancho / max(1, c.alto) < 1.6:
+            self.motivo = f"calidad o duración ({c.ancho}x{c.alto}, {c.duracion:.0f} s)"
             return None
         if any(b in etiquetas for b in BARATO) or any(s in etiquetas for s in LENTO):
+            self.motivo = "aspecto barato o cámara lenta"
             return None
         if any(t in c.etiquetas for t in CARAS):
+            self.motivo = "cara de cerca (etiquetas)"
             return None
-        if (_palabras(etiquetas) & {_singular(d) for d in DESENTONA}) - _palabras(consulta):  # salvo si se pide
+        fuera = (_palabras(etiquetas) & {_singular(d) for d in DESENTONA}) - pedidas  # salvo si se pide
+        if fuera:
+            self.motivo = f"no encaja: {', '.join(sorted(fuera))}"
             return None
         palabras_tags = _palabras(etiquetas)
         if objeto and not any(_palabras(o) - VACIAS <= palabras_tags for o in objeto):
+            self.motivo = "no enseña el objeto"
             return None  # no se ve el objeto que dice la voz: mejor un plano neutro que otro objeto
         if quien == "sarah" and palabras_tags & HOMBRE and not palabras_tags & MUJER:
+            self.motivo = "es un hombre (la frase es de ella)"
             return None
         if quien == "mark" and palabras_tags & MUJER and not palabras_tags & HOMBRE:
+            self.motivo = "es una mujer (la frase es de él)"
             return None
         todas = _palabras(consulta) - VACIAS
         clave = todas - {_singular(g) for g in GENERICOS}  # lo importante: objetos, acciones, lugares
         coinciden = len(clave & palabras_tags)
         hace_falta = 1 if len(clave) <= 1 else 2
-        if coinciden < hace_falta:
+        if coinciden < hace_falta and not (objeto and any(_palabras(o) - VACIAS <= palabras_tags for o in objeto)):
+            self.motivo = "pocas palabras de la búsqueda"
             return None  # no muestra lo que dice la voz: mejor un plano neutro del lugar
         genericas = len((todas - clave) & palabras_tags)
-        sobran = ({_singular(x) for x in LLAMATIVOS} & palabras_tags) - todas
+        sobran = ({_singular(x) for x in LLAMATIVOS} & palabras_tags) - pedidas
         if sobran:
+            self.motivo = f"sale algo que la voz no dice: {', '.join(sorted(sobran))}"
             return None  # sale algo que la voz no dice (un portátil, un perro...)
         extra = len(_palabras(CONTINUIDAD.get(quien, "")) & palabras_tags)
         return coinciden * 12 + genericas * 3 + extra * 4 + np.log1p(c.popularidad) + min(c.duracion, 20) * 0.1
@@ -307,6 +329,8 @@ class Buscador:
                 if p is not None:
                     candidatos.append((p, c))
                     origen[c.clave] = "exacto" if objeto else "clip"
+                elif objeto and any(_palabras(o) - VACIAS <= _palabras(" ".join(c.etiquetas)) for o in objeto):
+                    self.rechazos.setdefault(tuple(objeto), []).append((c.pagina or c.clave, self.motivo))
         candidatos.sort(key=lambda x: -x[0])
         elegidos = []
         for p, c in candidatos:
@@ -321,9 +345,23 @@ class Buscador:
                 continue
             ok, motivo = self.analizar(ruta, frase.quien)
             if not ok:
+                if objeto:
+                    self.rechazos.setdefault(tuple(objeto), []).append((c.pagina or c.clave, motivo))
                 continue
             self.usados.add(c.clave)
             elegidos.append((c, ruta))
+        # Si el objeto ya salió antes con un clip exacto, se repite ese mismo (otro momento del clip): mismo objeto,
+        # misma taza roja, y además hay continuidad.
+        if objeto:
+            clave_obj = tuple(objeto)
+            nuevos = [(c, r) for c, r in elegidos if origen.get(c.clave) in ("exacto", "pin")]
+            self.por_objeto.setdefault(clave_obj, []).extend(nuevos)
+            previos = [x for x in self.por_objeto.get(clave_obj, []) if x not in elegidos]
+            k = 0
+            while len(elegidos) < len(segundos) and previos:
+                elegidos.append(previos[k % len(previos)])
+                origen[previos[k % len(previos)][0].clave] = "mismo"
+                k += 1
         # Lo que falte: plano neutro del lugar (sin manos), nunca uno sin relación. Si ni así,
         # una vista de la ciudad (siempre hay), y como último recurso se reutiliza un plano ya elegido.
         for lugar in dict.fromkeys([frase.lugar, "ciudad"]):

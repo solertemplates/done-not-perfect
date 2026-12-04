@@ -13,7 +13,8 @@ from __future__ import annotations
 
 from .guion import Guion
 
-MARCA = {"exacto": "✅ EXACTO", "pin": "📌 PIN", "clip": "✅ EXACTO", "neutro": "❌ FALTA", "repetido": "❌ FALTA"}
+MARCA = {"exacto": "✅ EXACTO", "pin": "📌 PIN", "clip": "✅ EXACTO", "mismo": "✅ EXACTO (el mismo clip que antes)",
+         "neutro": "❌ FALTA", "repetido": "❌ FALTA"}
 
 
 def faltan(registros) -> list:
@@ -22,7 +23,7 @@ def faltan(registros) -> list:
             if f.objeto and any(o in ("neutro", "repetido") for _, o in clips)]
 
 
-def informe(g: Guion, registros) -> str:
+def informe(g: Guion, registros, rechazos: dict | None = None) -> str:
     """Texto del informe a partir de Buscador.informe (frase, [(candidato, origen)])."""
     con_objeto = [(f, clips) for f, clips in registros if f.objeto]
     malos = faltan(registros)
@@ -40,6 +41,9 @@ def informe(g: Guion, registros) -> str:
         for c, origen in clips:
             etiquetas = ", ".join(sorted(c.etiquetas))[:120]
             lineas.append(f"  {MARCA.get(origen, origen)}  {c.pagina or c.clave}  (etiquetas: {etiquetas})")
+        if any(o in ("neutro", "repetido") for _, o in clips) and rechazos:
+            for pagina, motivo in list(dict.fromkeys(rechazos.get(tuple(f.objeto), [])))[:5]:
+                lineas.append(f"     descartado: {pagina} → {motivo}")
         lineas.append("")
     return "\n".join(lineas).rstrip() + "\n"
 

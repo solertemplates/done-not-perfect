@@ -561,7 +561,7 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
     from .objetos import faltan, informe
 
     objetos = carpeta / f"{g.id}_objetos.txt"
-    objetos.write_text(informe(g, buscador.informe), encoding="utf-8")
+    objetos.write_text(informe(g, buscador.informe, getattr(buscador, "rechazos", None)), encoding="utf-8")
     for f, _ in faltan(buscador.informe):
         avisos.append(f"Sin clip exacto para \"{f.limpio('en')[:60]}\" ({' | '.join(f.objeto)}): poner pin: o cambiar la frase.")
     registro = []
@@ -578,7 +578,7 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
             c, ruta = clips[min(tr.n, len(clips) - 1)]
             info = sondear(ruta)
             libre = max(0.0, info["duracion"] - tr.dur - 0.6)
-            desde = 0.3 + libre * 0.35
+            desde = 0.3 + libre * (0.15 + 0.7 * ((hash((g.id, k)) & 0xFFFF) / 0xFFFF))  # otro momento si se repite
             n = int(round((tr.inicio + tr.dur) * FPS)) - int(round(tr.inicio * FPS))  # suma exacta de fotogramas
             testigo = tr.frase in por_frase and todas[tr.frase].es_testigo
             trabajos.append((str(ruta), desde, tr.dur, tmp / f"t{k:04d}.mp4", hash((g.id, k)) & 0xFFFF, n, testigo))

@@ -1,0 +1,416 @@
+INFORME DE OBJETOS — CASE 01: SAME SALARY (caso01_mismo_sueldo)
+Regla de oro: todo objeto que nombra la voz se ve tal cual (mismo objeto, color, tipo y nivel).
+Objetos: 79 · exactos: 79 · sin clip exacto: 0
+
+"March 2024. Portland, Oregon. Two files on the table."
+  ES: "Marzo de 2024. Portland, Oregón. Dos expedientes sobre la mesa."
+  Objeto: portland | oregon
+  ✅ EXACTO  https://pixabay.com/videos/id-28268/  (etiquetas: indian beach, landscape, ocean, oregon, rocks, sun, waves)
+
+"…and the other owes forty-one thousand dollars."
+  ES: "…y el otro debe cuarenta y un mil dólares."
+  Objeto: bills | bill | invoice
+  ✅ EXACTO  https://pixabay.com/videos/id-153460/  (etiquetas: 100, american, banknotes, bills, budget, business, cash, counting, currency, dollar, economy, exchange, finance, financi)
+
+"October 2014. A tiny rented apartment on the east side of Portland."
+  ES: "Octubre de 2014. Un apartamento diminuto de alquiler, al este de Portland."
+  Objeto: apartment building | apartment
+  ✅ EXACTO  https://pixabay.com/videos/id-186346/  (etiquetas: apartment buildings, architecture, brick, housetop, rain, rainy day, roof tiles, skylight, wet)
+
+"Mark and Sarah had just signed their first lease."
+  ES: "Marcos y Sara acababan de firmar su primer contrato de alquiler."
+  Objeto: contract | signature | signing
+  ✅ EXACTO  https://pixabay.com/videos/id-198901/  (etiquetas: agreement, attorney, business, contract, entrepreneur, firm, judge, law, legal, sign, warning)
+
+"They worked at the same logistics company, with the same job title."
+  ES: "Trabajaban en la misma empresa de logística, con el mismo puesto."
+  Objeto: warehouse | logistics
+  ✅ EXACTO  https://pixabay.com/videos/id-23008/  (etiquetas: cargo, container, container terminal, export, harbor, harbour, industry, logistics, port, ship, shipping, terminal, tran)
+
+"Same paycheck: three thousand two hundred dollars a month."
+  ES: "El mismo sueldo: tres mil doscientos dólares al mes."
+  Objeto: dollar | dollars
+  ✅ EXACTO  https://pixabay.com/videos/id-46930/  (etiquetas: american, american dollar, bank, bill, business, cash, currency, detail, dollar, financial, green, money, paper, united )
+
+"Same age: twenty-six. Same rent split down the middle: nine hundred dollars each."
+  ES: "La misma edad: veintiséis. El alquiler a medias: novecientos dólares cada uno."
+  Objeto: keys | key
+  ✅ EXACTO  https://pixabay.com/videos/id-109146/  (etiquetas: count, days wealthy, dollar, invest, key, luxury, man, money, rich, save up, stack, to buy)
+
+"Same old cars. Same student loans. Same dreams of buying a house one day."
+  ES: "Los mismos coches viejos. Los mismos préstamos de estudios. El mismo sueño de comprar una casa algún día."
+  Objeto: house | houses | home
+  ✅ EXACTO  https://pixabay.com/videos/id-269891/  (etiquetas: aerial view, agua, allotment, city, clouds, district, field, forest, highway, horizon, houses, interlakes, lake, neighbo)
+
+"If you had looked at their bank accounts that week, you couldn't have told them apart."
+  ES: "Si hubieras mirado sus cuentas esa semana, no habrías sabido distinguirlos."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-8256/  (etiquetas: author, creativity, education, homework, idea, letter, notes, office, paper, pen, pencil, school, study, table, write, w)
+  ✅ EXACTO  https://pixabay.com/videos/id-36473/  (etiquetas: disposal, drone, earth day, energy, environment, garbage, icon, junk, landfill, litter, mountain, paper, pencil, pile, p)
+
+"She opened a small notebook and wrote one line."
+  ES: "Abrió una libreta pequeña y escribió una sola línea."
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-107189/  (etiquetas: book, candle light, feather, historic, ink, journal, letter, library, old, quill, vintage, writing)
+
+""Pay myself first. Every payday. No matter what.""
+  ES: ""Primero me pago a mí. Cada día de cobro. Pase lo que pase.""
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-34258/  (etiquetas: book, business, desk, diary, document, feminine, journal, journalism, note, notebook, notepad, notes, office, paper, pen)
+
+"She put a red mug on the kitchen shelf, and dropped in a few coins."
+  ES: "Puso una taza roja en la estantería de la cocina y dejó caer unas monedas."
+  Objeto: red mug | red cup | red coffee cup
+  ✅ EXACTO  https://pixabay.com/videos/id-116700/  (etiquetas: anonymous, book, book reading, cup, drink, food, glass, leaning tower of pisa, leather sofa, man, mug, read, reading, re)
+  ✅ EXACTO  https://pixabay.com/videos/id-790/  (etiquetas: brew, cooking, cup, drink, health, hibiscus, kitchen, lemon, red, tea, useful, vacation)
+
+"Twelve dollars and forty cents."
+  ES: "Doce dólares con cuarenta centavos."
+  Objeto: coins | coin
+  ✅ EXACTO  https://pixabay.com/videos/id-12564/  (etiquetas: back, coin, money, slowly)
+
+"It looked like nothing. Investigators call this a small clue. Easy to miss."
+  ES: "Parecía nada. Los investigadores lo llaman una pequeña pista. Fácil de pasar por alto."
+  Objeto: magnifying glass
+  ✅ EXACTO  https://pixabay.com/videos/id-123839/  (etiquetas: adhesive, handcraft, hobby, magnifying glass, modelling, paint brush, plastic, seat)
+
+"Payday came every two weeks."
+  ES: "El sueldo llegaba cada dos semanas."
+  Objeto: calendar
+  ✅ EXACTO  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+
+"And every payday, before paying anything else, Sarah moved two hundred dollars into a separate account."
+  ES: "Y cada día de cobro, antes de pagar nada, Sara pasaba doscientos dólares a otra cuenta."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-64594/  (etiquetas: app, call, communicate, communication, connection, contact, digital, internet, mobile, mobile phone, modern, phone, scre)
+  ✅ EXACTO  https://pixabay.com/videos/id-38084/  (etiquetas: business, cellphone, communication, device, female, holding, media, mobile, people, person, phone, smartphone, technolog)
+
+"Not a fortune. Just a habit."
+  ES: "No era una fortuna. Solo un hábito."
+  Objeto: piggy bank | coins
+  ✅ EXACTO  https://pixabay.com/videos/id-46401/  (etiquetas: accounting, banknotes, business, cash, currency, economy, eur, finance, fiscal, income, investments, money, piggy bank, )
+
+"Some months it hurt. She skipped a concert. She took the bus instead of a taxi."
+  ES: "Algunos meses dolía. Se perdió un concierto. Tomó el autobús en vez de un taxi."
+  Objeto: bus
+  ✅ EXACTO  https://pixabay.com/videos/id-80619/  (etiquetas: architecture, building, city, machinery, megalopolis, road, russia, street, traffic, trolley bus)
+  ✅ EXACTO  https://pixabay.com/videos/id-384244/  (etiquetas: 4k footage, 4k video, autumn trees, bus stop, city buses, clean city, commute, crosswalk, europe, public transport, road)
+
+"But she never skipped the transfer. Not once in the first year."
+  ES: "Pero nunca se saltó la transferencia. Ni una vez en el primer año."
+  Objeto: calendar
+  ✅ EXACTO  https://pixabay.com/videos/id-141487/  (etiquetas: 2023, beach, calendar, celebration, date, holiday, idea, island, new year, note, ocean, sea, sign, time, to draw, touris)
+
+"Remember that word: later. In this case, it turned out to be the most expensive word of all."
+  ES: "Recuerda esa palabra: más adelante. En este caso, resultó ser la palabra más cara de todas."
+  Objeto: clock
+  ✅ EXACTO  https://pixabay.com/videos/id-151868/  (etiquetas: clocks, clockwork, closeup, mechanical, mechanically, old, pocket watch, retro, ticking, time, timepiece, vintage, watch)
+  ✅ EXACTO  https://pixabay.com/videos/id-144362/  (etiquetas: clock, gear, heart, the mechanism of, ticking, traffic, wheel)
+
+"The same week, he walked into a car dealership."
+  ES: "Esa misma semana, entró en un concesionario."
+  Objeto: car dealership | car showroom | suv
+  ✅ EXACTO  https://pixabay.com/videos/id-338813/  (etiquetas: 4x4, automobile, car, dune, flare, ibiza, jeep, landscape, lens, mediterranean, nature, road, roadway, route, salt, sea,)
+
+"A new SUV. Shiny. Smelling of leather."
+  ES: "Un todoterreno nuevo. Brillante. Con olor a cuero."
+  Objeto: suv | family car | minivan | station wagon | car driving
+  ✅ EXACTO  https://pixabay.com/videos/id-23232/  (etiquetas: architecture, bridge, cars, city, container, driving, highway, industry, live wallpaper, logistic, port, road, terminal,)
+
+"The salesman said the magic words: "only four hundred and twelve a month.""
+  ES: "El vendedor dijo las palabras mágicas: "solo cuatrocientos doce al mes"."
+  Objeto: car keys | car key | key
+  ✅ EXACTO  https://pixabay.com/videos/id-16178/  (etiquetas: dampers, foreground, hammers, instruments, keys, music, piano, ropes)
+
+"Seventy-two months. Six years."
+  ES: "Setenta y dos meses. Seis años."
+  Objeto: calendar
+  ✅ EXACTO  https://pixabay.com/videos/id-141489/  (etiquetas: annual, beach, calendar, celebration, christmas, feelings, holiday, idea, island, new, new year, note, ocean, sea, sign,)
+
+"Mark drove it home that same afternoon. He felt like he had finally made it."
+  ES: "Marcos se lo llevó a casa esa misma tarde. Sentía que por fin lo había conseguido."
+  Objeto: suv | family car | minivan | station wagon | car driving
+  ✅ EXACTO  https://pixabay.com/videos/id-536/  (etiquetas: 114063706, audi, automobile, car, couple, driving, excursion, love, luxury, road, road trip, street, traffic, travel, tr)
+  ✅ EXACTO  https://pixabay.com/videos/id-11490/  (etiquetas: above, adventure, aerial, car, cinematic, countryside, croatia, drive, driving, drone, flare, forest, freedom, island, j)
+
+"The raise was ninety dollars. The payment was four hundred and twelve. Mark didn't do the math."
+  ES: "La subida era de noventa dólares. La cuota, de cuatrocientos doce. Marcos no hizo la cuenta."
+  Objeto: calculator
+  ✅ EXACTO  https://pixabay.com/videos/id-59139/  (etiquetas: budget, business, calculator, cash, count, counting, economy, finance, money, mortgage, payment)
+  ✅ EXACTO  https://pixabay.com/videos/id-59138/  (etiquetas: business, calculate, calculator, checkout, cost, count, finance, money, money counting machine, pay)
+
+"To cover the gap, he opened his first credit card."
+  ES: "Para tapar el hueco, sacó su primera tarjeta de crédito."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"Dinners out, almost every Friday."
+  ES: "Cenas fuera, casi todos los viernes."
+  Objeto: restaurant | dinner
+  ✅ EXACTO  https://pixabay.com/videos/id-13534/  (etiquetas: bar, barista, cafe, christmas, coffee, decoration, design, drink, espresso, food, light, lights, people, restaurant, ret)
+
+"A brand-new phone he didn't really need."
+  ES: "Un móvil nuevo que en realidad no necesitaba."
+  Objeto: new phone | phone | smartphone
+  ✅ EXACTO  https://pixabay.com/videos/id-3176/  (etiquetas: app, cellphone, cellular, communication, communicator, device, digital, equipment, gadget, hand, internet, ios, iphone, )
+
+"A weekend in Seattle, paid in four installments."
+  ES: "Un fin de semana en Seattle, pagado a cuatro plazos."
+  Objeto: seattle
+  ✅ EXACTO  https://pixabay.com/videos/id-15810/  (etiquetas: night, rain, rainy, seattle, skyline, space needle, washington, west coast)
+
+"Each one felt small. But each one came with a monthly payment."
+  ES: "Cada cosa parecía pequeña. Pero cada una traía una cuota mensual."
+  Objeto: bills | bill | invoice
+  ✅ EXACTO  https://pixabay.com/videos/id-46922/  (etiquetas: american, american dollar, bank, bill, business, cash, currency, detail, dollar, financial, green, money, paper, united )
+
+"Meanwhile, back in the kitchen, the red mug was full."
+  ES: "Mientras tanto, en la cocina, la taza roja estaba llena."
+  Objeto: red mug | red cup | red coffee cup
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-116700/  (etiquetas: anonymous, book, book reading, cup, drink, food, glass, leaning tower of pisa, leather sofa, man, mug, read, reading, re)
+
+"Sarah emptied it into a glass jar with one word on the label: emergency."
+  ES: "Sara la vació en un tarro de cristal con una palabra en la etiqueta: emergencia."
+  Objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+  📌 PIN  https://pixabay.com/videos/id-98141/  (etiquetas: cash, coins, currency, economy, finance, glass, investing, investment, jar, money, profit, saving, stop motion)
+
+"Then she started again. Same mug. Same coins."
+  ES: "Y volvió a empezar. La misma taza. Las mismas monedas."
+  Objeto: coins | coin
+  ✅ EXACTO  https://pixabay.com/videos/id-119/  (etiquetas: blur, business, cash, coin, currency, finance, financial, hard money, head or tails, metal, money, specie, spinning, tra)
+
+"When the group planned a trip to Las Vegas, Sarah said no."
+  ES: "Cuando el grupo planeó un viaje a Las Vegas, Sara dijo que no."
+  Objeto: las vegas
+  ✅ EXACTO  https://pixabay.com/videos/id-21130/  (etiquetas: cliff, clouds, desert, geology, highway, hiking, landscape, las vegas, mountain, natural, nature, nevada, outdoors, pano)
+
+"Mark said yes, and put the hotel on the card."
+  ES: "Marcos dijo que sí, y cargó el hotel a la tarjeta."
+  Objeto: hotel
+  ✅ EXACTO  https://pixabay.com/videos/id-135164/  (etiquetas: apartment, business, hotel, lifestyle, reception, resort, room, service, travel, vacation)
+
+"December 2016. Sarah's savings: four thousand eight hundred dollars."
+  ES: "Diciembre de 2016. Los ahorros de Sara: cuatro mil ochocientos dólares."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-212508/  (etiquetas: documents, education, knowledge, paper, research, study)
+
+"Mark's credit card balance: two thousand nine hundred."
+  ES: "El saldo de la tarjeta de Marcos: dos mil novecientos."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"And then, in 2018, a letter arrived that only one of them could afford to open."
+  ES: "Y entonces, en 2018, llegó una carta que solo uno de los dos podía permitirse abrir."
+  Objeto: letter | envelope | mail
+  ✅ EXACTO  https://pixabay.com/videos/id-26771/  (etiquetas: book, hand, letter, man, message, office, pen, poem, writting)
+  ✅ EXACTO  https://pixabay.com/videos/id-1335/  (etiquetas: author, book author, composing, font, journalism, journalist, letters, machine, pages, print, printing, printmaking, typ)
+
+"February 2018. The company announced cuts."
+  ES: "Febrero de 2018. La empresa anunció recortes."
+  Objeto: office building | office
+  ✅ EXACTO  https://pixabay.com/videos/id-214888/  (etiquetas: architecture, barcelona, buildings, business, city, modern, office building, sky, skyscraper, spain)
+
+"Hours reduced by a third. For everyone."
+  ES: "Un tercio menos de horas. Para todos."
+  Objeto: letter | paper | document
+  ✅ EXACTO  https://pixabay.com/videos/id-10824/  (etiquetas: artist, artistic, artwork, creative, creativity, design, designer, draw, drawing, hand, paint, painting, paper, pen, pen)
+
+"This is where the two files start to look very different."
+  ES: "Aquí es donde los dos expedientes empiezan a ser muy distintos."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-87050/  (etiquetas: antique, author, calligraphy, contact, document, education, hand writing, ink, inkwell, letter, nostalgic, paper, pen, s)
+
+"Sarah opened the jar, and her savings account. Seven months of expenses."
+  ES: "Sara abrió el tarro, y su cuenta de ahorro. Siete meses de gastos."
+  Objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-98141/  (etiquetas: cash, coins, currency, economy, finance, glass, investing, investment, jar, money, profit, saving, stop motion)
+
+"She didn't panic. She cooked at home, cut back, and waited."
+  ES: "No entró en pánico. Cocinó en casa, recortó gastos y esperó."
+  Objeto: cooking
+  ✅ EXACTO  https://pixabay.com/videos/id-11612/  (etiquetas: cooking, cut, dinner, eating, food, fresh, gourmet, green, healthy, ingredient, kitchen, meal, nutrition, organic, peppe)
+
+"Mark opened his mail."
+  ES: "Marcos abrió su correo."
+  Objeto: envelope | letter | mail
+  ✅ EXACTO  https://pixabay.com/videos/id-51756/  (etiquetas: alphabets, book, creative, dictionary, english, fast, fast reading, go through, good, letters, look through, meaning, pa)
+
+"Car payment: four hundred and twelve. Card minimum: one hundred and ninety. Phone plan: eighty-five."
+  ES: "Cuota del coche: cuatrocientos doce. Mínimo de la tarjeta: ciento noventa. Tarifa del móvil: ochenta y cinco."
+  Objeto: bills | bill | invoice
+  ✅ EXACTO  https://pixabay.com/videos/id-93550/  (etiquetas: business, coins, currency, dollar bill, finance, money, october, paper money, payment, piggy bank, save up, savings, wor)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-153460/  (etiquetas: 100, american, banknotes, bills, budget, business, cash, counting, currency, dollar, economy, exchange, finance, financi)
+
+"So he did what so many people do. He paid one card with another card."
+  ES: "Así que hizo lo que hace tanta gente. Pagó una tarjeta con otra tarjeta."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"Investigators have a name for this. It's called a debt spiral."
+  ES: "Los investigadores tienen un nombre para esto. Se llama espiral de deuda."
+  Objeto: spiral
+  ✅ EXACTO  https://pixabay.com/videos/id-15168/  (etiquetas: blur, brown, crawl, crawling, desktop, fauna, food, garden, gastropod, house, macro, motion, move, nature, refreshment, )
+
+"It doesn't start with one big mistake. It starts with a lot of small yeses."
+  ES: "No empieza con un gran error. Empieza con muchos pequeños síes."
+  Objeto: shopping bags | shopping bag | paper bags | shopping
+  ✅ EXACTO  https://pixabay.com/videos/id-24114/  (etiquetas: busy, buy, customer, department store, escalator, fashion, live, mall, people, purchase, sale, sell, shop, shopping, sto)
+  ✅ EXACTO  https://pixabay.com/videos/id-7676/  (etiquetas: barcelona, europe, european, fashion, market place, people, secondhand, shopping mall, spain, spanish, tourism, tourists)
+
+"Yes to the upgrade. Yes to the delivery app. Yes to "I'll fix it next month.""
+  ES: "Sí a la mejora. Sí a la comida a domicilio. Sí a "ya lo arreglo el mes que viene"."
+  Objeto: delivery | food delivery
+  ✅ EXACTO  https://pixabay.com/videos/id-23759/  (etiquetas: cargo, container, delivery, export, industry, loading, logistics, night, port, ship, shipping, terminal, trade, transpor)
+  ✅ EXACTO  https://pixabay.com/videos/id-29594/  (etiquetas: arizona, city, delivery, downtown, drone, drone footage, drone shot, early morning, golden hour, morning, railway, sky, )
+
+"December 2018. Mark owed eleven thousand dollars."
+  ES: "Diciembre de 2018. Marcos debía once mil dólares."
+  Objeto: bills | bill | invoice
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-153460/  (etiquetas: 100, american, banknotes, bills, budget, business, cash, counting, currency, dollar, economy, exchange, finance, financi)
+
+"And Sarah? She was still dropping coins in the red mug."
+  ES: "¿Y Sara? Seguía echando monedas en la taza roja."
+  Objeto: red mug | red cup | red coffee cup
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-116700/  (etiquetas: anonymous, book, book reading, cup, drink, food, glass, leaning tower of pisa, leather sofa, man, mug, read, reading, re)
+
+"But this file holds one more clue: a page found inside Sarah's notebook."
+  ES: "Pero este expediente guarda una pista más: una página dentro de la libreta de Sara."
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-62457/  (etiquetas: book, burn, document, fire, fireplace, flames, literature, memory, notebook, notes, pages, read, souvenir)
+
+"It wasn't a budget. It was a list. Three rules."
+  ES: "No era un presupuesto. Era una lista. Tres reglas."
+  Objeto: list | paper | notebook
+  ✅ EXACTO  https://pixabay.com/videos/id-9037/  (etiquetas: book, browse, creativity, daily, document, hand, knowledge, notebook, open, opened, page, publication, study)
+
+""One: pay yourself first.""
+  ES: ""Una: primero págate a ti.""
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-79156/  (etiquetas: drawing, notebook, notes, pen, pencil, school)
+
+""Two: no payment that lasts longer than the thing you buy.""
+  ES: ""Dos: ninguna cuota que dure más que lo que compras.""
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-170117/  (etiquetas: journal, office, write, writing)
+
+""Three: wait thirty days before any big purchase.""
+  ES: ""Tres: espera treinta días antes de cualquier compra grande.""
+  Objeto: notebook | planner | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-43869/  (etiquetas: desk, diary, journal, notebook, notepad, paper, pen, typewriter, work, writing)
+
+"In 2017 she wanted a new laptop. She waited thirty days. Her old one still worked. She kept it."
+  ES: "En 2017 quería un portátil nuevo. Esperó treinta días. El viejo seguía funcionando. Se lo quedó."
+  Objeto: laptop
+  ✅ EXACTO  https://pixabay.com/videos/id-117/  (etiquetas: blur, developer, device, electronics, fingers, hands, home office, laptop, mobile, notebook, programmer, programming, ty)
+  ✅ EXACTO  https://pixabay.com/videos/id-2289/  (etiquetas: audio, earphones, electronics, entertainment, equipment, headphones, headset, jack, laptop, microphone, music, notebook,)
+
+"June 2020. Mark sat alone in his car, in an empty parking lot."
+  ES: "Junio de 2020. Marcos estaba solo en su coche, en un aparcamiento vacío."
+  Objeto: car | parking lot
+  ✅ EXACTO  https://pixabay.com/videos/id-85428/  (etiquetas: architecture, basement, building, man, manhattan, modern, new york city, night, parking lot, sad)
+
+"The number on his phone screen: twenty-three thousand dollars."
+  ES: "La cifra en la pantalla del móvil: veintitrés mil dólares."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-6945/  (etiquetas: android, mobile, phone, screen, scroll, smartphone, technology, touch)
+
+"He knocked on Sarah's door."
+  ES: "Llamó a la puerta de Sara."
+  Objeto: door
+  ✅ EXACTO  https://pixabay.com/videos/id-124170/  (etiquetas: ancient, architecture, castle, city, cityscape, door, fortress, gate, old, park, passage, tower, trees, tunnel, view, vi)
+
+"Not to ask for money. To ask for the notebook."
+  ES: "No para pedir dinero. Para pedir la libreta."
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-91851/  (etiquetas: bench, book, diary, journal, notebook, paper, park, pencil, write, writing)
+
+"He sold the SUV and bought a used car, paid in cash."
+  ES: "Vendió el todoterreno y compró un coche usado, pagado al contado."
+  Objeto: used car | old car | family car
+  ✅ EXACTO  https://pixabay.com/videos/id-7272/  (etiquetas: adventure, auto, bus, camper, car, classic, hippies, holidays, journey, old, retro, summer, transport, transportation, t)
+
+"He cut up two credit cards."
+  ES: "Cortó dos tarjetas de crédito."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"He wrote every debt on paper, from the smallest to the largest."
+  ES: "Escribió cada deuda en un papel, de la más pequeña a la más grande."
+  Objeto: list | paper
+  ✅ EXACTO  https://pixabay.com/videos/id-207982/  (etiquetas: antique, bible, book, civilization, leather, literature, object, old, pages, paper, retro, vintage, wood)
+
+"First target: the store card. Six hundred and forty dollars."
+  ES: "Primer objetivo: la tarjeta de la tienda. Seiscientos cuarenta dólares."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"It took him three months. When it hit zero, he wrote one word next to it: done."
+  ES: "Le costó tres meses. Cuando llegó a cero, escribió una palabra al lado: hecho."
+  Objeto: list | paper
+  ✅ EXACTO  https://pixabay.com/videos/id-22910/  (etiquetas: artist, colorful, colors, colourful, creative, creativity, design, drops, paint, painter, painting, paper, slow, white, )
+  ✅ EXACTO  https://pixabay.com/videos/id-27275/  (etiquetas: book, candle, education, knowledge, learn, literature, paper, read, reading)
+
+"And on the shelf of his own kitchen, he put a mug."
+  ES: "Y en la estantería de su propia cocina, puso una taza."
+  Objeto: mug | coffee mug
+  ✅ EXACTO  https://pixabay.com/videos/id-3595/  (etiquetas: aroma, beverage, cafe, caffeine, cappuccino, coffee, cup, cup of coffee, drink, espresso, hot, mocha, morning, mug, stea)
+
+"Remember the clue we told you to watch? Here it is."
+  ES: "¿Recuerdas la pista que te dijimos que vigilaras? Aquí está."
+  Objeto: magnifying glass
+  ✅ EXACTO  https://pixabay.com/videos/id-121090/  (etiquetas: handcraft, hobby, kit, magnifying glass, miniature, modelling, paint, photo-etched part)
+
+"It was that first night in 2014: pay yourself first, before anything else."
+  ES: "Fue aquella primera noche de 2014: págate primero, antes que nada."
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-258536/  (etiquetas: book, calligraphy, handwriting, journal, paper, pencil, scribe, writing)
+
+"So where are they now? The last page of this file was written in March 2024."
+  ES: "¿Y dónde están ahora? La última página de este expediente se escribió en marzo de 2024."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-87146/  (etiquetas: documents, file, office, paperwork)
+  ✅ EXACTO  https://pixabay.com/videos/id-349087/  (etiquetas: archive, balance, cabinet, document, file, folder, judge, justice, law, libra, paper, paragraph, spreadsheet, weigh)
+
+"Sarah has one year of expenses saved, no debt, and a small home of her own."
+  ES: "Sara tiene un año de gastos ahorrado, ninguna deuda y una casita propia."
+  Objeto: house | home
+  ✅ EXACTO  https://pixabay.com/videos/id-33279/  (etiquetas: ancient, architecture, baroque architecture, building, castle, cathedral, church, city, europe, european, france, front,)
+  ✅ EXACTO  https://pixabay.com/videos/id-85763/  (etiquetas: aerial, architecture, building, city, city landscape, downtown, exterior, house, panorama, scandinavia, skyline, sweden,)
+
+"She still has the red mug. These days, it holds coffee."
+  ES: "Todavía tiene la taza roja. Ahora sirve para el café."
+  Objeto: red mug | red cup | red coffee cup
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-116700/  (etiquetas: anonymous, book, book reading, cup, drink, food, glass, leaning tower of pisa, leather sofa, man, mug, read, reading, re)
+
+"Mark has paid off eighteen thousand dollars."
+  ES: "Marcos ha pagado dieciocho mil dólares."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-100344/  (etiquetas: feeling, feelings, hand, hands, letter, note, notes, office, paper, pen, post, to write, write, writing)
+
+"Two hundred dollars every payday doesn't sound like much."
+  ES: "Doscientos dólares cada cobro no parece mucho."
+  Objeto: dollar | dollars
+  ✅ EXACTO  https://pixabay.com/videos/id-50622/  (etiquetas: amount, counting, counting cash, currency, dollars, finance, income, investments, loan, money, pay, payment, prices, sal)
+
+"But ten years of paydays, without skipping one, is what made the difference in this case."
+  ES: "Pero diez años de cobros, sin saltarse ni uno, es lo que marcó la diferencia en este caso."
+  Objeto: calendar
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-141487/  (etiquetas: 2023, beach, calendar, celebration, date, holiday, idea, island, new year, note, ocean, sea, sign, time, to draw, touris)
+
+"Case 01 is closed. Here is the lesson."
+  ES: "El caso 01 está cerrado. Esta es la lección."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-212509/  (etiquetas: documents, education, papers, research)
+
+"What's your red mug going to be? Tell us in the comments where you'll start."
+  ES: "¿Cuál va a ser tu taza roja? Cuéntanos en los comentarios por dónde vas a empezar."
+  Objeto: red mug | red cup | red coffee cup
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-116700/  (etiquetas: anonymous, book, book reading, cup, drink, food, glass, leaning tower of pisa, leather sofa, man, mug, read, reading, re)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-790/  (etiquetas: brew, cooking, cup, drink, health, hibiscus, kitchen, lemon, red, tea, useful, vacation)
+
+"Next case: two friends. The same age. The same school."
+  ES: "Próximo caso: dos amigos. La misma edad. El mismo instituto."
+  Objeto: school
+  ✅ EXACTO  https://pixabay.com/videos/id-33041/  (etiquetas: aerial, building, california, city, college, drone, flags, los angeles, metro, nature, outdoor, people, road, school, st)

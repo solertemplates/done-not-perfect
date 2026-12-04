@@ -557,6 +557,13 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
         if necesarios:
             dur = [max(t.dur for ln in lineas.values() for t in ln.trozos if t.frase == fi)] * necesarios
             por_frase[fi] = buscador.elegir(f, dur)
+    # Regla de oro: informe de cada objeto que nombra la voz y el clip usado, antes de renderizar.
+    from .objetos import faltan, informe
+
+    objetos = carpeta / f"{g.id}_objetos.txt"
+    objetos.write_text(informe(g, buscador.informe), encoding="utf-8")
+    for f, _ in faltan(buscador.informe):
+        avisos.append(f"Sin clip exacto para \"{f.limpio('en')[:60]}\" ({' | '.join(f.objeto)}): poner pin: o cambiar la frase.")
     registro = []
     discoteca = Discoteca(cache)
     musicas: dict = {}
@@ -604,7 +611,7 @@ def renderizar(g: Guion, carpeta: Path, cache: Path, procesos: int | None = None
                         "-t", f"{ln.duracion:.3f}", "-movflags", "+faststart", str(mp4)], check=True)
         mini = carpeta / f"{g.nombre(idioma)}_miniatura.png"
         miniatura(base, mini, g.cab(idioma, "miniatura", g.cab(idioma, "titulo")), archivo_fuente)  # del plano limpio, sin subtítulos
-        salida[idioma] = {"mp4": mp4, "miniatura": mini, "linea": ln, "musica": titulos_musica}
+        salida[idioma] = {"mp4": mp4, "miniatura": mini, "linea": ln, "musica": titulos_musica, "objetos": objetos}
         print(f"✔ {mp4.name}: {ln.duracion:.1f} s, {mp4.stat().st_size / 1e6:.1f} MB")
     (carpeta / f"{g.id}_clips.json").write_text(json.dumps(registro, ensure_ascii=False, indent=1), encoding="utf-8")
     for d in salida.values():

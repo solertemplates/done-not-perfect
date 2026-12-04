@@ -182,6 +182,8 @@ jobs:
           if [ -z "$PIXABAY_API_KEY" ]; then echo "::error::Falta el secret PIXABAY_API_KEY."; fi
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             python -m dnp.doc --prueba --destino salida/largos_videos $(cat largos.txt)
+            # Regla de oro: el informe completo de objetos de cada caso (se ve en la rama previews-largo).
+            python -m dnp.doc --objetos --destino salida/largos_videos $(cat largos.txt)
           else
             python -m dnp.doc --destino salida/largos_videos $(cat largos.txt)
           fi
@@ -197,7 +199,7 @@ jobs:
             git fetch --quiet origin main
             git checkout --quiet -B publicar-largos origin/main
             mkdir -p videos
-            find salida/largos_videos -maxdepth 1 -type f \( -name '*.mp4' -o -name '*.png' -o -name '*_textos.txt' \) \
+            find salida/largos_videos -maxdepth 1 -type f \( -name '*.mp4' -o -name '*.png' -o -name '*_textos.txt' -o -name '*_objetos.txt' \) \
               -exec cp {} videos/ \;
             python -m dnp.errores fusionar salida/largos_videos videos  # solo el apartado LARGOS de ERRORES.txt
             git add -A videos

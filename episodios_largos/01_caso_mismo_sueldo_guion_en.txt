@@ -17,6 +17,7 @@ musica: suspense
 
 texto: March 2024. Portland, Oregon. Two files on the table.
 clip: city aerial drone | aerial city skyline
+objeto: portland | oregon
 quien: nadie
 lugar: ciudad
 rotulo: PORTLAND · MARCH 2024
@@ -53,6 +54,7 @@ lugar: casa
 
 texto: October 2014. A tiny rented apartment on the east side of Portland.
 clip: apartment building rain | apartment building exterior evening
+objeto: apartment building | apartment
 quien: nadie
 lugar: ciudad
 rotulo: OCTOBER 2014
@@ -65,6 +67,7 @@ lugar: casa
 
 texto: They worked at the same logistics company, with the same job title.
 clip: warehouse logistics boxes | logistics warehouse
+objeto: warehouse | logistics
 quien: nadie
 lugar: oficina
 
@@ -270,6 +273,7 @@ lugar: tienda
 
 texto: A weekend in Seattle, paid in four installments.
 clip: seattle aerial | seattle skyline
+objeto: seattle
 quien: nadie
 lugar: ciudad
 
@@ -328,6 +332,7 @@ lugar: ciudad
 
 texto: When the group planned a trip to Las Vegas, Sarah said no.
 clip: las vegas aerial night | las vegas strip
+objeto: las vegas
 quien: nadie
 lugar: ciudad
 
@@ -376,6 +381,7 @@ musica: intriga
 
 texto: February 2018. The company announced cuts.
 clip: office building | office building exterior
+objeto: office building | office
 quien: nadie
 lugar: oficina
 rotulo: FEBRUARY 2018
@@ -406,6 +412,7 @@ lugar: cocina
 
 texto: She didn't panic. She cooked at home, cut back, and waited.
 clip: woman cooking kitchen | cooking vegetables kitchen
+objeto: cooking
 quien: sarah
 lugar: cocina
 musica: emotivo
@@ -790,6 +797,7 @@ lugar: cocina
 
 texto: Next case: two friends. The same age. The same school.
 clip: school hallway | school building
+objeto: school
 quien: nadie
 lugar: ciudad
 musica: suspense

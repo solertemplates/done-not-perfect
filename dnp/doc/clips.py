@@ -70,7 +70,7 @@ DESENTONA = {"abandoned", "ruin", "ruins", "destroyed", "dirty", "decay", "horro
              "pound", "pounds", "yen", "rupee", "ruble", "shibuya",
              # Los protagonistas son adultos: nada de niños ni peluches; tampoco multitudes ni pistas deportivas.
              "child", "children", "kid", "kids", "baby", "bear", "crowd", "crowded", "crossing", "gym", "basketball",
-             "sport", "sports", "stadium"}
+             "sport", "sports", "stadium", "girl", "boy", "schoolgirl", "schoolboy"}
 # Objetos que llaman la atención: si la frase no los pide, el clip no encaja (p. ej. "notebook" no es un portátil).
 LLAMATIVOS = {"laptop", "computer", "keyboard", "smartphone", "phone", "tablet", "car", "dog", "cat", "baby"}
 
@@ -119,6 +119,7 @@ class Buscador:
         self.k_pexels = os.environ.get("PEXELS_API_KEY", "").strip()
         self.usados: set[str] = set()
         self.recientes: list = []  # (candidato, ruta) ya elegidos, por si hay que reutilizar uno
+        self.informe: list = []  # (frase, [(candidato, origen)]): para el informe de objetos (videos/<id>_objetos.txt)
         self.avisos = avisos if avisos is not None else []
         self._analisis: dict = {}
         if not self.k_pixabay and not self.k_pexels:
@@ -288,11 +289,13 @@ class Buscador:
         """Un clip distinto (y no usado antes) para cada trozo de la frase."""
         candidatos: list[tuple[float, Candidato]] = []
         vistos = set()
+        origen: dict[str, str] = {}
         largo = max(segundos) + 1.0
         for pid in frase.pin:
             for c in self.por_id(pid):
                 candidatos.append((1e9, c))
                 vistos.add(c.clave)
+                origen[c.clave] = "pin"
         objeto = getattr(frase, "objeto", None) or None
         consultas = list(objeto or []) + [q for q in frase.clip if q not in (objeto or [])]  # primero el objeto exacto
         for consulta in consultas:
@@ -303,6 +306,7 @@ class Buscador:
                 p = self.puntuar(c, consulta, frase.quien, largo, objeto)
                 if p is not None:
                     candidatos.append((p, c))
+                    origen[c.clave] = "exacto" if objeto else "clip"
         candidatos.sort(key=lambda x: -x[0])
         elegidos = []
         for p, c in candidatos:
@@ -343,6 +347,7 @@ class Buscador:
                     if self.analizar(ruta, "nadie")[0]:
                         self.usados.add(c.clave)
                         elegidos.append((c, ruta))
+                        origen[c.clave] = "neutro"
             if len(elegidos) == len(segundos):
                 break
         if len(elegidos) < len(segundos):
@@ -353,6 +358,7 @@ class Buscador:
             while len(elegidos) < len(segundos):
                 elegidos.append(reserva[len(elegidos) % len(reserva)])
         self.recientes += elegidos
+        self.informe.append((frase, [(c, origen.get(getattr(c, "clave", ""), "repetido")) for c, _ in elegidos]))
         return elegidos
 
 

@@ -123,7 +123,7 @@ def test_puntuacion_de_clips():
 def test_sin_clips_nunca_bloquea_el_video():
     """Si una frase no tiene clips (ni planos neutros), se reutiliza un plano ya elegido y se avisa."""
     b = cl.Buscador.__new__(cl.Buscador)
-    b.usados, b.recientes, b.avisos, b.buscar = set(), [], [], lambda q: []
+    b.usados, b.recientes, b.avisos, b.buscar, b.informe = set(), [], [], lambda q: [], []
     gu_f = gu.Frase({"en": "Nothing here.", "es": "Nada."}, ["zzz"], lugar="tienda")
     with pytest.raises(RuntimeError):
         b.elegir(gu_f, [3.0])
@@ -287,6 +287,7 @@ def test_montaje_corto_de_principio_a_fin(tmp_path, monkeypatch):
     class BuscadorFalso:
         def __init__(self, cache, avisos=None):
             self.i = 0
+            self.informe = []
 
         def elegir(self, frase, segundos):
             out = []
@@ -338,3 +339,26 @@ def test_casos_pendientes(tmp_path):
     (tmp_path / "ERRORES.txt").write_text("########## LARGOS ##########\nArchivo: episodios_largos/"
                                           "01_caso_mismo_sueldo_guion_en.txt\n", encoding="utf-8")
     assert any("01_caso" in str(p) for p in pendientes(tmp_path))  # falló la última vez: se reintenta
+
+
+def test_informe_de_objetos():
+    from dnp.doc import objetos as ob
+
+    g = gu.cargar(EJEMPLO)
+    taza = next(f for f in g.frases() if f.objeto and f.objeto[0] == "red mug")
+    otra = next(f for f in g.frases() if f.objeto and f.objeto[0] != "red mug")
+    regs = [(taza, [(_cand({"red", "mug"}), "exacto")]), (otra, [(_cand({"kitchen"}), "neutro")])]
+    t = ob.informe(g, regs)
+    assert "✅ EXACTO" in t and "❌ FALTA" in t and "HAY QUE ARREGLAR" in t and "red mug" in t
+    assert ob.faltan(regs) == [regs[1]]
+
+
+def test_cada_objeto_importante_esta_marcado():
+    """Regla de oro: los lugares y objetos clave que nombra la voz llevan objeto: (se ven tal cual)."""
+    for caso in sorted((RAIZ / "episodios_largos").glob("*_guion_en.txt")):
+        g = gu.cargar(caso)
+        for f in g.frases():
+            t = f.limpio("en").lower()
+            for palabra in ("red mug", "las vegas", "hospital", "credit card", "jar"):
+                if palabra in t and not f.es_testigo:
+                    assert f.objeto, f"{caso.name}: \"{f.limpio('en')[:60]}\" nombra '{palabra}' sin objeto:"

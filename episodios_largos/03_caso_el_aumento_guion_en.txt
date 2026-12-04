@@ -16,6 +16,7 @@ musica: suspense
 
 texto: Denver, 2019. 3 a.m. A nurse earning {+more than ever}…
 clip: denver aerial night | city aerial night
+objeto: denver
 quien: nadie
 lugar: ciudad
 rotulo: DENVER · 2019
@@ -49,6 +50,7 @@ rotulo: DENVER · APRIL 2017
 
 texto: Nina and Omar worked the night shift at the same hospital in Denver.
 clip: hospital building night | hospital building
+objeto: hospital
 quien: nadie
 lugar: oficina
 
@@ -60,12 +62,14 @@ lugar: cocina
 
 texto: Both earned about sixty thousand dollars a year. Both rented small apartments across town.
 clip: apartment building exterior evening | apartment building
+objeto: apartment building | apartment
 quien: nadie
 lugar: ciudad
 evidencia: NURSE SALARY · $60,000 / YEAR
 
 texto: Nina had grown up with little. She paid for nursing school with loans and double shifts.
 clip: nurse studying books | medical books desk
+objeto: nurse | nursing
 quien: nadie
 lugar: oficina
 
@@ -119,6 +123,7 @@ musica: intriga
 
 texto: Same hospital. Same year. Two raises. And two completely different ideas of what a raise is for.
 clip: hospital corridor | hospital hallway
+objeto: hospital
 quien: nadie
 lugar: oficina
 
@@ -135,6 +140,7 @@ musica: tension
 
 texto: First, a nicer apartment. Closer to the hospital. {-Four hundred more a month}.
 clip: modern apartment interior | apartment interior
+objeto: apartment
 quien: nadie
 lugar: casa
 rotulo: RENT · +$400 / MONTH
@@ -160,6 +166,7 @@ lugar: casa
 
 texto: A cleaner every two weeks. Because she was tired. Because she earned it.
 clip: cleaning living room | clean living room interior
+objeto: cleaning
 quien: nadie
 lugar: casa
 
@@ -333,6 +340,7 @@ lugar: casa
 
 texto: She didn't sleep that night. She did the math between patients, on the back of a chart.
 clip: hospital corridor night | hospital hallway
+objeto: hospital
 quien: nadie
 lugar: oficina
 
@@ -449,6 +457,7 @@ lugar: casa
 
 texto: She kept the apartment. She loved it, and that was allowed.
 clip: modern apartment interior | apartment interior
+objeto: apartment
 quien: nadie
 lugar: casa
 
@@ -461,6 +470,7 @@ evidencia: BILL OF SALE · USED CAR · $7,000 CASH
 
 texto: She cancelled two of the three streaming services. She cooked on her days off.
 clip: woman cooking kitchen | cooking vegetables kitchen
+objeto: cooking
 quien: sarah
 lugar: cocina
 
@@ -555,6 +565,7 @@ musica: emotivo
 
 texto: Two nurses. The same hospital. The same city.
 clip: denver aerial | city aerial drone
+objeto: denver
 quien: nadie
 lugar: ciudad
 
@@ -572,6 +583,7 @@ lugar: ciudad
 
 texto: The difference between them was never how much they earned.
 clip: hospital building | hospital building exterior
+objeto: hospital
 quien: nadie
 lugar: oficina
 

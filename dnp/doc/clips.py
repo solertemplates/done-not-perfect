@@ -369,6 +369,7 @@ class Buscador:
             nuevos = [(c, r) for c, r in elegidos if origen.get(c.clave) in ("exacto", "pin")]
             self.por_objeto.setdefault(clave_obj, []).extend(nuevos)
             previos = [x for x in self.por_objeto.get(clave_obj, []) if x not in elegidos]
+            previos = previos or list(self.por_objeto.get(clave_obj, []))  # si solo hay uno, el mismo (otro momento)
             k = 0
             while len(elegidos) < len(segundos) and previos:
                 elegidos.append(previos[k % len(previos)])

@@ -186,6 +186,18 @@ class Buscador:
                                  _palabras(slug), 500.0, v.get("url", "")))
         return out
 
+    def pixabay_crudo(self, consulta: str, n: int = 10) -> list[str]:
+        """Lo que hay de verdad en Pixabay para una búsqueda (sin filtros): para elegir un pin: a mano."""
+        if not self.k_pixabay:
+            return []
+        q = urllib.parse.urlencode({"key": self.k_pixabay, "q": consulta[:100], "per_page": 50, "safesearch": "true",
+                                    "order": "popular"})
+        out = []
+        for h in self._get_json(f"https://pixabay.com/api/videos/?{q}").get("hits", [])[:n]:
+            ancho = max((v.get("width", 0) for v in h.get("videos", {}).values()), default=0)
+            out.append(f"id {h['id']} · {ancho}px · {h.get('duration', 0)} s · {h.get('type', '')} · {h.get('tags', '')}")
+        return out
+
     def buscar(self, consulta: str) -> list[Candidato]:
         return self.pixabay(consulta) + self.pexels(consulta)
 

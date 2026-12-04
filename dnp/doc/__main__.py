@@ -105,7 +105,7 @@ def revisar_objetos(archivos: list[Path], destino: Path) -> int:
             continue
         b = Buscador(CACHE, [])
         registros = revisar(g, b)
-        (destino / f"{g.id}_objetos.txt").write_text(informe(g, registros, b.rechazos), encoding="utf-8")
+        (destino / f"{g.id}_objetos.txt").write_text(informe(g, registros, b.rechazos, getattr(b, "crudos", None)), encoding="utf-8")
         malos = faltan(registros)
         print(f"{'✅' if not malos else '⚠'} {g.id}: {len(malos)} objetos sin clip exacto")
         for f, _ in malos:

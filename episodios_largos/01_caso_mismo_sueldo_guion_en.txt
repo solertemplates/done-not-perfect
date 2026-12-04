@@ -223,7 +223,7 @@ lugar: tienda
 
 texto: A new SUV. Shiny. Smelling of leather.
 clip: suv | suv car | family car
-objeto: suv | family car
+objeto: suv | family car | minivan | station wagon | car driving
 quien: nadie
 lugar: tienda
 
@@ -242,7 +242,7 @@ lugar: casa
 
 texto: Mark drove it home that same afternoon. He felt like he had finally made it.
 clip: suv driving road | suv driving city | family car driving
-objeto: suv | family car
+objeto: suv | family car | minivan | station wagon | car driving
 quien: nadie
 lugar: ciudad
 
@@ -254,7 +254,7 @@ lugar: casa
 
 texto: To cover the gap, he opened his {-first credit card}.
 clip: credit card payment | credit card
-objeto: credit card | credit cards
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: tienda
 musica: intriga
@@ -292,7 +292,7 @@ musica: emotivo
 
 texto: Sarah emptied it into a glass jar with one word on the label: {+emergency}.
 clip: coin jar | money jar coins | savings jar
-objeto: coin jar | jar coins | money jar | savings jar
+objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
 quien: nadie
 lugar: cocina
 evidencia: GLASS JAR · LABEL: “EMERGENCY”
@@ -357,7 +357,7 @@ rotulo: DECEMBER 2016 · +$4,800
 
 texto: Mark's credit card balance: {-two thousand nine hundred}.
 clip: credit card bill | credit card
-objeto: credit card | credit cards
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 rotulo: DECEMBER 2016 · −$2,900
@@ -406,7 +406,7 @@ lugar: casa
 
 texto: Sarah opened the jar, and her savings account. {+Seven months of expenses}.
 clip: coin jar | money jar coins | savings jar
-objeto: coin jar | jar coins | money jar | savings jar
+objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
 quien: nadie
 lugar: cocina
 
@@ -433,7 +433,7 @@ evidencia: BILLS · $412 + $190 + $85
 
 texto: So he did what so many people do. {-He paid one card with another card}.
 clip: credit cards | credit card
-objeto: credit card | credit cards
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 
@@ -467,7 +467,7 @@ testigo: Coworker, 2016-2020
 
 texto: It doesn't start with one big mistake. It starts with a lot of {-small yeses}.
 clip: shopping bags | shopping bags store
-objeto: shopping bags | shopping bag
+objeto: shopping bags | shopping bag | paper bags | shopping
 quien: nadie
 lugar: tienda
 
@@ -617,7 +617,7 @@ evidencia: BILL OF SALE · USED CAR · $6,500 CASH
 
 texto: He {+cut up two credit cards}.
 clip: cutting credit card scissors | scissors credit card
-objeto: credit card | credit cards
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 
@@ -629,7 +629,7 @@ lugar: casa
 
 texto: First target: the store card. Six hundred and forty dollars.
 clip: credit card | credit card payment
-objeto: credit card | credit cards
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 rotulo: TARGET #1 · $640

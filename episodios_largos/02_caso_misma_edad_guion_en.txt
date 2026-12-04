@@ -238,7 +238,7 @@ lugar: ciudad
 
 texto: The trip went on a credit card. {-Two thousand three hundred dollars}, paid off over almost two years.
 clip: credit card payment | credit card
-objeto: credit card | credit cards
+objeto: credit card | credit cards | card payment | payment card | bank card | debit card
 quien: nadie
 lugar: casa
 evidencia: CARD STATEMENT · $2,300 TRIP

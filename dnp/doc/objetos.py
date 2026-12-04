@@ -23,7 +23,7 @@ def faltan(registros) -> list:
             if f.objeto and any(o in ("neutro", "repetido") for _, o in clips)]
 
 
-def informe(g: Guion, registros, rechazos: dict | None = None) -> str:
+def informe(g: Guion, registros, rechazos: dict | None = None, crudos: dict | None = None) -> str:
     """Texto del informe a partir de Buscador.informe (frase, [(candidato, origen)])."""
     con_objeto = [(f, clips) for f, clips in registros if f.objeto]
     malos = faltan(registros)
@@ -44,6 +44,10 @@ def informe(g: Guion, registros, rechazos: dict | None = None) -> str:
         if any(o in ("neutro", "repetido") for _, o in clips) and rechazos:
             for pagina, motivo in list(dict.fromkeys(rechazos.get(tuple(f.objeto), [])))[:5]:
                 lineas.append(f"     descartado: {pagina} → {motivo}")
+        if any(o in ("neutro", "repetido") for _, o in clips) and crudos:
+            for alt in f.objeto:
+                for linea in crudos.get(alt, [])[:6]:
+                    lineas.append(f"     en Pixabay \"{alt}\": {linea}")
         lineas.append("")
     return "\n".join(lineas).rstrip() + "\n"
 
@@ -55,4 +59,10 @@ def revisar(g: Guion, buscador, segundos_por_clip: float = 3.6) -> list:
         palabras = len(f.limpio("en").split())
         trozos = max(1, round(palabras / 2.75 / segundos_por_clip))  # ~165 ppm
         buscador.elegir(f, [segundos_por_clip] * trozos)
+    # Para cada objeto sin clip exacto: qué hay de verdad en Pixabay (para poner pin: o cambiar la frase).
+    buscador.crudos = {}
+    for f, _ in faltan(buscador.informe):
+        for alt in f.objeto:
+            if alt not in buscador.crudos:
+                buscador.crudos[alt] = buscador.pixabay_crudo(alt)
     return buscador.informe

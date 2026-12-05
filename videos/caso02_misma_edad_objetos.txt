@@ -1,0 +1,348 @@
+INFORME DE OBJETOS — CASE 02: SAME AGE (caso02_misma_edad)
+Regla de oro: todo objeto que nombra la voz se ve tal cual (mismo objeto, color, tipo y nivel).
+Objetos: 61 · exactos: 61 · sin clip exacto: 0
+
+"Austin, Texas. 2024. Two old friends, both forty."
+  ES: "Austin, Texas. 2024. Dos viejos amigos de cuarenta años."
+  Objeto: austin | texas
+  ✅ EXACTO  https://pixabay.com/videos/id-243119/  (etiquetas: buildings, city, dallas, night, road, screensaver, sky, texas, urban)
+  ✅ EXACTO  https://pixabay.com/videos/id-16075/  (etiquetas: blue, colorful, destination, drone footage, galveston, green, landscape, marina, nature, outdoor, resort, scene, scenery)
+
+"This case is about what money can't buy back: time."
+  ES: "Este caso trata de lo que el dinero no recupera: el tiempo."
+  Objeto: clock | wall clock
+  ✅ EXACTO  https://pixabay.com/videos/id-151868/  (etiquetas: clocks, clockwork, closeup, mechanical, mechanically, old, pocket watch, retro, ticking, time, timepiece, vintage, watch)
+  ✅ EXACTO  https://pixabay.com/videos/id-144362/  (etiquetas: clock, gear, heart, the mechanism of, ticking, traffic, wheel)
+
+"To understand this case, we go back fifteen years. To a school in east Austin."
+  ES: "Para entender este caso, volvemos quince años atrás. A un colegio del este de Austin."
+  Objeto: school
+  ✅ EXACTO  https://pixabay.com/videos/id-33041/  (etiquetas: aerial, building, california, city, college, drone, flags, los angeles, metro, nature, outdoor, people, road, school, st)
+  ✅ EXACTO  https://pixabay.com/videos/id-11175/  (etiquetas: building, changing, clear, cloud, fongshan district, kaohsiung city, lightning rod, school hall, sky, wind)
+  ✅ EXACTO  https://pixabay.com/videos/id-33040/  (etiquetas: aerial, building, cafeteria, california, city, college, drone, flags, los angeles, nature, outdoor, people, road, school)
+
+"Now they were both twenty-five, and both teachers at the same public school."
+  ES: "Ahora los dos tenían veinticinco años, y los dos eran profesores en el mismo colegio público."
+  Objeto: classroom | school
+  ✅ EXACTO  https://pixabay.com/videos/id-846/  (etiquetas: books, classic, education, library, new items, rack, reading, reading room, school, shelves, society, studies, the corri)
+  ✅ EXACTO  https://pixabay.com/videos/id-8256/  (etiquetas: author, creativity, education, homework, idea, letter, notes, office, paper, pen, pencil, school, study, table, write, w)
+
+"Emily taught math. Ryan taught history. Same building, same hallway, same coffee machine."
+  ES: "Emily daba matemáticas. Ryan, historia. El mismo edificio, el mismo pasillo, la misma cafetera."
+  Objeto: coffee machine | coffee maker
+  ✅ EXACTO  https://pixabay.com/videos/id-46989/  (etiquetas: caffeine, coffee, coffee break, coffee enjoyment, coffee machine, coffee pot, drink, enjoyment, espresso, hot drink, mac)
+  ✅ EXACTO  https://pixabay.com/videos/id-1631/  (etiquetas: appliance, automatic, beverage, breakfast, cafe, caffeine, cappuccino, coffee, coffee jet, coffee maker, cup, drink, equ)
+
+"And the same salary: about forty thousand dollars a year."
+  ES: "Y el mismo sueldo: unos cuarenta mil dólares al año."
+  Objeto: dollar | dollars
+  ✅ EXACTO  https://pixabay.com/videos/id-46930/  (etiquetas: american, american dollar, bank, bill, business, cash, currency, detail, dollar, financial, green, money, paper, united )
+
+"One afternoon in the staff room, a form went around the table."
+  ES: "Una tarde, en la sala de profesores, un formulario pasó por la mesa."
+  Objeto: documents | paper | paperwork | form
+  ✅ EXACTO  https://pixabay.com/videos/id-36473/  (etiquetas: disposal, drone, earth day, energy, environment, garbage, icon, junk, landfill, litter, mountain, paper, pencil, pile, p)
+
+"A voluntary retirement plan. Nobody was paying attention."
+  ES: "Un plan de jubilación voluntario. Nadie le prestaba atención."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-180731/  (etiquetas: business, chart, desk, finance, graph, ink, ink jet, office, paper, photocopier, printer, technology)
+
+"Emily read it twice. Then she picked up a pen."
+  ES: "Emily lo leyó dos veces. Luego cogió un bolígrafo."
+  Objeto: pen | signature | signing
+  ✅ EXACTO  https://pixabay.com/videos/id-26771/  (etiquetas: book, hand, letter, man, message, office, pen, poem, writting)
+
+"Why would a twenty-five-year-old care about retirement? The answer was in Emily's past."
+  ES: "¿Por qué a alguien de veinticinco le iba a importar la jubilación? La respuesta estaba en el pasado de Emily."
+  Objeto: photographs | photos | photo
+  ✅ EXACTO  https://pixabay.com/videos/id-7127/  (etiquetas: aaretal, alps, belchen, belchenflue, bifertenstock, chintan, clariden, clouds, fireball, fog, foggy landscape, gemsfaire)
+  ✅ EXACTO  https://pixabay.com/videos/id-23334/  (etiquetas: aerial, air, beach, drone, landscape, live wallpaper, nature, ocean, photo, sea, water)
+
+"Her mother cleaned offices for thirty years. At sixty-five, she had almost nothing saved."
+  ES: "Su madre limpió oficinas durante treinta años. A los sesenta y cinco, no tenía casi nada ahorrado."
+  Objeto: cleaning
+  ✅ EXACTO  https://pixabay.com/videos/id-34818/  (etiquetas: bathroom, clean, cleaning, corona, coronavirus, covid-19, faucet, hand, hands, hygiene, prevention, protection, soap, wa)
+  ✅ EXACTO  https://pixabay.com/videos/id-38116/  (etiquetas: bacteria, bubbles, cleaning, coronavirus, detergent, dirt, dish, disinfection, faucet, food, fork, glass, house, human, )
+
+"She made herself a quiet promise: my future will not depend on luck."
+  ES: "Se hizo una promesa en silencio: mi futuro no va a depender de la suerte."
+  Objeto: notebook | journal
+  ✅ EXACTO  https://pixabay.com/videos/id-107189/  (etiquetas: book, candle light, feather, historic, ink, journal, letter, library, old, quill, vintage, writing)
+  ✅ EXACTO  https://pixabay.com/videos/id-34258/  (etiquetas: book, business, desk, diary, document, feminine, journal, journalism, note, notebook, notepad, notes, office, paper, pen)
+
+"One hundred and fifty dollars a month. Taken from her paycheck automatically, before she could spend it."
+  ES: "Ciento cincuenta dólares al mes. Descontados de su nómina automáticamente, antes de poder gastarlos."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-64594/  (etiquetas: app, call, communicate, communication, connection, contact, digital, internet, mobile, mobile phone, modern, phone, scre)
+  ✅ EXACTO  https://pixabay.com/videos/id-38084/  (etiquetas: business, cellphone, communication, device, female, holding, media, mobile, people, person, phone, smartphone, technolog)
+
+""Fine," Emily said. "Let's make a bet. Whoever has more saved at forty pays for dinner.""
+  ES: ""Vale", dijo Emily. "Hagamos una apuesta. Quien tenga más ahorrado a los cuarenta paga la cena.""
+  Objeto: restaurant | dinner
+  ✅ EXACTO  https://pixabay.com/videos/id-13534/  (etiquetas: bar, barista, cafe, christmas, coffee, decoration, design, drink, espresso, food, light, lights, people, restaurant, ret)
+  ✅ EXACTO  https://pixabay.com/videos/id-11634/  (etiquetas: bakery, bread, breakfast, brown, butter, cooking, cuisine, delicious, design, dinner, flat, food, fresh, healthy, homema)
+
+"They shook hands. It sounded like a joke."
+  ES: "Se dieron la mano. Parecía una broma."
+  Objeto: handshake | hands
+  ✅ EXACTO  https://pixabay.com/videos/id-62216/  (etiquetas: deal, greeting, handshake, hello, thanks, trust, welcome)
+
+"Someone else was in that staff room that afternoon."
+  ES: "Esa tarde había alguien más en la sala de profesores."
+  Objeto: library | books
+  ✅ EXACTO  https://pixabay.com/videos/id-139799/  (etiquetas: books, library, read, shelves, study)
+
+"Remember that date: August 2009. In this case, the date is the clue."
+  ES: "Recuerda esa fecha: agosto de 2009. En este caso, la fecha es la pista."
+  Objeto: calendar
+  ✅ EXACTO  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+  ✅ EXACTO  https://pixabay.com/videos/id-141487/  (etiquetas: 2023, beach, calendar, celebration, date, holiday, idea, island, new year, note, ocean, sea, sign, time, to draw, touris)
+
+"For years, nothing seemed to happen."
+  ES: "Durante años, no pareció pasar nada."
+  Objeto: calendar
+  ✅ EXACTO  https://pixabay.com/videos/id-141489/  (etiquetas: annual, beach, calendar, celebration, christmas, feelings, holiday, idea, island, new, new year, note, ocean, sea, sign,)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+
+"Emily's account grew slowly. Some years, it even went down."
+  ES: "La cuenta de Emily crecía despacio. Algunos años, incluso bajaba."
+  Objeto: chart | graph
+  ✅ EXACTO  https://pixabay.com/videos/id-148596/  (etiquetas: chart, grow, investment, money, profit, wealth, writing)
+
+"In late 2011, the market fell hard. Emily's account lost almost a fifth of its value in a few months."
+  ES: "A finales de 2011, el mercado cayó fuerte. La cuenta de Emily perdió casi una quinta parte en pocos meses."
+  Objeto: chart | graph
+  ✅ EXACTO  https://pixabay.com/videos/id-191303/  (etiquetas: analysis, broker, candlestick, chart, currency, economic indicators, exchange, finance, forex, investment, leverage, liq)
+  ✅ EXACTO  https://pixabay.com/videos/id-191304/  (etiquetas: analysis, broker, candlestick, chart, currency, economic indicators, exchange, finance, forex, investment, leverage, liq)
+
+"A trip to Mexico. A motorcycle. A bigger apartment closer to downtown."
+  ES: "Un viaje a México. Una moto. Un apartamento más grande cerca del centro."
+  Objeto: motorcycle | motorbike
+  ✅ EXACTO  https://pixabay.com/videos/id-21840/  (etiquetas: avenue, motorcycle, road)
+  ✅ EXACTO  https://pixabay.com/videos/id-228506/  (etiquetas: colombia, drone, landscape, motorcycle, path, road, speed)
+
+"The trip went on a credit card. Two thousand three hundred dollars, paid off over almost two years."
+  ES: "El viaje fue a la tarjeta de crédito. Dos mil trescientos dólares, pagados en casi dos años."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"Interest included, the beach cost him almost three thousand."
+  ES: "Con intereses, la playa le salió por casi tres mil."
+  Objeto: beach
+  ✅ EXACTO  https://pixabay.com/videos/id-3581/  (etiquetas: aerial view, beach, city, coast, coastline, holiday, lifestyle, ocean, people, recreation, sand, sea, shore, summer, sun)
+
+"Every year Emily asked him the same question: "Did you start?""
+  ES: "Cada año Emily le hacía la misma pregunta: "¿Ya empezaste?""
+  Objeto: coffee cup | coffee | cup
+  ✅ EXACTO  https://pixabay.com/videos/id-65723/  (etiquetas: aroma, caffeine, cappuccino, coffee, cup, drink, drinks, espresso, mix up, relaxation, table, teaspoon)
+
+"And every year, Ryan had a good reason. A new car insurance. A wedding to attend. A trip he couldn't miss."
+  ES: "Y cada año, Ryan tenía una buena razón. El seguro del coche. Una boda. Un viaje que no se podía perder."
+  Objeto: wedding
+  ✅ EXACTO  https://pixabay.com/videos/id-243647/  (etiquetas: couple, happy, kiss, love, lovers, men, nature, relationship, romance, romantic, sunset, together, wedding, woman)
+  ✅ EXACTO  https://pixabay.com/videos/id-422/  (etiquetas: 133157334, bride, care, caring, embracing, groom, holding, husband, landscape, love, man, marriage, marry, marrying, mou)
+
+"2014. Five years in. Emily's statement showed eleven thousand dollars."
+  ES: "2014. Cinco años después. El extracto de Emily marcaba once mil dólares."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-212508/  (etiquetas: documents, education, knowledge, paper, research, study)
+  ✅ EXACTO  https://pixabay.com/videos/id-10824/  (etiquetas: artist, artistic, artwork, creative, creativity, design, designer, draw, drawing, hand, paint, painting, paper, pen, pen)
+
+"Most of that was simply her own money. Nine thousand in deposits. The rest, growth."
+  ES: "Casi todo era, sencillamente, su propio dinero. Nueve mil aportados. El resto, crecimiento."
+  Objeto: calculator
+  ✅ EXACTO  https://pixabay.com/videos/id-59139/  (etiquetas: budget, business, calculator, cash, count, counting, economy, finance, money, mortgage, payment)
+  ✅ EXACTO  https://pixabay.com/videos/id-59138/  (etiquetas: business, calculate, calculator, checkout, cost, count, finance, money, money counting machine, pay)
+
+""Eleven thousand? That's a used car. I'll catch up in a year when I start.""
+  ES: ""¿Once mil? Eso es un coche usado. Te alcanzo en un año cuando empiece.""
+  Objeto: used car | old car
+  ✅ EXACTO  https://pixabay.com/videos/id-7272/  (etiquetas: adventure, auto, bus, camper, car, classic, hippies, holidays, journey, old, retro, summer, transport, transportation, t)
+  ✅ EXACTO  https://pixabay.com/videos/id-13597/  (etiquetas: aerial view, antique car, automobile, car, cars, classic, headlights, historical, jaguar, landscape, maintained, memory,)
+
+"But investigators know something Ryan didn't. In money, time works like a second salary."
+  ES: "Pero los investigadores saben algo que Ryan no sabía. En el dinero, el tiempo trabaja como un segundo sueldo."
+  Objeto: magnifying glass
+  ✅ EXACTO  https://pixabay.com/videos/id-123839/  (etiquetas: adhesive, handcraft, hobby, magnifying glass, modelling, paint brush, plastic, seat)
+  ✅ EXACTO  https://pixabay.com/videos/id-121090/  (etiquetas: handcraft, hobby, kit, magnifying glass, miniature, modelling, paint, photo-etched part)
+
+"2019. Ryan turned thirty-five. And to his credit, he kept his word."
+  ES: "2019. Ryan cumplió treinta y cinco. Y hay que reconocerlo: cumplió su palabra."
+  Objeto: birthday cake | cake
+  ✅ EXACTO  https://pixabay.com/videos/id-83775/  (etiquetas: birthday, cake, celebration)
+  ✅ EXACTO  https://pixabay.com/videos/id-301503/  (etiquetas: birthday, birthday cake, bright, cake, candles, celebrate, celebration, dessert, event, flame, food, fun, lighting, part)
+
+"He walked into the credit union with his paycheck and a plan."
+  ES: "Entró en la cooperativa de crédito con su nómina y un plan."
+  Objeto: bank
+  ✅ EXACTO  https://pixabay.com/videos/id-144474/  (etiquetas: bank of america building, buildings, business, charlotte, charlotte nc, city, construction, dusk, office building, skyli)
+
+"Ryan signed anyway. Three hundred dollars a month. Double Emily's amount."
+  ES: "Ryan firmó igualmente. Trescientos dólares al mes. El doble que Emily."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-3176/  (etiquetas: app, cellphone, cellular, communication, communicator, device, digital, equipment, gadget, hand, internet, ios, iphone, )
+  ✅ EXACTO  https://pixabay.com/videos/id-42408/  (etiquetas: app, attractive, bed, chat, dating, dialogue, digital, facebook, fun, hands, instagram, internet, man, mobile, mobile ph)
+
+"Every month. For five years. He never missed one."
+  ES: "Cada mes. Durante cinco años. No se saltó ni uno."
+  Objeto: calendar
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+
+"Some months it hurt. He skipped a friend's bachelor party in Las Vegas. He didn't upgrade his phone."
+  ES: "Algunos meses dolía. Se perdió una despedida de soltero en Las Vegas. No cambió de móvil."
+  Objeto: las vegas
+  ✅ EXACTO  https://pixabay.com/videos/id-21130/  (etiquetas: cliff, clouds, desert, geology, highway, hiking, landscape, las vegas, mountain, natural, nature, nevada, outdoors, pano)
+  ✅ EXACTO  https://pixabay.com/videos/id-21132/  (etiquetas: aerial, america, architecture, buildings, city, clouds, drone, facade, house, housing, las vegas, modern, nevada, real e)
+
+"For the first time, he started reading about money. Books, podcasts, late at night."
+  ES: "Por primera vez, empezó a leer sobre dinero. Libros, pódcasts, de noche."
+  Objeto: books | book
+  ✅ EXACTO  https://pixabay.com/videos/id-70216/  (etiquetas: bible, bible study, book, christian, christianity, font, god, holy, jesus, knowledge, literature, pages, pray, prayer, r)
+  ✅ EXACTO  https://pixabay.com/videos/id-34473/  (etiquetas: bed, book, covid-19, isolation, quarantine, reading, social distancing, stay at home)
+
+"Because doing everything right, later, is not the same as doing it right, earlier."
+  ES: "Porque hacerlo todo bien, más tarde, no es lo mismo que hacerlo bien, antes."
+  Objeto: clock | wall clock
+  ✅ EXACTO  https://pixabay.com/videos/id-65736/  (etiquetas: accurate, arrow, clock, colorful, minutes, round, seconds, time, timetable, wall)
+  ✅ EXACTO  https://pixabay.com/videos/id-65735/  (etiquetas: accurate, arrow, clock, colorful, minutes, round, seconds, time, timetable, wall)
+
+"Think of it like a snowball rolling down a hill. Emily started hers at the top."
+  ES: "Piénsalo como una bola de nieve rodando cuesta abajo. Emily empezó la suya arriba del todo."
+  Objeto: snowball | snow hill | snowy hill
+  ✅ EXACTO  https://pixabay.com/videos/id-192649/  (etiquetas: aerial view, forest, hill, landscape, nature, snow, trees, white, winter, winter landscape)
+  ✅ EXACTO  https://pixabay.com/videos/id-8669/  (etiquetas: beautiful, cold, colorful, frost, frozen, harsh conditions, hill, ice, icy, landscape, mountain, nature, peak, scenery, )
+
+"Ryan started his halfway down. He pushed harder. But the hill was shorter."
+  ES: "Ryan empezó la suya a mitad de camino. Empujó más fuerte. Pero la cuesta era más corta."
+  Objeto: snowball
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-146853/  (etiquetas: cold, frost, snow, snowball, winter)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-146853/  (etiquetas: cold, frost, snow, snowball, winter)
+
+"Economists call it compound interest. Emily just called it being patient."
+  ES: "Los economistas lo llaman interés compuesto. Emily lo llamaba simplemente tener paciencia."
+  Objeto: coins | plant
+  ✅ EXACTO  https://pixabay.com/videos/id-145/  (etiquetas: garden, gardener, gardening, growing, hose, hosing, liquid, plants, sprinkler, water, watering)
+  ✅ EXACTO  https://pixabay.com/videos/id-17285/  (etiquetas: agriculture, cereals, close up, cornfield, field, grain, nature, plant, spike, staple food, summer, wheat, wheat field, )
+
+"In August 2024, it was time to pay the bet. And to open the two statements."
+  ES: "En agosto de 2024 llegó la hora de pagar la apuesta. Y de abrir los dos extractos."
+  Objeto: envelope | letter | mail
+  ✅ EXACTO  https://pixabay.com/videos/id-1335/  (etiquetas: author, book author, composing, font, journalism, journalist, letters, machine, pages, print, printing, printmaking, typ)
+  ✅ EXACTO  https://pixabay.com/videos/id-87050/  (etiquetas: antique, author, calligraphy, contact, document, education, hand writing, ink, inkwell, letter, nostalgic, paper, pen, s)
+
+"August 2024. A restaurant in downtown Austin. Two envelopes on the table."
+  ES: "Agosto de 2024. Un restaurante en el centro de Austin. Dos sobres en la mesa."
+  Objeto: restaurant | dinner
+  ✅ EXACTO  https://pixabay.com/videos/id-38059/  (etiquetas: breakfast, brown, cafe, caffeine, cappuccino, coffee, core, cup, drink, espresso, food, good morning, hot, house, kitche)
+  ✅ EXACTO  https://pixabay.com/videos/id-45887/  (etiquetas: aroma, beans, beverage, black, breakfast, cafe, coffee, food, mocha, mood, morning, rain, restaurant, roasted, table)
+
+"Ryan opened his first. In five years, he had put in eighteen thousand dollars."
+  ES: "Ryan abrió el suyo primero. En cinco años, había metido dieciocho mil dólares."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-9037/  (etiquetas: book, browse, creativity, daily, document, hand, knowledge, notebook, open, opened, page, publication, study)
+  ✅ EXACTO  https://pixabay.com/videos/id-207982/  (etiquetas: antique, bible, book, civilization, leather, literature, object, old, pages, paper, retro, vintage, wood)
+
+"Then Emily opened hers."
+  ES: "Entonces Emily abrió el suyo."
+  Objeto: envelope | letter | mail
+  ✅ EXACTO  https://pixabay.com/videos/id-51756/  (etiquetas: alphabets, book, creative, dictionary, english, fast, fast reading, go through, good, letters, look through, meaning, pa)
+
+"She didn't say anything. She just turned the page around and slid it across the table."
+  ES: "No dijo nada. Solo giró la hoja y la deslizó por la mesa."
+  Objeto: documents | paper | paperwork
+  ✅ EXACTO  https://pixabay.com/videos/id-22910/  (etiquetas: artist, colorful, colors, colourful, creative, creativity, design, drops, paint, painter, painting, paper, slow, white, )
+
+"In fifteen years, she had put in twenty-seven thousand dollars."
+  ES: "En quince años, había metido veintisiete mil dólares."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-87146/  (etiquetas: documents, file, office, paperwork)
+
+"Her account was worth more than fifty thousand."
+  ES: "Su cuenta valía más de cincuenta mil."
+  Objeto: chart | graph
+  ✅ EXACTO  https://pixabay.com/videos/id-38005/  (etiquetas: amplifier, audio, db, decibel, equalizer, graph, indicator, level, loud, meter, music, needle, scale, sound, technology,)
+
+"Ryan had saved twice as much per month. And Emily had more than twice as much in the end."
+  ES: "Ryan había ahorrado el doble cada mes. Y Emily tenía más del doble al final."
+  Objeto: calculator
+  ✅ EXACTO  https://pixabay.com/videos/id-209854/  (etiquetas: calculation, calculator, figures, man, mathematics, surprise)
+  ✅ EXACTO  https://pixabay.com/videos/id-3928/  (etiquetas: antique, calculator, desk, office, old, vintage, work)
+
+"Ryan paid for dinner. Then he asked a question he hadn't asked in fifteen years."
+  ES: "Ryan pagó la cena. Y luego hizo una pregunta que no había hecho en quince años."
+  Objeto: restaurant | dinner
+  ✅ EXACTO  https://pixabay.com/videos/id-48042/  (etiquetas: chopped, cooking, delicious, diet, dinner, epicurean, feeding, food, fresh, green, hand, healthy, kitchen, lunch, plate,)
+
+"Emily thought about her mother. About the sore hands. About the promise."
+  ES: "Emily pensó en su madre. En las manos doloridas. En la promesa."
+  Objeto: photographs | photos | photo
+  ✅ EXACTO  https://pixabay.com/videos/id-9732/  (etiquetas: aerial photo, architecture, bridge, camera, capital, cities, city, dji, drone, gps, people, street, streetphotography, s)
+
+"So what really decided this case?"
+  ES: "Entonces, ¿qué decidió de verdad este caso?"
+  Objeto: magnifying glass
+  ✅ EXACTO  https://pixabay.com/videos/id-122835/  (etiquetas: colour, handcraft, hobby, kit, magnifying glass, modelling, plane, plastic, tweezers)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-123839/  (etiquetas: adhesive, handcraft, hobby, magnifying glass, modelling, paint brush, plastic, seat)
+
+"Not salary. They earned the same. Not effort. Ryan worked just as hard."
+  ES: "No el sueldo. Ganaban lo mismo. No el esfuerzo. Ryan trabajó igual de duro."
+  Objeto: classroom | school
+  ✅ EXACTO  https://pixabay.com/videos/id-185096/  (etiquetas: beach, book, education, learning, literature, ocean, pages, poet, reading, school, study, writer)
+  ✅ EXACTO  https://pixabay.com/videos/id-69625/  (etiquetas: class, knowledge, learning, read, school, student, studying, university, write)
+
+"Investigators looked for a big decision. A lucky stock. A secret tip. There wasn't one."
+  ES: "Los investigadores buscaron una gran decisión. Una acción con suerte. Un chivatazo. No había ninguno."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-349087/  (etiquetas: archive, balance, cabinet, document, file, folder, judge, justice, law, libra, paper, paragraph, spreadsheet, weigh)
+  ✅ EXACTO  https://pixabay.com/videos/id-212509/  (etiquetas: documents, education, papers, research)
+
+"It was one signature, on an ordinary afternoon, at twenty-five."
+  ES: "Fue una firma, una tarde cualquiera, a los veinticinco."
+  Objeto: pen | signature | signing
+  ✅ EXACTO  https://pixabay.com/videos/id-131993/  (etiquetas: ballpoint, hand, issue, job, pen, question, student, study, task, to study, to write)
+
+"And then, the hardest part: fifteen years of not stopping."
+  ES: "Y después, lo más difícil: quince años sin parar."
+  Objeto: calendar
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+
+"Today, Ryan and Emily still have dinner every August. Same restaurant. Same table."
+  ES: "Hoy, Ryan y Emily siguen cenando juntos cada agosto. El mismo restaurante. La misma mesa."
+  Objeto: restaurant | dinner
+  ✅ EXACTO  https://pixabay.com/videos/id-11654/  (etiquetas: barbecue, bbq, beef, black angus, board, cooking, delicious, dinner, dish, eating, fillet, food, grill, grilled, lunch, )
+  ✅ EXACTO  https://pixabay.com/videos/id-34267/  (etiquetas: beach, cafe, coast, dining, dinner, hotel, luxury, nature, ocean, outdoor, relaxation, resort, restaurant, romantic, sea)
+
+"Ryan still pays. Not because he lost a bet. Because, he says, it was the best money he ever spent."
+  ES: "Ryan sigue pagando. No porque perdiera una apuesta. Porque, dice, fue el mejor dinero que ha gastado nunca."
+  Objeto: restaurant | dinner
+  ✅ EXACTO  https://pixabay.com/videos/id-34263/  (etiquetas: beach, cafe, coast, dining, dinner, hotel, luxury, nature, ocean, outdoor, relaxation, resort, restaurant, romantic, sea)
+  ✅ EXACTO  https://pixabay.com/videos/id-69716/  (etiquetas: catering, cuttlery, decoration, dishes, food, forks, kitchen, knife, knives, restaurant, spoon, table)
+
+"The only person who truly loses in a case like this is the one who never signs the form."
+  ES: "La única persona que pierde de verdad en un caso así es la que nunca firma el formulario."
+  Objeto: pen | signature | signing
+  ✅ EXACTO  https://pixabay.com/videos/id-107240/  (etiquetas: calligraphy, ink, inkwell, pen, poem, retro, stale, writing)
+
+"Case 02 is closed. The lesson: the best moment to start was yesterday. The second best is today."
+  ES: "El caso 02 está cerrado. La lección: el mejor momento para empezar fue ayer. El segundo mejor es hoy."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-62457/  (etiquetas: book, burn, document, fire, fireplace, flames, literature, memory, notebook, notes, pages, read, souvenir)
+  ✅ EXACTO  https://pixabay.com/videos/id-62559/  (etiquetas: ash, book, burn, document, fire, light, literature, note, read, smoke)
+
+"Because the clock never waits for the perfect moment. It only waits for you to start."
+  ES: "Porque el reloj nunca espera al momento perfecto. Solo espera a que empieces."
+  Objeto: clock | wall clock
+  ✅ EXACTO  https://pixabay.com/videos/id-26452/  (etiquetas: clock, countdown, glass, hour, hourglass, minute, sand, time, timer)
+
+"How old were you when you started? Or are you still waiting for your thirty-five? Tell us in the comments."
+  ES: "¿Con qué edad empezaste? ¿O sigues esperando tus treinta y cinco? Cuéntanoslo en los comentarios."
+  Objeto: coffee cup | coffee | cup
+  ✅ EXACTO  https://pixabay.com/videos/id-132134/  (etiquetas: caffeine, coffee, cup, outdoors, picnic, steam, table)
+  ✅ EXACTO  https://pixabay.com/videos/id-243727/  (etiquetas: aroma, beans, beverage, cafe, caffeine, cappuccino, coffee, cup, drink, drinks, espresso, food, hot, morning, mug, roast)
+
+"Next case: a nurse in Denver gets the biggest raise of her career."
+  ES: "Próximo caso: una enfermera de Denver recibe el mayor aumento de su carrera."
+  Objeto: denver
+  ✅ EXACTO  https://pixabay.com/videos/id-43186/  (etiquetas: beautiful, cloud formations, colorado, denver, fast, flow, motion, mountains, nature, outdoors, river, river bank, rocky)

@@ -1,0 +1,350 @@
+INFORME DE OBJETOS — CASE 03: THE RAISE (caso03_el_aumento)
+Regla de oro: todo objeto que nombra la voz se ve tal cual (mismo objeto, color, tipo y nivel).
+Objetos: 61 · exactos: 61 · sin clip exacto: 0
+
+"Denver, 2019. 3 a.m. A nurse earning more than ever…"
+  ES: "Denver, 2019. Las tres de la madrugada. Una enfermera que gana más que nunca…"
+  Objeto: denver
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-43186/  (etiquetas: beautiful, cloud formations, colorado, denver, fast, flow, motion, mountains, nature, outdoors, river, river bank, rocky)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-43186/  (etiquetas: beautiful, cloud formations, colorado, denver, fast, flow, motion, mountains, nature, outdoors, river, river bank, rocky)
+
+"…opens her bank app and sees two hundred dollars."
+  ES: "…abre la app del banco y ve doscientos dólares."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-64594/  (etiquetas: app, call, communicate, communication, connection, contact, digital, internet, mobile, mobile phone, modern, phone, scre)
+
+"The thief in this case broke no window. It walked in the front door."
+  ES: "El ladrón de este caso no rompió ninguna ventana. Entró por la puerta."
+  Objeto: door | front door
+  ✅ EXACTO  https://pixabay.com/videos/id-124170/  (etiquetas: ancient, architecture, castle, city, cityscape, door, fortress, gate, old, park, passage, tower, trees, tunnel, view, vi)
+  ✅ EXACTO  https://pixabay.com/videos/id-297/  (etiquetas: busy, door, doorstep, entering, entry, pedestrians, people, stairs, steps, walk, walking)
+
+"Nina and Omar worked the night shift at the same hospital in Denver."
+  ES: "Nina y Omar hacían el turno de noche en el mismo hospital de Denver."
+  Objeto: hospital
+  ✅ EXACTO  https://pixabay.com/videos/id-144033/  (etiquetas: building, care, clinic, clinically, diagnosis, diagnostic, disease, doctor, emergency, female, health, health care, heal)
+
+"Same shifts. Same tired coffee at four in the morning. Same old cars in the staff parking lot."
+  ES: "Los mismos turnos. El mismo café cansado a las cuatro de la mañana. Los mismos coches viejos en el aparcamiento."
+  Objeto: coffee cup | coffee | cup
+  ✅ EXACTO  https://pixabay.com/videos/id-27230/  (etiquetas: bible, book, breakfast, cafe, caffeine, coffee, cup, drink, espresso, food, morning, mug, reading, relax, relaxing, stud)
+  ✅ EXACTO  https://pixabay.com/videos/id-3595/  (etiquetas: aroma, beverage, cafe, caffeine, cappuccino, coffee, cup, cup of coffee, drink, espresso, hot, mocha, morning, mug, stea)
+
+"Both earned about sixty thousand dollars a year. Both rented small apartments across town."
+  ES: "Los dos ganaban unos sesenta mil dólares al año. Los dos alquilaban pisos pequeños al otro lado de la ciudad."
+  Objeto: apartment building | apartment
+  ✅ EXACTO  https://pixabay.com/videos/id-64376/  (etiquetas: apartments, attractions, austin, bridge, buildings, homes, real estate, river, texas)
+  ✅ EXACTO  https://pixabay.com/videos/id-76398/  (etiquetas: apartment, architecture, building, city, design, exterior, house, interior, landscape, minimalist, perspective, property)
+
+"Nina had grown up with little. She paid for nursing school with loans and double shifts."
+  ES: "Nina había crecido con poco. Se pagó la escuela de enfermería con préstamos y turnos dobles."
+  Objeto: nurse | nursing
+  ✅ EXACTO  https://pixabay.com/videos/id-49815/  (etiquetas: blood pressure, disease, doctor, electrocardiogram, health, heart, hospital, investigation, medical, medicine, nurse, st)
+  ✅ EXACTO  https://pixabay.com/videos/id-6015/  (etiquetas: assistant, cardiogram, cardiograph, cardiological, cardiologist, cardiologists, cardiology, doctor, doctors, doctors off)
+
+"Omar had grown up with even less. He watched his parents lose their home when he was twelve."
+  ES: "Omar había crecido con aún menos. Vio cómo sus padres perdían su casa cuando tenía doce años."
+  Objeto: house | home
+  ✅ EXACTO  https://pixabay.com/videos/id-33279/  (etiquetas: ancient, architecture, baroque architecture, building, castle, cathedral, church, city, europe, european, france, front,)
+  ✅ EXACTO  https://pixabay.com/videos/id-85763/  (etiquetas: aerial, architecture, building, city, city landscape, downtown, exterior, house, panorama, scandinavia, skyline, sweden,)
+
+"He never forgot the sound of his mother counting bills at the kitchen table."
+  ES: "Nunca olvidó el sonido de su madre contando billetes en la mesa de la cocina."
+  Objeto: dollar | dollars
+  ✅ EXACTO  https://pixabay.com/videos/id-46930/  (etiquetas: american, american dollar, bank, bill, business, cash, currency, detail, dollar, financial, green, money, paper, united )
+
+"Then, in April, Nina got the call every nurse dreams of. A promotion. Charge nurse."
+  ES: "Entonces, en abril, Nina recibió la llamada con la que sueña toda enfermera. Un ascenso. Jefa de turno."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-64595/  (etiquetas: app, call, communicate, communication, connection, contact, digital, internet, mobile, mobile phone, modern, phone, scre)
+  ✅ EXACTO  https://pixabay.com/videos/id-38084/  (etiquetas: business, cellphone, communication, device, female, holding, media, mobile, people, person, phone, smartphone, technolog)
+
+"Eighteen thousand dollars more a year. Almost one and a half thousand more every month."
+  ES: "Dieciocho mil dólares más al año. Casi mil quinientos más cada mes."
+  Objeto: documents | paper | paperwork | letter
+  ✅ EXACTO  https://pixabay.com/videos/id-8256/  (etiquetas: author, creativity, education, homework, idea, letter, notes, office, paper, pen, pencil, school, study, table, write, w)
+  ✅ EXACTO  https://pixabay.com/videos/id-26771/  (etiquetas: book, hand, letter, man, message, office, pen, poem, writting)
+
+"She celebrated with her sister that weekend. She deserved it. She had worked for it for years."
+  ES: "Lo celebró con su hermana ese fin de semana. Se lo merecía. Llevaba años trabajando para ello."
+  Objeto: glasses | champagne | toast
+  ✅ EXACTO  https://pixabay.com/videos/id-45978/  (etiquetas: anniversary, beverage, bubbles, celebration, color, cutout, drink, drop, food, glass, image, liquid, motion, pour, red w)
+  ✅ EXACTO  https://pixabay.com/videos/id-45975/  (etiquetas: anniversary, beverage, bubbles, celebration, color, cutout, drink, drop, food, glass, image, liquid, motion, pour, red w)
+
+"Same hospital. Same year. Two raises. And two completely different ideas of what a raise is for."
+  ES: "El mismo hospital. El mismo año. Dos aumentos. Y dos ideas completamente distintas de para qué sirve un aumento."
+  Objeto: hospital
+  ✅ EXACTO  https://pixabay.com/videos/id-40353/  (etiquetas: clinic, disease, doctor, health, healthcare, hospital, laboratory, medical, medicine, scientist, technician, the medicin)
+  ✅ EXACTO  https://pixabay.com/videos/id-136458/  (etiquetas: blood wash, dialysis, germany, hospital, langenhagen, lower saxony, machine)
+
+"First, a nicer apartment. Closer to the hospital. Four hundred more a month."
+  ES: "Primero, un piso mejor. Más cerca del hospital. Cuatrocientos más al mes."
+  Objeto: apartment
+  ✅ EXACTO  https://pixabay.com/videos/id-268447/  (etiquetas: apartments, architecture, buildings, city, construction, design, drone, engineering, facade, foundation, home, house, ho)
+  ✅ EXACTO  https://pixabay.com/videos/id-268448/  (etiquetas: apartments, architecture, buildings, city, construction, design, drone, engineering, facade, foundation, home, house, ho)
+
+"Then her old car started making noises. So she leased a new one. Four hundred and fifty a month."
+  ES: "Luego su coche viejo empezó a hacer ruidos. Así que se cogió uno nuevo en leasing. Cuatrocientos cincuenta al mes."
+  Objeto: suv | family car | minivan | station wagon | car driving
+  ✅ EXACTO  https://pixabay.com/videos/id-23232/  (etiquetas: architecture, bridge, cars, city, container, driving, highway, industry, live wallpaper, logistic, port, road, terminal,)
+  ✅ EXACTO  https://pixabay.com/videos/id-536/  (etiquetas: 114063706, audi, automobile, car, couple, driving, excursion, love, luxury, road, road trip, street, traffic, travel, tr)
+
+"Then the small things. A gym near the new apartment. Three streaming services. Meal kits after long shifts."
+  ES: "Luego las cosas pequeñas. Un gimnasio cerca del piso nuevo. Tres plataformas. Comida preparada tras los turnos largos."
+  Objeto: delivery | food delivery
+  ✅ EXACTO  https://pixabay.com/videos/id-23759/  (etiquetas: cargo, container, delivery, export, industry, loading, logistics, night, port, ship, shipping, terminal, trade, transpor)
+  ✅ EXACTO  https://pixabay.com/videos/id-29594/  (etiquetas: arizona, city, delivery, downtown, drone, drone footage, drone shot, early morning, golden hour, morning, railway, sky, )
+
+"A cleaner every two weeks. Because she was tired. Because she earned it."
+  ES: "Una limpiadora cada dos semanas. Porque estaba cansada. Porque se lo había ganado."
+  Objeto: cleaning
+  ✅ EXACTO  https://pixabay.com/videos/id-34818/  (etiquetas: bathroom, clean, cleaning, corona, coronavirus, covid-19, faucet, hand, hands, hygiene, prevention, protection, soap, wa)
+  ✅ EXACTO  https://pixabay.com/videos/id-38116/  (etiquetas: bacteria, bubbles, cleaning, coronavirus, detergent, dirt, dish, disinfection, faucet, food, fork, glass, house, human, )
+
+"Each one, a small monthly payment. Each one, completely reasonable on its own."
+  ES: "Cada una, una pequeña cuota mensual. Cada una, totalmente razonable por separado."
+  Objeto: bills | invoice | invoices
+  ✅ EXACTO  https://pixabay.com/videos/id-153460/  (etiquetas: 100, american, banknotes, bills, budget, business, cash, counting, currency, dollar, economy, exchange, finance, financi)
+  ✅ EXACTO  https://pixabay.com/videos/id-46922/  (etiquetas: american, american dollar, bank, bill, business, cash, currency, detail, dollar, financial, green, money, paper, united )
+
+"By the end of 2018, almost the entire raise was gone. Every month."
+  ES: "A finales de 2018, casi todo el aumento había desaparecido. Cada mes."
+  Objeto: calculator
+  ✅ EXACTO  https://pixabay.com/videos/id-59139/  (etiquetas: budget, business, calculator, cash, count, counting, economy, finance, money, mortgage, payment)
+  ✅ EXACTO  https://pixabay.com/videos/id-59138/  (etiquetas: business, calculate, calculator, checkout, cost, count, finance, money, money counting machine, pay)
+
+"Economists call it lifestyle inflation. Investigators call it a slow leak."
+  ES: "Los economistas lo llaman inflación del estilo de vida. Los investigadores, una fuga lenta."
+  Objeto: faucet | tap | drop
+  ✅ EXACTO  https://pixabay.com/videos/id-235528/  (etiquetas: drops, faucet, liquid, source, water)
+  ✅ EXACTO  https://pixabay.com/videos/id-10885/  (etiquetas: autumn, drops, environment, liquid, nature, puddle, rain, raindrops, season, water, weather, wet)
+
+"He kept his old apartment. He kept his old car. And he sent the whole raise to savings, automatically."
+  ES: "Se quedó en su piso de siempre. Con su coche de siempre. Y mandó todo el aumento al ahorro, automáticamente."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-3176/  (etiquetas: app, cellphone, cellular, communication, communicator, device, digital, equipment, gadget, hand, internet, ios, iphone, )
+  ✅ EXACTO  https://pixabay.com/videos/id-42408/  (etiquetas: app, attractive, bed, chat, dating, dialogue, digital, facebook, fun, hands, instagram, internet, man, mobile, mobile ph)
+
+"Then he went back to something his grandmother used to do: cash envelopes."
+  ES: "Luego volvió a algo que hacía su abuela: sobres de efectivo."
+  Objeto: envelope | envelopes
+  ✅ EXACTO  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+
+"Groceries. Gas. Fun. One envelope each. When an envelope was empty, that category was done for the month."
+  ES: "Comida. Gasolina. Ocio. Un sobre para cada cosa. Cuando un sobre se vaciaba, esa categoría se acababa hasta el mes siguiente."
+  Objeto: envelope | envelopes
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+
+"Then one night in 2019, a phone call tested both of them at the same time."
+  ES: "Entonces, una noche de 2019, una llamada los puso a prueba a los dos a la vez."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-26774/  (etiquetas: blog, broadcast, broadcasting, communication, dice, facebook, information, instagram, internet, iphone, live stream, liv)
+  ✅ EXACTO  https://pixabay.com/videos/id-3180/  (etiquetas: app, cellphone, cellular, communication, communicator, device, digital, equipment, gadget, hand, internet, mobile, moder)
+
+"October 2019. Nina's new car broke down on the highway, on her way to a night shift."
+  ES: "Octubre de 2019. El coche nuevo de Nina se averió en la autopista, de camino a un turno de noche."
+  Objeto: car
+  ✅ EXACTO  https://pixabay.com/videos/id-35277/  (etiquetas: acceleration, asphalt, blur, car, city, dark, driving, highway, interstate, las vegas, lights, motion, moving, night, ro)
+  ✅ EXACTO  https://pixabay.com/videos/id-28766/  (etiquetas: cars, city, cityscape, life, light, night life, street, urban)
+
+"The damage wasn't covered by the lease. The repair: two thousand four hundred dollars."
+  ES: "La avería no la cubría el leasing. La reparación: dos mil cuatrocientos dólares."
+  Objeto: garage | car repair
+  ✅ EXACTO  https://pixabay.com/videos/id-154950/  (etiquetas: accounting, building, cargo, cement, driver, electric car, employee, entrepreneur, industry, loader, man, pallets, repai)
+  ✅ EXACTO  https://pixabay.com/videos/id-210783/  (etiquetas: business, community, fair, garage sale, market, old, people, sale, together)
+
+"That night, in the hospital parking lot, Nina opened her bank app."
+  ES: "Esa noche, en el aparcamiento del hospital, Nina abrió la app del banco."
+  Objeto: parking lot | parking
+  ✅ EXACTO  https://pixabay.com/videos/id-85428/  (etiquetas: architecture, basement, building, man, manhattan, modern, new york city, night, parking lot, sad)
+
+"She earned more than ever. And she had two hundred dollars in her account."
+  ES: "Ganaba más que nunca. Y tenía doscientos dólares en la cuenta."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-6945/  (etiquetas: android, mobile, phone, screen, scroll, smartphone, technology, touch)
+
+"The repair went on the credit card. At twenty-four percent interest."
+  ES: "La reparación fue a la tarjeta de crédito. Al veinticuatro por ciento de interés."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"She didn't sleep that night. She did the math between patients, on the back of a chart."
+  ES: "Esa noche no durmió. Hizo cuentas entre paciente y paciente, en el reverso de una hoja."
+  Objeto: hospital
+  ✅ EXACTO  https://pixabay.com/videos/id-44580/  (etiquetas: blood cells, blood plasma, colour, coronavirus, dna, epidemic, heart, hospital, infection, medical, medicine, murder, pa)
+  ✅ EXACTO  https://pixabay.com/videos/id-22139/  (etiquetas: accident, beat, cardio, cardiogram, cardiology, crisis, doctor, ecg, electrocardiogram, emergency, er, gurney, health, h)
+
+"Paying the minimum, that repair would take her more than three years to clear."
+  ES: "Pagando el mínimo, esa reparación le costaría más de tres años quitársela de encima."
+  Objeto: calculator
+  ✅ EXACTO  https://pixabay.com/videos/id-209854/  (etiquetas: calculation, calculator, figures, man, mathematics, surprise)
+
+"The same month, Omar's water heater died in the middle of winter."
+  ES: "Ese mismo mes, el calentador de Omar se estropeó en pleno invierno."
+  Objeto: water heater | boiler
+  ✅ EXACTO  https://pixabay.com/videos/id-3802/  (etiquetas: boiler ignition, burn, fire, flame, flames, methane gas, power on, turn on, warm up, water heater)
+
+"He opened an envelope marked "emergencies", called a plumber, and paid. Done."
+  ES: "Abrió un sobre que ponía "emergencias", llamó a un fontanero y pagó. Hecho."
+  Objeto: envelope | envelopes
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+
+"Same city. Same month. Same kind of bad luck. One became a debt. The other became a receipt."
+  ES: "La misma ciudad. El mismo mes. La misma mala suerte. Una se convirtió en deuda. La otra, en un recibo."
+  Objeto: receipt | receipts | paper receipt | bill paper
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-93550/  (etiquetas: business, coins, currency, dollar bill, finance, money, october, paper money, payment, piggy bank, save up, savings, wor)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-93550/  (etiquetas: business, coins, currency, dollar bill, finance, money, october, paper money, payment, piggy bank, save up, savings, wor)
+
+"Here is the clue investigators kept coming back to."
+  ES: "Esta es la pista a la que los investigadores volvían una y otra vez."
+  Objeto: magnifying glass
+  ✅ EXACTO  https://pixabay.com/videos/id-123839/  (etiquetas: adhesive, handcraft, hobby, magnifying glass, modelling, paint brush, plastic, seat)
+
+"And the decision that saved Omar wasn't a sacrifice. It was a setting. One automatic transfer."
+  ES: "Y la decisión que salvó a Omar no fue un sacrificio. Fue un ajuste. Una transferencia automática."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-169445/  (etiquetas: app, application, browsing, cellphone, dark room, internet, mobile phone, night, online, phone, photos, screen, scrollin)
+  ✅ EXACTO  https://pixabay.com/videos/id-736/  (etiquetas: cellphone, device, digital technology, iphone, mobile, mobile device, mobile phones, screen, scrolling, smart phone, sma)
+
+"The hospital cafeteria. Four in the morning. Two coffees."
+  ES: "La cafetería del hospital. Las cuatro de la mañana. Dos cafés."
+  Objeto: coffee cup | coffee | cup
+  ✅ EXACTO  https://pixabay.com/videos/id-65723/  (etiquetas: aroma, caffeine, cappuccino, coffee, cup, drink, drinks, espresso, mix up, relaxation, table, teaspoon)
+  ✅ EXACTO  https://pixabay.com/videos/id-132134/  (etiquetas: caffeine, coffee, cup, outdoors, picnic, steam, table)
+
+"She expected a lecture. Instead, Omar took a napkin and wrote one rule."
+  ES: "Esperaba un sermón. En cambio, Omar cogió una servilleta y escribió una regla."
+  Objeto: napkin | paper
+  ✅ EXACTO  https://pixabay.com/videos/id-258536/  (etiquetas: book, calligraphy, handwriting, journal, paper, pencil, scribe, writing)
+  ✅ EXACTO  https://pixabay.com/videos/id-36473/  (etiquetas: disposal, drone, earth day, energy, environment, garbage, icon, junk, landfill, litter, mountain, paper, pencil, pile, p)
+
+""Half of every raise belongs to the future you. The other half, enjoy it. Guilt-free.""
+  ES: ""La mitad de cada aumento es para tu yo del futuro. La otra mitad, disfrútala. Sin culpa.""
+  Objeto: paper | napkin
+  ✅ EXACTO  https://pixabay.com/videos/id-212508/  (etiquetas: documents, education, knowledge, paper, research, study)
+  ✅ EXACTO  https://pixabay.com/videos/id-10824/  (etiquetas: artist, artistic, artwork, creative, creativity, design, designer, draw, drawing, hand, paint, painting, paper, pen, pen)
+
+"Nina went home and opened every bill on the kitchen table."
+  ES: "Nina volvió a casa y abrió todas las facturas sobre la mesa de la cocina."
+  Objeto: bills | invoice | invoices
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-153460/  (etiquetas: 100, american, banknotes, bills, budget, business, cash, counting, currency, dollar, economy, exchange, finance, financi)
+
+"For the first time, she wrote down where every dollar of that raise had gone. It took her two hours."
+  ES: "Por primera vez, apuntó adónde había ido cada dólar de aquel aumento. Le llevó dos horas."
+  Objeto: list | paper
+  ✅ EXACTO  https://pixabay.com/videos/id-87050/  (etiquetas: antique, author, calligraphy, contact, document, education, hand writing, ink, inkwell, letter, nostalgic, paper, pen, s)
+  ✅ EXACTO  https://pixabay.com/videos/id-207982/  (etiquetas: antique, bible, book, civilization, leather, literature, object, old, pages, paper, retro, vintage, wood)
+
+"She kept the apartment. She loved it, and that was allowed."
+  ES: "Se quedó el piso. Le encantaba, y eso estaba permitido."
+  Objeto: apartment
+  ✅ EXACTO  https://pixabay.com/videos/id-71710/  (etiquetas: apartment, book, candle, christmas, forest, frost, holidays, house, park, snow, tree, window, winter)
+
+"But she gave back the leased car and bought a used one, paid in cash."
+  ES: "Pero devolvió el coche del leasing y compró uno usado, pagado al contado."
+  Objeto: used car | old car | family car
+  ✅ EXACTO  https://pixabay.com/videos/id-7272/  (etiquetas: adventure, auto, bus, camper, car, classic, hippies, holidays, journey, old, retro, summer, transport, transportation, t)
+
+"She cancelled two of the three streaming services. She cooked on her days off."
+  ES: "Canceló dos de las tres plataformas. Cocinaba en sus días libres."
+  Objeto: cooking
+  ✅ EXACTO  https://pixabay.com/videos/id-11612/  (etiquetas: cooking, cut, dinner, eating, food, fresh, gourmet, green, healthy, ingredient, kitchen, meal, nutrition, organic, peppe)
+
+"And she set up the same thing Omar had: an automatic transfer, the day after payday."
+  ES: "Y configuró lo mismo que Omar: una transferencia automática, el día después de cobrar."
+  Objeto: phone | smartphone | mobile
+  ✅ EXACTO  https://pixabay.com/videos/id-168485/  (etiquetas: artificial intelligence, bot, chat gpt, phone, technology)
+  ✅ EXACTO  https://pixabay.com/videos/id-26536/  (etiquetas: communication, community, connection, digital, hands, instagram, internet, live, mobile, multimedia, smartphone, social,)
+
+"First, she paid off the card. Then, she started an emergency fund. Slowly."
+  ES: "Primero pagó la tarjeta. Después empezó un fondo de emergencia. Despacio."
+  Objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-98141/  (etiquetas: cash, coins, currency, economy, finance, glass, investing, investment, jar, money, profit, saving, stop motion)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-98141/  (etiquetas: cash, coins, currency, economy, finance, glass, investing, investment, jar, money, profit, saving, stop motion)
+
+"It took her eleven months to clear the card. Eleven months of the same transfer, on the same day."
+  ES: "Tardó once meses en dejar la tarjeta a cero. Once meses de la misma transferencia, el mismo día."
+  Objeto: credit card | credit cards | card payment | payment card | bank card | debit card
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-269529/  (etiquetas: business, card, cash, gift, hand, money, pay, payment, shopping)
+
+"Then the money that used to go to interest started going to her."
+  ES: "Después, el dinero que antes se iba en intereses empezó a ir para ella."
+  Objeto: dollar | dollars
+  ✅ EXACTO  https://pixabay.com/videos/id-50622/  (etiquetas: amount, counting, counting cash, currency, dollars, finance, income, investments, loan, money, pay, payment, prices, sal)
+
+"Some months she slipped. A dinner too many. A dress she didn't need. It wasn't perfect."
+  ES: "Algunos meses se le escapaba. Una cena de más. Un vestido que no necesitaba. No fue perfecto."
+  Objeto: shopping bags | shopping bag | paper bags | shopping
+  ✅ EXACTO  https://pixabay.com/videos/id-24114/  (etiquetas: busy, buy, customer, department store, escalator, fashion, live, mall, people, purchase, sale, sell, shop, shopping, sto)
+  ✅ EXACTO  https://pixabay.com/videos/id-7676/  (etiquetas: barcelona, europe, european, fashion, market place, people, secondhand, shopping mall, spain, spanish, tourism, tourists)
+
+"But the transfer kept going, every single payday. Done, not perfect."
+  ES: "Pero la transferencia seguía saliendo, cada día de cobro. Hecho, no perfecto."
+  Objeto: calendar
+  ✅ EXACTO  https://pixabay.com/videos/id-59526/  (etiquetas: calendar, candles, celebration, christmas, december, decor, decoration, flame, new year, oil lamp, ornament, religion, s)
+  ✅ EXACTO  https://pixabay.com/videos/id-141487/  (etiquetas: 2023, beach, calendar, celebration, date, holiday, idea, island, new year, note, ocean, sea, sign, time, to draw, touris)
+
+"So where are they today? The final pages of this file are from the end of 2022."
+  ES: "¿Y dónde están hoy? Las últimas páginas de este expediente son de finales de 2022."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-34258/  (etiquetas: book, business, desk, diary, document, feminine, journal, journalism, note, notebook, notepad, notes, office, paper, pen)
+  ✅ EXACTO  https://pixabay.com/videos/id-9037/  (etiquetas: book, browse, creativity, daily, document, hand, knowledge, notebook, open, opened, page, publication, study)
+
+"December 2022. Nina's emergency fund: nine thousand dollars. For the first time in her life."
+  ES: "Diciembre de 2022. El fondo de emergencia de Nina: nueve mil dólares. Por primera vez en su vida."
+  Objeto: coin jar | jar coins | money jar | savings jar | glass jar coins | coins glass
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-98141/  (etiquetas: cash, coins, currency, economy, finance, glass, investing, investment, jar, money, profit, saving, stop motion)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-98141/  (etiquetas: cash, coins, currency, economy, finance, glass, investing, investment, jar, money, profit, saving, stop motion)
+
+"Her credit card: zero. Her car: old, paid for, and running fine."
+  ES: "Su tarjeta de crédito: cero. Su coche: viejo, pagado y funcionando bien."
+  Objeto: used car | old car
+  ✅ EXACTO  https://pixabay.com/videos/id-13597/  (etiquetas: aerial view, antique car, automobile, car, cars, classic, headlights, historical, jaguar, landscape, maintained, memory,)
+  ✅ EXACTO  https://pixabay.com/videos/id-13598/  (etiquetas: antique car, automobile, car, classic, elegant, jaguar, limousine, luxury, luxury car, old car, restored, vehicle, xj)
+
+"Omar? More than a year of expenses saved, and a down payment for a small house growing every month."
+  ES: "¿Omar? Más de un año de gastos ahorrado, y la entrada para una casita creciendo cada mes."
+  Objeto: house | home
+  ✅ EXACTO  https://pixabay.com/videos/id-15356/  (etiquetas: architecture, design, estate, exterior, grass, green, house, house exterior, island, lake, landscape, lawn, modern, prop)
+  ✅ EXACTO  https://pixabay.com/videos/id-85765/  (etiquetas: aerial, architecture, building, city, city landscape, downtown, exterior, house, panorama, scandinavia, skyline, sweden,)
+
+"He still uses envelopes. He says they're the most boring thing he owns, and the most valuable."
+  ES: "Sigue usando sobres. Dice que son lo más aburrido que tiene, y lo más valioso."
+  Objeto: envelope | envelopes
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-31171/  (etiquetas: container port, cranes, elbe, envelope, fair play, flow, germany, hafencity, hamburg, harbour museum, historical, multic)
+
+"Two nurses. The same hospital. The same city."
+  ES: "Dos enfermeros. El mismo hospital. La misma ciudad."
+  Objeto: denver
+  ✅ EXACTO (el mismo clip que antes)  https://pixabay.com/videos/id-43186/  (etiquetas: beautiful, cloud formations, colorado, denver, fast, flow, motion, mountains, nature, outdoors, river, river bank, rocky)
+
+"Nina still has the napkin. It's framed, on the wall next to her front door."
+  ES: "Nina todavía tiene la servilleta. Enmarcada, en la pared junto a la puerta de casa."
+  Objeto: frame | picture frame
+  ✅ EXACTO  https://pixabay.com/videos/id-9373/  (etiquetas: a damp cloth, apartment, clean, cleaner, cleaning, cleaning of the apartment, cleansing, detergents, dust, frame, glass,)
+  ✅ EXACTO  https://pixabay.com/videos/id-122810/  (etiquetas: alarm, clock, clock face, division, frame, gold, macro, minutes, numbers, second, time)
+
+"The difference between them was never how much they earned."
+  ES: "La diferencia entre ellos nunca fue cuánto ganaban."
+  Objeto: hospital
+  ✅ EXACTO  https://pixabay.com/videos/id-144029/  (etiquetas: building, care, clinic, clinically, diagnosis, diagnostic, disease, doctor, emergency, female, health, health care, heal)
+
+"It was what they did with the next dollar. The very first month after the raise."
+  ES: "Fue qué hacían con el siguiente dólar. El primer mes después del aumento."
+  Objeto: dollar | dollars
+  ✅ EXACTO  https://pixabay.com/videos/id-51592/  (etiquetas: business, cash, dollars, money)
+
+"Case 03 is closed. The lesson: a raise is only a raise if you keep part of it."
+  ES: "El caso 03 está cerrado. La lección: un aumento solo es un aumento si te quedas una parte."
+  Objeto: folder | documents | file
+  ✅ EXACTO  https://pixabay.com/videos/id-87146/  (etiquetas: documents, file, office, paperwork)
+  ✅ EXACTO  https://pixabay.com/videos/id-349087/  (etiquetas: archive, balance, cabinet, document, file, folder, judge, justice, law, libra, paper, paragraph, spreadsheet, weigh)
+
+"Has a raise ever disappeared on you without a trace? Tell us in the comments."
+  ES: "¿Alguna vez un aumento se te esfumó sin dejar rastro? Cuéntanoslo en los comentarios."
+  Objeto: coffee cup | coffee | cup
+  ✅ EXACTO  https://pixabay.com/videos/id-243727/  (etiquetas: aroma, beans, beverage, cafe, caffeine, cappuccino, coffee, cup, drink, drinks, espresso, food, hot, morning, mug, roast)
